@@ -88,11 +88,13 @@ for j, (part, alt, ch, sc) in enumerate(IL, 1):
 def prefer(r, m):
     txt = " ".join(str(r.get(k, "")) for k in ("summary", "pose", "background", "composition", "style"))
     return 2 * sum(k in txt for k in ("시트", "설정", "도감", "작업", "화실", "그림", "책상", "부품", "표정")) + ("화풍" in (r.get("use") or []))
-picks = P.pick_refs(36, prefer, reuse_from=("c1",))   # 남은 새 후보가 없어, 분류 1에서 쓰고 눈으로 확인한 참고 그림을 다른 트랙에서 다시 쓴다
+picks = P.pick_refs(58, prefer)   # 갤러리는 모두 참고 그림으로(2026-12-01), 모자라면 다른 트랙 그림 → 다시 그리기
+if len(picks) < 58:
+    picks = P.pick_refs(58, prefer, reuse_from=("c1",))
 lab = list(csv.DictReader(open("/home/claude/character_x_ai/data/ahnboat_dataset/labels.csv", encoding="utf-8-sig")))
 src = [r["file"] for r in lab if r["kind"] == "expression" and r["character"] in ("haru", "sia", "moa", "doctor")]
 NREM = 58 - len(picks)
-rem = src[7::max(1, len(src) // NREM)][:NREM]
+rem = src[7::max(1, len(src) // max(1, NREM))][:NREM]
 P.add_gallery(picks, [1, 2, 3, 4, 5, 6], "Keep the reference's own art style as described above.")
 P.add_remakes(rem, [1, 2, 3, 4, 5, 6], ["warm", "rough", "watercolor", "flat", "retro80", "gloss", "chibi_sticker"], "부품 도감·작업실 화풍으로")
 

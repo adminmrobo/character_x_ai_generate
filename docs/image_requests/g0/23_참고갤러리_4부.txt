@@ -1,0 +1,43 @@
+# 대화 23 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: jupanbot_ref_genspark_v0.png, R553.jpg, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, R241.jpg, R050.jpg
+
+==================== g4_36.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R553의 구도·포즈·화풍 — SNS 화면 속 아이 캐릭터에 공기 흐름 시뮬레이션 색을 입힌 밈
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R553.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SNS 화면 캡처
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 휴대폰 화면 캡처 / — / 소품: 휴대폰 화면 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_37.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R241의 구도·포즈·화풍 — 노을 진 도시 옥상에서 남녀가 볼을 맞대고 셀카를 찍고, 마지막 컷에 휴대폰 속 사진이 보이는 3단 컷
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R241.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션 셀화. 깔끔한 가는 선, 볼 홍조 해칭, 부드러운 그림자, 반사실 회화풍 흐린 배경
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 쌓은 가로 3컷(전체 세로형). 1·2컷은 두 인물이 화면 오른쪽에 붙어 있고 왼쪽으로 셀카 든 팔이 뻗어 있음. 3컷은 비스듬한 휴대폰 화면 속 전신에 가까운 사진 / 1·2컷은 셀카 시점으로 약간 앞쪽 눈높이 얼굴·어깨 클로즈업, 3컷은 휴대폰 화면 정면에 사진 속은 살짝 위에서 상반신 / 여성은 팔을 뻗어 휴대폰을 들고 남성 쪽으로 머리를 기댐. 남성은 볼을 맞대고 어색하게 곁눈질하다 웃음. 사진 속에서는 남성이 여성 어깨에 팔을 두름 / 여성은 볼이 붉고 활짝 웃음에서 눈 감은 함박웃음으로 바뀜. 남성은 땀 흘리며 쑥스러워하다 이를 드러내고 어색하게 웃음 / 해질녘 도시 전경, 흐린 고층 건물, 주황·보라 구름 하늘 / 왼쪽 뒤에서 오는 노을 역광. 주황과 보라 노을빛, 따뜻하고 낭만적인 저녁 분위기 / 소품: 스마트폰(빨간 케이스), 초커 목걸이, 귀걸이, 기하학 무늬 니트 카디건, 후드 재킷 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_38.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R050의 구도·포즈·화풍 — 우키요에 목판화풍으로 그린 녹색 피부 전사가 구름 속에서 역동적으로 덤벼드는 전신 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R050.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 우키요에 목판화풍, 굵고 일정한 검은 윤곽선, 평면적인 채색, 바랜 종이 질감, 소용돌이 구름 문양
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형 화면에 1인 중심 배치, 인물이 화면을 대각선으로 가득 채움, 왼쪽 위에 세로 제목 컷 / 약간 아래에서 본 눈높이, 전신, 앞으로 뻗은 손이 가까워 원근이 강조됨 / 낮게 웅크린 넓은 자세로 한쪽 주먹은 머리 위로 치켜들고 다른 손은 발톱을 세워 앞으로 뻗음, 망토가 크게 휘날림 / 이를 드러내며 노려보는 사납고 공격적인 표정 / 주황빛 바탕에 소용돌이치는 양식화된 구름, 별 무늬 구슬들이 흩어져 떠 있음 / 뚜렷한 광원이 없는 평면 조명, 누렇게 바랜 고서 같은 따뜻하고 차분한 분위기 / 소품: 터번, 흰 망토, 어깨 보호대, 넓은 바지, 별 무늬 구슬들, 세로 제목 컷 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

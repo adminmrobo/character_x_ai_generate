@@ -1,0 +1,43 @@
+# 대화 19 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, R444.jpg, doctor_sheet.png, R119.jpg, R049.jpg
+
+==================== g3_24.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R444의 구도·포즈·화풍 — 분홍 머리 여성 캐릭터의 얼굴 클로즈업 네 컷으로 언어별 난이도 반응을 보여 주는 세로형 밈
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R444.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션 셀 채색, 깔끔한 선, 파스텔 핑크 중심. 개그 컷에서 눈·얼굴을 단순화하고 세로 그늘 선으로 과장
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면에 4단 가로 띠 배치. 각 단 왼쪽 약 40%는 인물 얼굴 컷, 오른쪽은 텍스트 영역. 같은 인물이 반복 등장 / 눈높이 정면, 얼굴 클로즈업(1단은 약간 아래에서 올려다봄) / 몸짓 없이 얼굴만 화면을 채움. 마지막 단은 고개를 살짝 숙이고 비스듬히 봄 / 단계별 변화: 음흉한 자신감 → 능글맞은 미소 → 동그란 눈의 멍한 당황 → 그늘진 얼굴로 질린 표정 / 흐릿한 실내 배경(나무 벽, 보라 계열 공간). 바깥 틀은 연보라 물결 무늬 패턴 / 전반적으로 평면적인 실내광. 1단과 4단은 얼굴 위쪽에 어두운 그림자를 드리워 코믹한 위압감과 좌절감을 냄 / 소품: 검은 모자, 머리 양쪽 뿔 모양 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_25.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R119의 구도·포즈·화풍 — 의자에 앉은 여자를 남자가 이젤 앞에서 긴장한 채 연필 초상화로 그리는 코믹한 장면
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R119.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SD(치비) 비율의 셀 채색 애니풍. 가는 선, 밝고 단순한 색면. 캔버스 안 그림만 연필 소묘 느낌의 흑백 반실사 터치로 대비를 줌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면, 위쪽 절반은 여백. 왼쪽 중간에 모델, 가운데에 비스듬한 이젤과 캔버스, 오른쪽 아래에 그리는 사람을 대각선으로 배치 / 약간 위에서 내려다봄, 두 인물 모두 전신(데포르메 비율) / 모델은 둥근 의자에 무릎을 모으고 손을 무릎에 얹은 채 얌전히 앉음. 화가는 등을 보이고 낮은 의자에 앉아 연필을 쥔 손을 캔버스에 대고 집중함 / 모델은 입을 삐죽인 불만스럽고 지루한 표정, 화가는 얼굴이 빨개진 채 땀을 흘리며 긴장하고 집중한 표정 / 흰 여백, 모델 아래에 바닥 그림자만 있음 / 평면적인 밝은 실내광, 강한 그림자 없이 바닥에 갈색 그림자만 있음 / 소품: 나무 이젤, 캔버스(모델의 연필 초상화), 연필, 둥근 스툴 2개 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_26.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R049의 구도·포즈·화풍 — 화염과 구름 속에서 뿔 달린 마왕이 한 손을 치켜들고 덮쳐 오는 우키요에풍 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R049.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 일본 목판화(우키요에)풍, 굵고 일정한 검은 윤곽선, 평면 채색, 빨강·흰색·보라·금색 위주, 종이 질감과 바랜 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인이 세로 화면을 꽉 채움, 대각선으로 몸을 비튼 역동적 배치, 왼쪽 위에 세로 제목 띠 / 약간 아래에서 올려다봄, 전신에 가까운 근접 구도 / 한쪽 다리를 앞으로 크게 내딛고, 한 손은 머리 위로 치켜들며 다른 손은 발톱을 세워 앞으로 내민 공격 자세 / 이를 드러내고 노려보는 분노·위압의 표정(가부키 탈 느낌) / 검은 바탕에 양식화된 붉은 화염과 회색 소용돌이 구름, 바깥에 흰 테두리 액자 / 뚜렷한 광원 없는 평면 조명, 주변 불길이 붉고 뜨거운 분위기를 만듦 / 소품: 불꽃, 소용돌이 구름, 세로 제목 띠, 낙관(도장) (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

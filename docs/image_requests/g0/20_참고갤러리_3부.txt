@@ -1,0 +1,45 @@
+# 대화 20 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, jupanbot_ref_genspark_v0.png, R106.jpg, moa_anime_base.png, moa_sheet.png, R249.jpg, haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, R265.jpg
+
+==================== g3_27.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R106의 구도·포즈·화풍 — 파란 머리에 안경을 쓴 남성 캐릭터를 애니풍으로 재해석한 여러 컷 캐릭터 시트
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R106.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색, 깔끔한 선, 채도 높은 노란 피부와 파란 머리, 보라·빨강 체크 의상, 원작 카툰 캐릭터를 섞음
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형 화면에 같은 인물 4컷(좌상 얼굴, 좌하 상반신, 우측 뒤돌아본 전신, 우하 작은 얼굴)과 중앙의 작은 원작풍 캐릭터, 가운데 이름 텍스트 / 대부분 눈높이, 얼굴 클로즈업·상반신·전신(살짝 위에서) 혼합 / 고개를 기울인 옆얼굴, 입에 막대를 문 정면 상반신, 백팩을 메고 뒤돌아 어깨너머로 보는 서 있는 자세, 작은 캐릭터는 손을 들고 놀라는 몸짓 / 반쯤 감은 눈의 나른하고 시니컬한 표정, 능글맞은 미소, 졸린 무심함 / 단색 밝은 회백색 배경 / 방향성이 약한 평면적이고 밝은 조명, 부드러운 그림자 / 소품: 둥근 안경, 입에 문 막대(사탕 막대로 대체 권장), 검은 백팩, 넥타이와 셔츠, 체크무늬 스웨터, 체크 반바지 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_28.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R249의 구도·포즈·화풍 — 흰 배경에 서서 수줍게 웃는 금발 여성의 패션 전신 일러스트
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R249.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색 바탕에 부드러운 그라데이션, 깔끔하고 가는 선, 에나멜 부츠와 스커트에 강한 광택 하이라이트, 무채색 옷과 금발·보라색 포인트의 대비
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 비율, 머리부터 발끝까지 화면을 가득 채움 / 눈높이에서 약간 위, 전신 / 정면으로 서서 두 팔을 가슴 앞에 가볍게 교차해 자기 팔을 감쌈, 고개를 살짝 기울임, 무릎을 모으고 한쪽 다리를 살짝 앞으로 냄, 어깨에 가방을 멤 / 볼을 붉히고 이를 드러내며 수줍고 다정하게 웃음 / 무지 흰 배경, 발밑에 그림자만 있음 / 오른쪽 위에서 오는 부드러운 빛, 왼쪽 아래로 옅은 그림자가 지는 밝고 깨끗한 분위기 / 소품: 검은 터틀넥 니트, 흰 미니스커트, 검은 에나멜 사이하이 부츠, 퀼팅 체인 숄더백, 보라색 보석 귀걸이, 보석 목걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_29.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R265의 구도·포즈·화풍 — 두 여성이 한 남성의 양쪽 어깨에 기대 붙어 있는 물 분자(H₂O) 말장난 그림
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R265.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 흑백 만화풍 회색조 셀 채색, 깔끔한 선, 글자만 빨강·파랑으로 강조
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 3인 세로 구도, 가운데 남성 양옆에 여성이 대칭으로 밀착, 인물마다 원소 이름 빈 여백가 붙어 있음 / 눈높이에서 약간 아래, 뒤쪽에서 본 무릎 위~거의 전신 / 양쪽 여성이 등을 보이며 남성 어깨에 손을 얹고 기댐, 왼쪽은 고개를 돌려 돌아보며 손가락을 입가에 댐, 가운데 남성은 등을 보이고 서 있음 / 왼쪽은 장난스러운 미소와 홍조, 오른쪽은 수줍게 남성에게 붙어 있는 표정 / 교실 창문과 창틀, 문 가장자리 / 창문 쪽 역광, 부드럽고 밝은 실내 분위기 / 소품: 반팔 셔츠, 주름치마 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

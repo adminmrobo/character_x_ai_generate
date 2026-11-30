@@ -1,0 +1,16 @@
+# 대화 13 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R166.jpg
+
+==================== g1_10.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R166의 구도·포즈·화풍 — 왼쪽엔 철도 건널목 앞에서 뒤돌아보는 긴 흑발 여성 애니 그림, 오른쪽은 빈 흰 컷인 2컷 비교 밈
+
+Illustration, square 1:1.
+Use the attached reference image 'R166.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션풍 셀 채색. 깔끔한 윤곽선, 밝고 선명한 색, 배경은 수채 느낌으로 세밀함
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 가로로 긴 2컷 분할. 왼쪽 컷에 인물 1명이 세로로 크게 서 있고, 오른쪽 컷은 비어 있음. 각 컷 아래에 캡션 띠가 있음 / 눈높이, 머리부터 정강이까지 보이는 거의 전신 / 몸은 옆으로 돌리고 어깨 너머로 뒤돌아봄. 한 손은 스마트폰을 든 채 브이, 다른 손은 아래로 내림. 긴 머리가 바람에 날림 / 부드러운 미소, 여유 있고 자신감 있는 눈빛 / 초록 전차가 다가오는 철도 건널목, 노랑·검정 줄무늬 차단 기둥, 울창한 나무와 난간 / 맑은 낮의 고른 자연광, 그림자가 약하고 상쾌한 분위기 / 소품: 스마트폰, 토끼 귀 머리띠, 헤어핀, 블레이저 재킷, 주름치마, 검은 타이츠 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

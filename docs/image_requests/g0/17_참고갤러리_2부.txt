@@ -1,0 +1,16 @@
+# 대화 17 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R098.jpg
+
+==================== g2_20.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R098의 구도·포즈·화풍 — 창가 햇살 속에서 여성이 밝게 웃으며 공손하지만 단호하게 거절하는 두 컷 짤
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R098.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션 셀 채색, 깔끔한 선, 부드러운 그림자, 파스텔톤
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 같은 장면을 위아래 두 컷으로 반복, 인물은 왼쪽에 크게 배치, 오른쪽은 창문 배경, 가로형 컷 / 눈높이, 얼굴~가슴 위 클로즈업 / 고개를 약간 오른쪽으로 돌리고 위를 보며 말하는 자세, 몸은 정면에 가까움 / 환한 미소, 입을 벌리고 말하는 중, 예의 바르지만 단호한 느낌 / 밝은 격자 창문과 기둥이 있는 궁전풍 실내 / 오른쪽 창에서 들어오는 따뜻한 노란 햇살과 빛줄기, 화사하고 몽환적인 분위기 / 소품: 머리 리본, 프릴 하이넥 드레스 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -264,6 +264,7 @@ class Pack:
             att = self.attach_of(chunk)
             for it in chunk:
                 recs.append(dict(key=it["key"], part=it["part"], use=it["use"], alt=it["alt"], prompt=self.prompt(it), b_of=it.get("b_of"),
+                                 chars=it.get("chars", []), style=it.get("style", ""),
                                  check=it.get("check", ""), attach=[a for a in self.attach_of([it] if not it.get("b_of") else [x for x in chunk if x["key"] == it["b_of"]]) if not a.endswith(".jpg")], conv=n))
         json.dump(recs, open(os.path.join(D, "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         summary = " · ".join(f"{k} {v}" for k, v in cnt.items())
@@ -296,3 +297,29 @@ class Pack:
                 else:
                     z.write(os.path.join(BASE_DIR, a), "attach/" + a)
         return zp, len(files), cnt
+
+
+def make_redo(P, HOLD, REDO, zip_dir, tag="재요청1"):
+    """보류한 그림만 다시 요청하는 꾸러미: 원래 프롬프트 + 덧붙일 문장. 원래 키 이름 그대로 받는다."""
+    D = os.path.join(P.root, "docs", "image_requests", P.ep)
+    items = [it for it in P.items if it["key"] in HOLD]
+    lines = [f"# {P.title.split(' — ')[0]} · {tag} — {len(items)}장", "보류한 그림을 다시 만듭니다. 그림마다 새 대화를 열고, 첨부 그림을 올린 뒤 프롬프트를 넣으세요. 받은 그림은 원래 이름 그대로 저장합니다.", ""]
+    need = set()
+    for it in items:
+        att = P.attach_of([it]); need.update(att)
+        lines += [f"==================== {it['key']}.webp", f"보류한 까닭: {HOLD[it['key']]}", "첨부: " + ", ".join(att), "",
+                  P.prompt(it).rstrip("\n") + "\nExtra (important): " + REDO[it["key"]] + "\n"]
+    name = f"{tag}.txt"
+    open(os.path.join(D, name), "w", encoding="utf-8").write("\n".join(lines))
+    refmap = {it["ref"]: it["ref_file"] for it in items if it.get("ref")}
+    zp = os.path.join(zip_dir, f"{P.title.split(' — ')[0].replace(' ', '')}_{tag}_{len(items)}장.zip")
+    with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(os.path.join(D, name), name)
+        for a in sorted(need):
+            if a in refmap:
+                z.write(os.path.join(REFS_REPO, "refs", refmap[a]), "attach/" + a)
+            elif a.startswith("a_"):
+                z.write(os.path.join(DATA_A, a), "attach/" + a)
+            else:
+                z.write(os.path.join(BASE_DIR, a), "attach/" + a)
+    return zp

@@ -52,3 +52,4 @@ button.copy{border:1px solid #1f3a5f;background:#fff;color:#1f3a5f;border-radius
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:720px){.grid2{grid-template-columns:1fr}}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.gal .ph-img{aspect-ratio:1/1;margin:0}
 .ph-img{flex-direction:column;gap:4px}
+.result{background:#eef7f2;border-radius:10px;padding:8px 12px}

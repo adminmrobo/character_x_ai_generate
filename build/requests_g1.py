@@ -116,4 +116,8 @@ P.add_remakes(rem, [1, 2, 3, 4, 5, 6, 7], ["watercolor", "semi", "manga_bw", "re
 
 if __name__ == "__main__":
     zp, nconv, cnt = P.make("/home/claude/request_zips")
+    if "--redo" in sys.argv:
+        from req_lib import make_redo
+        import results_g1 as RS
+        print(make_redo(P, RS.HOLD, RS.REDO, "/home/claude/request_zips"))
     print(len(P.items), nconv, cnt, zp)

@@ -50,7 +50,7 @@ def make_section(ep, i):
         h.append(f'<p class="att">첨부할 기준 그림: {E(", ".join(a["attach"]) or "없음")} <small>(<code>assets/refs/</code>에서 내려받기)</small></p>')
         h.append(f'<div class="grid2"><div><b>A 프롬프트</b><pre class="prompt">{E(a["prompt"])}</pre><button type="button" class="copy">복사</button>{img_slot(a["key"], a["alt"], "A 결과")}</div>')
         h.append(f'<div><b>B 문장</b> <small>같은 대화에 이어서</small><pre class="prompt">{E(b["prompt"])}</pre><button type="button" class="copy">복사</button>{img_slot(b["key"], b["alt"], "B 결과")}</div></div>')
-        h.append(f'<p><b>결과에서 확인할 것</b> — {E(b["check"])}</p><p class="todo">실제 결과: 그림을 받은 뒤 A·B를 나란히 보고 무엇이 달라졌는지(또는 달라지지 않았는지) 있는 그대로 적습니다.</p></div>')
+        h.append(f'<p><b>결과에서 확인할 것</b> — {E(b["check"])}</p>' + (f'<p class="result"><b>실제 결과</b> — {E(ep.get("result", {}).get(b["key"]))}</p></div>' if ep.get("result", {}).get(b["key"]) else '<p class="todo">실제 결과: 그림을 받은 뒤 A·B를 나란히 보고 무엇이 달라졌는지(또는 달라지지 않았는지) 있는 그대로 적습니다.</p></div>'))
     h.append(f'<div class="mk"><h3>실습 {len(Bs) + 1}. 내 결과로 프롬프트 만들기</h3><p>노트북 <code>practice/{ep["slug"]}_p{i}.ipynb</code>의 마지막 셀이 내가 고른 값(무리·축·자리 등)을 넣어 프롬프트를 만들어 줍니다. <b>코드 → 프롬프트 → 생성 그림</b>으로 이어 보세요.</p></div>')
     return "".join(h)
 
@@ -82,6 +82,7 @@ def part_page(ep, i, p):
     parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
     parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
     gal = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["part"] == i]
+    gal = [x for x in gal if x["key"] not in (ep.get("hold") or {})]
     if gal:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p><div class="gal">'
                      + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>")
@@ -122,6 +123,20 @@ def build(ep, root):
     ij = os.path.join(root, "docs", "image_requests", ep["slug"], "items.json")
     if os.path.exists(ij):
         ep["items"] = json.load(open(ij, encoding="utf-8"))
+        STY = {"watercolor": "수채화", "retro80": "80년대 TV 애니 셀화", "manga_bw": "흑백 만화 원고", "flat": "평면 일러스트", "gloss": "광택 디지털 일러스트",
+               "rough": "거친 펜 스케치", "cg3d": "3D 애니메이션 렌더", "semi": "반실사 일러스트", "chibi_sticker": "꼬마 스티커", "photo_cos": "실사풍 사진"}
+        WHO = {"haru": "하루", "sia": "시아", "moa": "모아", "doctor": "박사", "bot": "주판봇", "fly": "초파리"}
+        for it in ep["items"]:
+            if it["use"] == "갤러리 다시 그리기":
+                it["alt"] = "연구실 그림 속 " + "·".join(WHO.get(c, c) for c in it.get("chars", [])) + "를 " + STY.get(it.get("style"), it.get("style", "")) + " 화풍으로 다시 그림"
+        rp = os.path.join(root, "build", f"results_{ep['slug']}.py")
+        if os.path.exists(rp):
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("res", rp); res = importlib.util.module_from_spec(spec); spec.loader.exec_module(res)
+            ep["result"] = res.RESULT; ep["hold"] = res.HOLD
+            for it in ep["items"]:
+                if it["key"] in res.CAP:
+                    it["alt"] = res.CAP[it["key"]]
     out = os.path.join(root, ep["dir"])
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(index_page(ep))

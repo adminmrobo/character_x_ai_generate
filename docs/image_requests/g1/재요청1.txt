@@ -1,0 +1,59 @@
+# 생성편1 얼굴엔진으로그리기 · 재요청1 — 4장
+보류한 그림을 다시 만듭니다. 그림마다 새 대화를 열고, 첨부 그림을 올린 뒤 프롬프트를 넣으세요. 받은 그림은 원래 이름 그대로 저장합니다.
+
+==================== g3_14.webp
+보류한 까닭: SNS 회사 로고와 화면 글자가 그대로 들어갔다
+첨부: sia_anime_base.png, sia_sheet.png, R550.jpg
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R550.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SNS 화면 캡처
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 휴대폰 화면 캡처 / — / 소품: 휴대폰 화면 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+Extra (important): Draw a plain blank phone frame with no logo, no app name and no letters at all.
+
+==================== r2_04.webp
+보류한 까닭: 모아가 짧은 치마·리본 넥타이·흰 양말 차림 — 교복 느낌
+첨부: moa_anime_base.png, moa_sheet.png, a_00658.webp
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_00658.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: 1980s TV-anime cel look with thick outlines, flat colors, slightly faded film colors.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+Extra (important): Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.
+
+==================== r5_09.webp
+보류한 까닭: 모아가 짧은 치마·리본 넥타이·흰 양말 차림 — 교복 느낌
+첨부: moa_anime_base.png, moa_sheet.png, a_01059.webp
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_01059.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+Extra (important): Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.
+
+==================== r5_10.webp
+보류한 까닭: 모아가 짧은 치마·리본 넥타이·흰 양말 차림 — 교복 느낌
+첨부: moa_anime_base.png, moa_sheet.png, a_01070.webp
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_01070.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: black-and-white manga page, hard ink lines, halftone screentone dots, dramatic speed lines.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+Extra (important): Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.

@@ -1,0 +1,42 @@
+# 대화 10 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, R205.jpg, moa_anime_base.png, moa_sheet.png, R007.jpg, doctor_sheet.png, R023.jpg
+
+==================== g1_01.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R205의 구도·포즈·화풍 — 흰 원피스 차림의 금발 여성이 뒷짐을 지고 미소 짓는 전신 캐릭터 설정화
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R205.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션풍 셀 채색, 깔끔하고 가는 선, 밝고 부드러운 파스텔 색감, 그림자 단계가 단순함
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 전신 비율, 여백 많은 단독 구도 / 눈높이에서 약간 위, 전신 / 양손을 뒤로 모은 채 서 있고, 한쪽 다리를 살짝 앞으로 내밀어 무릎을 붙인 자세, 고개를 조금 기울임 / 수줍고 다정한 미소, 볼에 홍조, 눈을 크게 뜨고 반짝이는 눈동자 / 흰 단색 배경 / 왼쪽 위에서 오는 부드러운 빛, 밝고 화사한 분위기 / 소품: 흰 반팔 원피스, 흰 벨트, 흰 양말, 분홍 운동화 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_02.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R007의 구도·포즈·화풍 — 같은 분홍 머리 여성의 헤어스타일 9종을 비교한 3x3 시트
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R007.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색, 가는 색선, 부드러운 분홍·보라 파스텔, 머리카락에 광택 하이라이트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 3x3 격자, 컷마다 1인 흉상을 정면 중앙에 배치, 하단에 이름 띠, 세로로 긴 화면 / 눈높이, 얼굴~어깨 흉상 / 모든 컷이 정면을 보고 똑바로 선 같은 자세, 몸짓 없음 / 컷마다 다름: 활짝 웃음, 잔잔한 미소, 윙크하며 혀 내밀기, 놀라 입 벌림, 무표정에 가까운 차분함 / 연한 크림색 단색 카드 테두리, 하단 갈색 라벨 띠 / 정면에서 오는 고른 밝은 빛, 그림자 약함, 화사한 분위기 / 소품: 흰 뿔 모양 머리 장식, 보라 보석 헤어핀, 흰 리본, 금색 잎 모양 목장식, 보라 보석 펜던트, 어깨 갑옷 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_03.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R023의 구도·포즈·화풍 — 법정 증언대 앞에서 남성이 머리를 감싸 쥐고 좌절하는 픽셀 게임 장면
+
+Illustration, wide 16:9.
+Use the attached reference image 'R023.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 게임풍 픽셀 아트, 또렷한 검은 외곽선, 단계가 나뉜 평면 음영, 진한 파랑과 황토색 대비
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 인물 1명이 화면 중앙에서 약간 왼쪽에 크게 배치되고, 하단에 대화창이 겹친 가로로 긴 화면 / 눈높이에서 약간 위, 상반신 / 책상 위로 상체를 깊게 숙이고 두 손으로 머리를 움켜쥐어 얼굴이 가려짐 / 얼굴은 보이지 않지만 몸짓으로 낙담·절망·자책을 드러냄 / 황토색 나무 벽판과 기둥이 있는 법정 실내 / 정면에서 고르게 비추는 평면광, 따뜻한 실내 분위기 / 소품: 증언대 책상, 난간 기둥, 대화창 UI (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

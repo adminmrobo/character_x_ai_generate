@@ -1,0 +1,27 @@
+# 대화 22 · 갤러리 다시 그리기 · 2장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, a_00628.webp, a_00632.webp
+
+==================== r1_05.webp (갤러리 다시 그리기 · 1부)
+그림 설명: 연구실 그림 a_00628.webp를 'retro80' 화풍으로 다시 그림 — 부품 도감·작업실 화풍으로
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_00628.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: 1980s TV-anime cel look with thick outlines, flat colors, slightly faded film colors.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== r1_06.webp (갤러리 다시 그리기 · 1부)
+그림 설명: 연구실 그림 a_00632.webp를 'gloss' 화풍으로 다시 그림 — 부품 도감·작업실 화풍으로
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_00632.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: polished glossy digital anime illustration, detailed hair highlights, soft rim light, gentle bloom, high detail.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

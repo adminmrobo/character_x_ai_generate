@@ -1,0 +1,17 @@
+# 대화 11 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, R155.jpg
+
+==================== g1_04.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R155의 구도·포즈·화풍 — 고대풍 줄무늬 주름치마 의상의 여성 실사 복원 모습과 원본 벽화 인물을 나란히 비교한 2분할 그림
+
+Illustration, square 1:1.
+Use the attached reference image 'R155.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 왼쪽은 실사에 가까운 반실사 렌더, 깔끔한 윤곽과 부드러운 음영. 오른쪽은 벗겨진 고분 벽화풍, 평면 채색과 흙빛 갈라진 질감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 좌우 2분할, 각 컷에 인물 1명씩 정면 전신, 세로로 긴 비율 / 눈높이, 전신 / 똑바로 선 정자세, 왼쪽은 두 손을 허리 앞에 가지런히 모음, 오른쪽 벽화 인물도 비슷하게 정면으로 섬 / 왼쪽은 차분하고 단정한 미소, 오른쪽은 얼굴이 지워져 알 수 없음 / 왼쪽은 흰 단색 배경, 오른쪽은 흙빛으로 얼룩지고 벗겨진 벽면 / 왼쪽은 정면의 고른 스튜디오 조명, 밝고 단정한 분위기. 오른쪽은 빛 표현 없이 바랜 색감 / 소품: 교차깃 상의(남색 바탕에 금색 구름무늬), 적갈색 테두리 소매·깃, 허리띠, 적갈색·흰색 줄무늬 주름치마, 땋아 올린 머리, 이마·뺨의 붉은 점 화장 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

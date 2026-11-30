@@ -53,3 +53,8 @@ button.copy{border:1px solid #1f3a5f;background:#fff;color:#1f3a5f;border-radius
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.gal .ph-img{aspect-ratio:1/1;margin:0}
 .ph-img{flex-direction:column;gap:4px}
 .result{background:#eef7f2;border-radius:10px;padding:8px 12px}
+/* v1.2 연습장 */
+.bench .wb{border:1px solid #dfe4ea;border-left-width:6px;border-radius:12px;padding:12px 14px;margin:14px 0;background:#fff}
+.bench .wb.blue{border-left-color:#2458d6}.bench .wb.green{border-left-color:#0f8f84}.bench .wb h3{margin:0 0 4px;font-size:17px}
+.bench .goal{color:var(--muted);font-size:14px;margin:0 0 8px}.pass{color:#0f8f84}.fail{color:#c9302c}
+.bench .grid figure select{width:100%;font-size:12px;margin-top:4px}

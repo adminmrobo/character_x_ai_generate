@@ -18,6 +18,7 @@ CH = {
  "doctor": "the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses)",
  "fly": "the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)",
  "bot": "AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)",
+ "teacher": "the Drawing Teacher (adult woman in her late thirties, short dark navy bob haircut, one yellow pencil tucked behind her right ear, gray work shirt with rolled-up sleeves, dark trousers, holding a croquis sketchbook, calm warm eyes; she has NO white hair, NO round glasses and a normal slim adult build)",
  "judges": "three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)",
 }
 OUT = {"haru": "lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat",
@@ -25,7 +26,7 @@ OUT = {"haru": "lavender hoodie with white drawstrings over a white t-shirt, ope
        "moa": "camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt",
        "doctor": "white lab coat over a black vest, white shirt and black tie"}
 BASE = {"haru": ["haru_anime_base.png", "haru_sheet.png"], "sia": ["sia_anime_base.png", "sia_sheet.png"], "moa": ["moa_anime_base.png", "moa_sheet.png"],
-        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": []}
+        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": [], "teacher": ["teacher_sheet.png"]}
 KO2KEY = {"시아": "sia", "모아": "moa", "하루": "haru", "박사": "doctor", "주판봇": "bot", "초파리": "fly"}
 
 ST = {
@@ -110,7 +111,7 @@ class Pack:
         return s + RULE + "\n"
 
     # ---------- 참고 갤러리 고르기
-    def pick_refs(self, n, prefer, avoid_eps=()):
+    def pick_refs(self, n, prefer, avoid_eps=(), no_famous=False, reuse_from=()):
         idx = list(csv.DictReader(open(os.path.join(REFS_REPO, "refs_index.csv"), encoding="utf-8-sig")))
         rid = {r["file"]: i + 1 for i, r in enumerate(idx)}
         meta = {r["file"]: r for r in idx}
@@ -121,7 +122,7 @@ class Pack:
         drop = {r["file"] for r in csv.DictReader(open(pr, encoding="utf-8"))} if os.path.exists(pr) else set()
         drop = {r["file"] for r in csv.DictReader(open(pr, encoding="utf-8")) if r["decision"] == "제외"} if drop else set()
         mine = [u["file"] for u in used if u["ep"] == self.ep and u["file"] not in drop]
-        taken = {u["file"] for u in used if u["ep"] != self.ep}
+        taken = {u["file"] for u in used if u["ep"] != self.ep and u["ep"] not in reuse_from}
         by = {r["file"]: r for r in reads}
         if len(mine) < n:
             cand = [r for r in reads if r["gallery_ok"] and not r["needs_pose_check"] and not meta[r["file"]]["dup_of"]
@@ -129,6 +130,11 @@ class Pack:
                     and self._cast(r) and all(m.get("to") != "엑스트라" for m in r.get("mapping", []))]
             BODY = ("스타킹", "짧은 치마", "미니스커트", "미니 스커트", "하이힐", "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
             cand = [r for r in cand if not any(b in json.dumps(r, ensure_ascii=False) for b in BODY)]
+            if no_famous:
+                cand = [r for r in cand if not any("유명 작품" in f for f in (r.get("flags") or []))]
+            if reuse_from:   # 다른 트랙에서 쓴 참고 그림을 다시 쓸 때는 그 그림만 후보로(이미 눈으로 확인한 그림)
+                ok = {u["file"] for u in used if u["ep"] in reuse_from}
+                cand = [r for r in cand if r["file"] in ok]
             cand.sort(key=lambda r: (-prefer(r, meta[r["file"]]), rid[r["file"]]))
             # 무리(ResNet)가 고르게 섞이도록 돌아가며 뽑는다
             groups = {}
@@ -275,6 +281,7 @@ class Pack:
 3. 받은 그림은 checklist.csv의 '파일 이름' 그대로(WebP 권장) 저장해 한 번에 zip으로 보내 주세요. 크기는 자유, 페이지에서 맞춥니다.
 4. 참고 갤러리(g*)는 참고 그림의 구도·포즈·화풍만 가져와 인물을 시아·모아·하루·박사·주판봇·초파리로 바꿉니다. 원작 인물·로고·고유 의상, 그림 속 글자, 노출, 교복, 무기·피는 넣지 않습니다. 참고 그림의 설명은 한국어로 들어 있습니다.
 5. 갤러리 다시 그리기(r*)는 연구실 그림을 같은 장면 그대로 다른 화풍으로 다시 그립니다.
+5-1. 첨부 목록에 teacher_sheet.png가 있으면, 분류편 0 꾸러미의 첫 대화에서 만든 '작화 선생님 설정 시트'(분류편 0의 il_01) 그림을 그 이름으로 저장해 두었다가 첨부하세요.
 6. 직접 만들기 B(m*b)는 원리를 하나만 바꾼 비교 그림입니다. 바로 위 A 그림을 만든 같은 대화에 이어서 넣으세요. 차이가 약하면 새 대화에서 처음부터 만들어도 됩니다.
 7. 요청대로 나오지 않아도 그대로 보내 주세요. 페이지에 '실제 결과'로 있는 그대로 적습니다.
 8. 참고 그림(R번호.jpg)은 비공개 자료입니다. 이 zip을 공개 저장소나 다른 곳에 올리지 마세요.
@@ -294,8 +301,9 @@ class Pack:
                     z.write(os.path.join(REFS_REPO, "refs", refmap[a]), "attach/" + a)
                 elif a.startswith("a_"):
                     z.write(os.path.join(DATA_A, a), "attach/" + a)
-                else:
+                elif os.path.exists(os.path.join(BASE_DIR, a)):
                     z.write(os.path.join(BASE_DIR, a), "attach/" + a)
+                # 없는 첨부(예: teacher_sheet.png)는 이 꾸러미 안에서 먼저 만들어 저장하는 그림
         return zp, len(files), cnt
 
 
@@ -320,6 +328,6 @@ def make_redo(P, HOLD, REDO, zip_dir, tag="재요청1"):
                 z.write(os.path.join(REFS_REPO, "refs", refmap[a]), "attach/" + a)
             elif a.startswith("a_"):
                 z.write(os.path.join(DATA_A, a), "attach/" + a)
-            else:
+            elif os.path.exists(os.path.join(BASE_DIR, a)):
                 z.write(os.path.join(BASE_DIR, a), "attach/" + a)
     return zp

@@ -1,0 +1,42 @@
+# 대화 16 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, R038.jpg, haru_anime_base.png, haru_sheet.png, R548.jpg, moa_anime_base.png, moa_sheet.png, R200.jpg
+
+==================== g4_13.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R038의 구도·포즈·화풍 — 쌀 포대에 인쇄된, 파란 머리 남성이 나른하게 미소 짓는 순정만화풍 상반신 그림
+
+Illustration, square 1:1.
+Use the attached reference image 'R038.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 웹툰·순정만화풍 셀 채색, 가는 펜선, 파스텔 핑크 바탕, 재킷에 거친 질감 톤
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 남성 1명이 화면 왼쪽에 크게 배치, 오른쪽은 제목·정보 텍스트 영역, 세로형 포장 디자인 / 눈높이에서 약간 올려다봄, 상반신 / 몸을 살짝 비스듬히 틀고 고개를 기울여 내려다봄, 팔은 자연스럽게 내린 상태 / 반쯤 감은 눈, 은근한 미소, 볼 홍조의 여유롭고 매혹적인 표정 / 연분홍 단색 바탕에 하트와 원형 장식, 실제로는 마트 진열대의 쌀 포대 사진 / 정면의 고르고 평면적인 빛, 부드럽고 달콤한 분위기 / 소품: 파란 데님 느낌 재킷, 가는 목걸이, 귀걸이, 하트 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_14.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R548의 구도·포즈·화풍 — SNS 화면 속 분홍 니트 SD 인물의 아침 인사 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R548.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SNS 화면 캡처
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 휴대폰 화면 캡처 / — / 소품: 휴대폰 화면 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_15.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R200의 구도·포즈·화풍 — 다다미방 유리문 옆에 서서 눈을 감고 창밖 쪽을 향한 후드티 차림의 여성
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R200.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사풍 애니 일러스트, 부드러운 칠, 옅은 선, 차분한 녹색·민트 계열 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 매우 긴 세로 화면, 인물은 왼쪽, 오른쪽은 유리문과 바깥 풍경 / 눈높이에서 약간 위, 측면에 가까운 전신 / 똑바로 선 채 두 손을 후드티 앞주머니에 넣고 고개를 살짝 든 자세 / 눈을 감은 평온하고 편안한 표정 / 나무 기둥과 장지문이 있는 다다미방, 미닫이 유리문 너머 목재 툇마루와 초록 숲 / 오른쪽 창에서 들어오는 부드러운 자연광, 바닥에 햇빛 띠, 조용하고 상쾌한 아침 분위기 / 소품: 오버사이즈 민트색 후드티, 짧은 운동용 반바지, 민트색 운동화, 얇은 커튼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -3,8 +3,9 @@ import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 from site_builder import build, head, AUTHOR, E
 from content_g1 import EP as G1
-for ep in [G1]: build(ep, ROOT)
-rows = [("0", "RULE BASE — 규칙으로 조립해 그리기", None), ("1", "비지도·자기지도 — 얼굴 엔진으로 그리기", "01_unsupervised/"), ("2", "지도학습 — 이름표로 그리기, 노이즈에서 그림으로", None),
+from content_g0 import EP as G0
+for ep in [G0, G1]: build(ep, ROOT)
+rows = [("0", "RULE BASE — 규칙으로 조립해 그리기", "00_rule/"), ("1", "비지도·자기지도 — 얼굴 엔진으로 그리기", "01_unsupervised/"), ("2", "지도학습 — 이름표로 그리기, 노이즈에서 그림으로", None),
         ("3", "강화학습 — 고쳐 그리기", None), ("4", "에이전트 — 제작 에이전트", None), ("5", "자기 개선 — 자기 그림만 되먹이면", None)]
 h = [head("생성편 · 그리는 손 — 캐릭터 × 인공지능", 0, []), '<main class="wrap"><div class="cover">트랙 표지 준비 중</div><span class="tag make">생성편 · 그리는 손</span>',
      '<h1>줄이고, 되살리고, 그린다</h1><p class="kicker">캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업</p>', f'<p class="by">{AUTHOR}</p>',

@@ -1,0 +1,16 @@
+# 대화 15 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, R118.jpg
+
+==================== g3_12.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R118의 구도·포즈·화풍 — 챙 넓은 모자를 쓴 여성이 위 컷에서는 거절하고 아래 컷에서는 반기는 2컷 비교 밈 그림
+
+Illustration, square 1:1.
+Use the attached reference image 'R118.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 흑백 만화풍, 깔끔한 검은 선, 회색 평면 셀 톤, 단순한 명암
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로 2컷 분할, 왼쪽 정사각 컷에 같은 인물 1명씩, 오른쪽 여백에 큰 문구 배치 / 눈높이, 상반신 / 위 컷은 고개를 돌리고 손바닥을 들어 막는 거절 몸짓, 아래 컷은 정면을 보며 손가락으로 가리키는 몸짓 / 위 컷은 눈을 꼭 감고 찡그린 싫은 표정, 아래 컷은 눈웃음과 벌린 입의 밝고 만족한 표정 / 흰 배경, 오른쪽에 영어 문구 / 위쪽에서 오는 부드러운 빛, 모자 챙 아래로 얼굴에 그림자가 진 평이한 분위기 / 소품: 챙 넓은 모자, 긴 장갑, 가죽 어깨 갑옷, 목을 덮는 높은 깃 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

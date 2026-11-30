@@ -46,7 +46,7 @@ ST = {
  "photo_cos": "Art style: realistic photograph of fictional adult cosplay models (not resembling any real person) dressed as our characters, natural studio light, white seamless background.",
 }
 RULE = ("Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. "
-        "Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. "
+        "Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. "
         "Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. "
         "No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.")
 RATIO = {"16:9": "wide 16:9", "3:2": "wide 3:2", "4:3": "wide 4:3", "1:1": "square 1:1", "3:4": "vertical 3:4", "2:3": "vertical 2:3", "9:16": "tall vertical 9:16"}
@@ -111,7 +111,7 @@ class Pack:
         return s + RULE + "\n"
 
     # ---------- 참고 갤러리 고르기
-    def pick_refs(self, n, prefer, avoid_eps=(), no_famous=False, reuse_from=()):
+    def pick_refs(self, n, prefer, avoid_eps=(), no_famous=False, reuse_from=(), rating="15"):
         idx = list(csv.DictReader(open(os.path.join(REFS_REPO, "refs_index.csv"), encoding="utf-8-sig")))
         rid = {r["file"]: i + 1 for i, r in enumerate(idx)}
         meta = {r["file"]: r for r in idx}
@@ -125,12 +125,25 @@ class Pack:
         taken = {u["file"] for u in used if u["ep"] != self.ep and u["ep"] not in reuse_from}
         by = {r["file"]: r for r in reads}
         if len(mine) < n:
-            cand = [r for r in reads if r["gallery_ok"] and not r["needs_pose_check"] and not meta[r["file"]]["dup_of"]
-                    and "무기·피" not in (r.get("flags") or []) and r["file"] not in taken and r["file"] not in mine and r["file"] not in drop
+            def young(r):
+                ppl = []
+                for p_ in r.get("people") or []:
+                    ppl += p_ if isinstance(p_, list) else [p_]
+                return any(isinstance(p_, dict) and p_.get("looks_young") for p_ in ppl)
+            BODYW = ("스타킹", "하이힐", "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
+            def ok15(r):   # 15세 이상 기준(2026-12-01): 유명 작품·실존 인물·노출(성인)·무기는 구도·화풍 참고로 허용. 어려 보이는 그림은 노출·몸 강조가 없을 때만
+                f = r.get("flags") or []
+                if any("읽기 거절" in x for x in f) or (r.get("exclude_reason") or "").startswith("읽기 거절"):
+                    return False
+                if young(r) and ("노출" in f or any(w_ in json.dumps(r, ensure_ascii=False) for w_ in BODYW)):
+                    return False
+                return True
+            base_ok = (lambda r: r["gallery_ok"] and not r["needs_pose_check"] and "무기·피" not in (r.get("flags") or [])) if rating == "strict" else ok15
+            cand = [r for r in reads if base_ok(r) and not meta[r["file"]]["dup_of"]
+                    and r["file"] not in taken and r["file"] not in mine and r["file"] not in drop
                     and self._cast(r) and all(m.get("to") != "엑스트라" for m in r.get("mapping", []))]
-            BODY = ("스타킹", "하이힐",   # 짧은 치마는 거르지 않는다(2026-12-01 확정)
-                    "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
-            cand = [r for r in cand if not any(b in json.dumps(r, ensure_ascii=False) for b in BODY)]
+            if rating == "strict":
+                cand = [r for r in cand if not any(b in json.dumps(r, ensure_ascii=False) for b in BODYW)]
             if no_famous:
                 cand = [r for r in cand if not any("유명 작품" in f for f in (r.get("flags") or []))]
             if reuse_from:   # 다른 트랙에서 쓴 참고 그림을 다시 쓸 때는 그 그림만 후보로(이미 눈으로 확인한 그림)

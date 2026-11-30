@@ -119,5 +119,5 @@ if __name__ == "__main__":
     if "--redo" in sys.argv:
         from req_lib import make_redo
         import results_g1 as RS
-        print(make_redo(P, RS.HOLD, RS.REDO, "/home/claude/request_zips"))
+        print(make_redo(P, RS.REVIEW, RS.REDO, "/home/claude/request_zips"))
     print(len(P.items), nconv, cnt, zp)

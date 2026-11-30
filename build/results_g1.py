@@ -37,6 +37,7 @@ CAP = {
  "g7_31": "어두운 카페에서 케이크 접시를 들고 돌아보는 시아",
  "g7_32": "실사풍 박사(가상의 성인 모델) 표정·자세 시트",
  "g7_33": "얼음 위에서 물범과 함께 상자를 나르는 시아·모아·하루",
+ "g3_14": "SNS 앱 화면 틀 안에 들어간 시아의 흑백 초상(앱 로고와 글자가 함께 들어감)",
  "g7_34": "카페 테라스 앞에 롱원피스 차림으로 선 모아 — 실사에 가까운 화풍",
 }
 RESULT = {
@@ -55,7 +56,7 @@ RESULT = {
  "m7_1b": "하루가 막던 손을 내리고 주판봇이 핀을 꽂는다. 다만 핀이 지도 가장자리로 갔는지, 초안 얼굴이 흐트러졌는지는 그림에 드러나지 않는다.",
  "m7_2b": "초안 얼굴이 모아와 거의 같아졌다 — 붐비는 자리에서 뽑으면 기존 인물을 닮는다는 차이가 잘 보인다.",
 }
-HOLD = {
+REVIEW = {  # 2026-12-01 회원님 결정: 일단 그대로 싣고 사후 검토 (원래 보류 까닭)
  "g3_14": "SNS 회사 로고와 화면 글자가 그대로 들어갔다",
  "r2_04": "모아가 짧은 치마·리본 넥타이·흰 양말 차림 — 교복 느낌",
  "r5_09": "모아가 짧은 치마·리본 넥타이·흰 양말 차림 — 교복 느낌",
@@ -67,3 +68,5 @@ REDO = {
  "r5_09": "Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.",
  "r5_10": "Moa must wear her lab outfit: camel cardigan, white blouse, white frilled apron and a LONG navy skirt reaching the ankles; no short skirt, no white socks.",
 }
+
+HOLD = {}   # 싣지 않을 그림 없음 — REVIEW 목록은 사후 검토 대상

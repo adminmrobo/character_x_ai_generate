@@ -1,0 +1,31 @@
+# 대화 19 · 참고 갤러리 · 2장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, R154.jpg, haru_anime_base.png, haru_sheet.png, R214.jpg
+
+==================== g4_19.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R154의 구도·포즈·화풍 — 전통 복식 차림 여성 사진과 고대 벽화 속 앉은 인물을 좌우로 나란히 놓은 비교 이미지
+
+Illustration, square 1:1.
+Use the attached reference image 'R154.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 왼쪽은 실사 사진, 오른쪽은 색이 바래고 갈라진 고대 벽화풍으로 굵은 윤곽선과 황토·적갈색 평면 채색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각형 화면을 좌우 2분할, 왼쪽은 선 인물 전신 중앙 배치, 오른쪽은 앉은 인물을 벽화 일부로 크롭 / 왼쪽은 눈높이 정면 전신, 오른쪽은 약간 측면에서 본 앉은 전신 / 왼쪽은 반듯이 서서 한 손을 소매 안에 넣은 자세, 오른쪽은 단 위에 무릎 꿇고 앉아 두 손을 앞으로 모은 자세 / 왼쪽은 잔잔한 미소, 오른쪽은 고개를 살짝 숙인 차분한 표정 / 왼쪽은 흰 단색 배경, 오른쪽은 얼룩진 황토색 벽면과 붉은 평상 / 왼쪽은 흰 배경의 고른 스튜디오 조명, 오른쪽은 별도 광원 없이 평면적이고 바랜 따뜻한 색감 / 소품: 갈색 긴 저고리(붉은 문양 깃·소매·단), 흰 주름치마, 흰 머릿수건, 허리끈, 고깔 모양 모자, 점무늬 겉옷 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_20.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R214의 구도·포즈·화풍 — 판타지 대지를 배경으로 모험가 소녀가 하늘을 올려다보는 애니풍 포스터 4종 모음
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R214.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 선명한 셀 채색 애니 일러스트, 섬세한 선, 채도 높은 파랑과 초록, 배경 미술의 밀도가 높음
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 2x2 격자의 세로형 포스터 4장, 각 장마다 인물 1명을 중앙이나 약간 옆에 크게 배치하고 남는 공간에 제목 빈 여백를 둠 / 약간 아래에서 올려다봄, 전신 또는 무릎 위 거리 / 한 손으로 모자 챙을 잡고 먼 곳을 바라봄, 한 발을 바위에 올리거나 지도를 펼쳐 듦, 배낭끈을 쥐고 걸어 나가는 몸짓 / 입을 벌리고 웃는 설렘과 기대, 밝고 들뜬 표정 / 푸른 하늘과 뭉게구름, 나뭇가지, 폭포와 절벽, 고대 유적과 성, 눈 덮인 산, 새들 / 맑은 낮의 위쪽 햇빛, 나뭇잎 틈으로 드는 빛, 상쾌하고 희망찬 분위기 / 소품: 깃털 달린 탐험 모자, 고글, 가죽 배낭과 침낭 롤, 나침반, 종이 지도, 가죽 벨트와 파우치 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,29 @@
+# 대화 15 · 참고 갤러리 · 2장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, R060.jpg, sia_anime_base.png, sia_sheet.png, R127.jpg
+
+==================== g2_09.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R060의 구도·포즈·화풍 — 곱슬 장발 가발을 쓴 바로크풍 남성의 흑백 선화 흉상과 명언 배너
+
+Illustration, square 1:1.
+Use the attached reference image 'R060.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 흑백 선화, 균일하고 깔끔한 펜선, 머리카락은 물결 곡선으로 표현, 채색과 명암 없음, 인포그래픽형 붉은 배너
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로에 가까운 정사각 화면, 하단에 비스듬한 붉은 띠와 상단에 분홍 글상자 / 눈높이, 상반신 흉상, 정면에서 살짝 비낀 각도 / 몸을 거의 정면으로 두고 어깨를 편 채 움직임 없이 선 초상 자세 / 입을 다문 차분하고 진지한, 약간 엄격한 표정 / 흰 단색 배경, 하단에 붉은 사선 띠 / 명암이 없는 평면적인 빛, 담백한 분위기 / 소품: 곱슬 장발 가발, 목을 감싼 천 깃(크라바트), 붉은 사선 배너, 분홍 반투명 글상자 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_10.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R127의 구도·포즈·화풍 — 긴 초록 머리 여성이 아이스크림·음료·디저트·스파클러를 즐기는 5컷 캐릭터 시트
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R127.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색, 깔끔한 선, 단순한 2단 그림자, 머리카락 하이라이트 강조
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형 한 장에 같은 인물 5컷 배치. 가운데 전신 1컷, 네 모서리에 상반신 4컷 / 대체로 눈높이. 가운데는 약간 위에서 본 전신, 나머지는 상반신 클로즈업 / 아이스크림 핥기, 빨대로 음료 마시기, 숟가락으로 젤리 먹기, 뒤돌아보며 스파클러로 하트 그리기, 머리 넘기며 다리 교차해 서기 / 졸린 듯 반쯤 감긴 눈, 나른하고 만족스러운 미소, 장난스럽게 씩 웃기 / 흰 배경, 스파클러 컷만 남색 밤하늘 원형 배경 / 대부분 부드러운 정면광의 밝은 톤, 스파클러 컷만 어두운 밤 배경에 따뜻한 점광원 / 소품: 2단 아이스크림 콘, 빨대 꽂힌 음료 컵, 숟가락과 젤리 디저트, 스파클러, 검은 숄더백, 스니커즈 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

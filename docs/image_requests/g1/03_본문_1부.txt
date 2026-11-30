@@ -1,0 +1,68 @@
+# 대화 03 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, jupanbot_ref_genspark_v0.png, doctor_sheet.png
+
+==================== s1_1.webp (본문 · 1부)
+그림 설명: 닮은 얼굴은 가까이 놓인다
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: the making track — an art studio with canvases, sketchbooks and easels, warm colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: face sketches pinned on a big corkboard; similar faces are pinned close together, very different faces far apart; Haru measures the distance with a string, the Fruit Fly holds the other end
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s1_2.webp (본문 · 1부)
+그림 설명: 깃발 꽂기 → 모이기 → 옮기기
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: the making track — an art studio with canvases, sketchbooks and easels, warm colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: three-panel layout without borders: Sia sticks four colored pins on the board; face sketches slide toward the nearest pin; Moa and AbaBot move each pin to the middle of its group
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m1_2b.webp (직접 만들기 B · 1부)
+그림 설명: 핀을 옮기지 않으면
+(바로 위 s1_2.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 핀이 그대로인가 · 무리 모양이 어색한가)
+
+Same image. Change only: in the third panel the pins stay where they were stuck instead of moving to the middle of their groups. Keep the same characters, framing, outfits and art style.
+
+==================== s1_3.webp (본문 · 1부)
+그림 설명: 무리의 평균 얼굴을 엔진이 그린다
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: the making track — an art studio with canvases, sketchbooks and easels, warm colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a stack of face sketches is poured into a small brass machine; out comes one soft blurry average face on a canvas, not identical to any sketch; Haru and the Professor compare it with the pile
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m1_1b.webp (직접 만들기 B · 1부)
+그림 설명: 평균 대신 한 장을 골라 오면
+(바로 위 s1_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 또렷한 한 장인가 · 평균 얼굴의 흐림이 사라졌나)
+
+Same image. Change only: the machine outputs one sharp existing sketch copied exactly instead of a soft average face. Keep the same characters, framing, outfits and art style.
+
+==================== s1_4.webp (본문 · 1부)
+그림 설명: 축을 많이 쓴다고 늘 낫지 않다
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: the making track — an art studio with canvases, sketchbooks and easels, warm colors; white or very light background.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Sia looks through glasses with more and more lenses stacked on them; after a few lenses the view gets cluttered with tiny details (tilted heads, small expressions); the Fruit Fly removes some lenses
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

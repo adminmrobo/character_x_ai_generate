@@ -1,0 +1,16 @@
+# 대화 25 · 참고 갤러리 · 1장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png, R305.jpg
+
+==================== g7_34.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R305의 구도·포즈·화풍 — 카페 테라스에서 핸드백을 들고 서 있는 여성의 전신 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R305.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색에 반실사 배경, 얇고 깔끔한 선, 파랑과 흰색 대비, 부드러운 하이라이트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 인물이 화면 높이를 거의 채움 / 눈높이, 약간 정면, 전신 / 차렷에 가깝게 선 자세, 한 손으로 핸드백 손잡이를 쥐고 반대 팔은 등 뒤로, 다리는 가지런함 / 무표정에 가까운 차분한 얼굴, 볼 홍조, 정면 응시 / 유리창이 있는 카페 테라스, 테이블과 의자, 화분, 흐린 도시 풍경(심도 효과) / 뒤쪽 오른편에서 들어오는 밝은 낮 햇빛, 역광 느낌, 바닥에 그림자, 화사하고 맑은 분위기 / 소품: 흰색 퀼팅 핸드백, 흰 레이스 곱창 머리끈, 프릴 원피스와 흰 리본, 흰색 플랫폼 메리제인 구두, 레이스 천 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above; focus on the face and expression.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

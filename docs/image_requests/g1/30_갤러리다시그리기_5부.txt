@@ -1,0 +1,27 @@
+# 대화 30 · 갤러리 다시 그리기 · 2장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: moa_anime_base.png, moa_sheet.png, a_01059.webp, a_01070.webp
+
+==================== r5_09.webp (갤러리 다시 그리기 · 5부)
+그림 설명: 연구실 그림 a_01059.webp를 'semi' 화풍으로 다시 그림 — 같은 표정을 여러 화풍으로 — 얼굴 엔진이 덜 본 화풍 자료
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_01059.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: semi-realistic anime illustration, soft painterly shading, realistic skin tones and fabric texture, cinematic lighting.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== r5_10.webp (갤러리 다시 그리기 · 5부)
+그림 설명: 연구실 그림 a_01070.webp를 'manga_bw' 화풍으로 다시 그림 — 같은 표정을 여러 화풍으로 — 얼굴 엔진이 덜 본 화풍 자료
+
+Illustration, square 1:1.
+Redraw the attached lab image 'a_01070.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.
+Art style: black-and-white manga page, hard ink lines, halftone screentone dots, dramatic speed lines.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the same scene as the attached lab image
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Camera at eye level or a gentle angle — no low-angle shots that emphasize legs, hips or chest; modest, fully covered outfits; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

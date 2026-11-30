@@ -131,11 +131,11 @@ class Pack:
                     ppl += p_ if isinstance(p_, list) else [p_]
                 return any(isinstance(p_, dict) and p_.get("looks_young") for p_ in ppl)
             BODYW = ("스타킹", "하이힐", "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
-            def ok15(r):   # 15세 이상 기준(2026-12-01): 유명 작품·실존 인물·노출(성인)·무기는 구도·화풍 참고로 허용. 어려 보이는 그림은 노출·몸 강조가 없을 때만
+            def ok15(r):   # 15세 이상 기준(2026-12-01): 유명 작품·실존 인물·노출(성인)·무기는 구도·화풍 참고로 허용. 어려 보이는 그림은 노출이 없을 때만
                 f = r.get("flags") or []
                 if any("읽기 거절" in x for x in f) or (r.get("exclude_reason") or "").startswith("읽기 거절"):
                     return False
-                if young(r) and ("노출" in f or any(w_ in json.dumps(r, ensure_ascii=False) for w_ in BODYW)):
+                if young(r) and "노출" in f:   # '어려 보임'은 대부분 화풍 탓이므로 노출이 없으면 쓴다(2026-12-01). 어려 보임 + 노출만 뺀다
                     return False
                 return True
             base_ok = (lambda r: r["gallery_ok"] and not r["needs_pose_check"] and "무기·피" not in (r.get("flags") or [])) if rating == "strict" else ok15

@@ -128,7 +128,8 @@ class Pack:
             cand = [r for r in reads if r["gallery_ok"] and not r["needs_pose_check"] and not meta[r["file"]]["dup_of"]
                     and "무기·피" not in (r.get("flags") or []) and r["file"] not in taken and r["file"] not in mine and r["file"] not in drop
                     and self._cast(r) and all(m.get("to") != "엑스트라" for m in r.get("mapping", []))]
-            BODY = ("스타킹", "짧은 치마", "미니스커트", "미니 스커트", "하이힐", "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
+            BODY = ("스타킹", "하이힐",   # 짧은 치마는 거르지 않는다(2026-12-01 확정)
+                    "허벅지", "다리를 꼬", "다리 꼬", "타이츠", "가터", "몸매", "곡선", "팔을 머리", "두 팔을 올", "가슴")
             cand = [r for r in cand if not any(b in json.dumps(r, ensure_ascii=False) for b in BODY)]
             if no_famous:
                 cand = [r for r in cand if not any("유명 작품" in f for f in (r.get("flags") or []))]

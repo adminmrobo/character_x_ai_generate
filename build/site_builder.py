@@ -243,7 +243,7 @@ def index_page(ep):
         h.append('<div class="goals"><h3>이 편의 학습 목표 — 다 읽고 나면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(g)} <span class="small">({E(w)})</span></li>' for g, w in ep["goals_ep"]) + "</ol>"
                  + (f'<p class="small">{E(ep["reading"])}</p>' if ep.get("reading") else "") + "</div>")
     if ep.get("sources_ep"):
-        h.append('<h2>이론과 적용 — 이 편이 기대는 두 콘텐츠</h2><table><tr><th>구분</th><th>콘텐츠</th><th>이 편에서 쓰는 부분</th></tr>' + "".join(f'<tr><td>{E(a)}</td><td><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></td><td>{E(c)}</td></tr>' for a, t, u, c in ep["sources_ep"]) + "</table>")
+        h.append('<h2>이론적 배경과 적용 대상</h2><table><tr><th>구분</th><th>콘텐츠</th><th>이 편에서 다루는 내용</th></tr>' + "".join(f'<tr><td>{E(a)}</td><td><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></td><td>{E(c)}</td></tr>' for a, t, u, c in ep["sources_ep"]) + "</table>")
     h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
     if ep.get("flow"):
         h.append('<h2>전체 흐름 — 1부부터 6부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")

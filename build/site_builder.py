@@ -168,7 +168,12 @@ def part_page(ep, i, p):
     if p.get("cast"):
         parts.append('<h2 id="cast">처음 만나는 사람들</h2><div class="cast">' + "".join(f'<div class="cm"><img src="../assets/chars/{w}_{e}.webp" alt="{E(n)}" width="64" height="64"><div><b style="color:{COLOR.get(w, "#1f3a5f")}">{E(n)}</b><p>{E(d)}</p></div></div>' for w, n, e, d in p["cast"]) + "</div>")
     parts.append(f'<h2 id="task">오늘의 과제</h2>{talk(p["talk"])}')
-    parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
+    if p.get("recap"):
+        rc = p["recap"]
+        parts.append('<h2 id="recap">복습 — 지난 콘텐츠에서 배운 것</h2><p class="small">' + " · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a>' for t, u in rc.get("links", [])) + "</p>" + talk(rc["lines"]))
+        parts.append('<h2 id="map">작화 선생님의 3D 설명 — 사진 구분에서는 어떻게 되나</h2>' + talk(rc["ask"]) + talk(rc["teacher"]) + f'<p>{E(p["map_intro"])}</p>')
+    else:
+        parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
     if p.get("engine"):
@@ -205,6 +210,8 @@ def part_page(ep, i, p):
     parts.append("".join(nav) + "</div></main>")
     parts.append(f'<footer><div class="wrap">{ep["footer"]}</div></footer>')
     parts.append(f'<script src="../assets/js/{ep["scenes_js"]}"></script>')
+    for js in p.get("extra_js", []):
+        parts.append(f'<script src="../assets/js/{js}"></script>')
     if p.get("steps_js"):
         parts.append(f'<script src="../assets/js/{p["steps_js"]}"></script>')
     parts.append(PAGE_JS)

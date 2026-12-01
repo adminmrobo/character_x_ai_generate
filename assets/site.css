@@ -92,3 +92,4 @@ details.fold{border:1px solid var(--line);border-radius:10px;padding:8px 14px;ma
 .cast{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cm{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:8px 10px}.cm img{width:64px;height:64px;border-radius:12px;flex:none}.cm p{margin:2px 0 0;font-size:14px}
 @media(max-width:640px){.cast{grid-template-columns:1fr}}
 .lead{background:#fff8ec;border-radius:10px;padding:8px 14px;margin:8px 0 12px;font-size:15px}.lead p{margin:3px 0}.lead b{color:#8a5a12;margin-right:6px}
+.out table{display:block;overflow-x:auto;max-width:100%}

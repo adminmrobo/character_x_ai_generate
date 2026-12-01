@@ -1,0 +1,75 @@
+# -*- coding: utf-8 -*-
+"""생성편 5 그림 장면 글 (requests_g5.py가 읽는다). 시리즈 결말: 같은 장면이 점점 바래다가 마지막에 다시 다채로워진다"""
+MOOD = "Mood: the same studio scene repeated like generations, slowly fading toward gray and sameness, then bursting back into rich color at the end; white or very light background. No text anywhere."
+STYLE = "warm"
+ALL = ["haru", "sia", "moa", "doctor", "fly", "bot"]
+COVERS = [
+ ("cover_index", 0, "생성편 5 표지 — 복사본이 점점 바래다 다시 다채로워지는 작업실", ALL + ["teacher", "newbie"], "a sunny studio: a row of five identical easels from left to right, each painting a slightly more faded copy of the previous one, until the last easel where Haru, Sia, Moa, the new part-timer and the Drawing Teacher repaint it in vivid colors; AbaBot stands up holding a recruitment poster with only a silhouette, the Professor and the Fruit Fly cheer"),
+ ("cover_p1", 1, "1부 표지", ["bot", "haru"], "AbaBot feeds a painting back into a copy machine and the copies come out paler; Haru holds the stack"),
+ ("cover_p2", 2, "2부 표지", ["bot", "moa"], "AbaBot cuts a line off a checklist with scissors while Moa points at a smudged drawing slipping through"),
+ ("cover_p3", 3, "3부 표지", ["bot", "fly"], "two glass urns, one filling up with red balls and one with blue balls; AbaBot and the Fruit Fly drop balls in"),
+ ("cover_p4", 4, "4부 표지", ["haru"], "a row of framed portraits that become more and more alike and paler; Haru reads a meter in front of them"),
+ ("cover_p5", 5, "5부 표지", ["bot", "teacher"], "AbaBot holds a hardened drawing in one hand and his old formula sheet in the other, both look the same; the Drawing Teacher smiles behind him"),
+ ("cover_p6", 6, "6부 표지", ["haru", "sia", "moa"], "beside a collapsed sand castle, Haru, Sia and Moa bring buckets of fresh colorful sand and start rebuilding"),
+ ("cover_p7", 7, "7부 표지", ALL + ["newbie"], "AbaBot stands up and pins a recruitment poster (silhouette only) on the lab bulletin board; everyone gathers around a map to choose where the next character will stand"),
+ ("cover_p8", 8, "연습장 표지", ALL, "four workbenches with generation counters, prescription dials, a diversity meter and a recruitment desk with a map"),
+]
+BODY = {
+ 1: [("고른 얼굴 = 다음 세대 자료", ["bot", "haru"], "AbaBot keeps only the neatest portraits from a pile and feeds them back into the drawing machine"),
+     ("처음 몇 세대는 점수가 오른다", ["bot", "fly"], "a score lamp glows brighter after the first rounds; AbaBot cheers"),
+     ("고르는 기준이 곧 방향", ["haru", "doctor"], "a narrow sieve lets only one kind of portrait through; the Professor points at it"),
+     ("버려진 얼굴의 자리", ["moa", "fly"], "discarded unusual portraits pile up in a bin; Moa picks one up")],
+ 2: [("자주 틀리는 항목을 뺀다", ["bot", "moa"], "AbaBot crosses out the most-failed line of a checklist"),
+     ("자주 통과한 모양을 굳힌다", ["bot", "fly"], "a stamp carved in the shape of the most common portrait"),
+     ("점검표가 짧아진다", ["haru", "bot"], "the checklist shrinks from three lines to two; Haru frowns"),
+     ("스스로 고친 규칙은 스스로 못 본다", ["doctor", "moa"], "the Professor holds the original longer checklist next to a smudged portrait that passed the shorter one")],
+ 3: [("많이 뽑힌 것이 더 뽑힌다", ["fly", "bot"], "a red ball is drawn and two red balls go back into the urn"),
+     ("같은 출발, 다른 결말", ["haru", "sia"], "six urns that started the same now hold very different mixes of red and blue"),
+     ("처음의 우연이 화풍을 정한다", ["moa", "fly"], "a single early brush stroke decides the style of a whole gallery wall"),
+     ("굳은 뒤에는 바꾸기 어렵다", ["bot", "doctor"], "AbaBot tries to push a hardened clay statue into a new shape and fails")],
+ 4: [("세대 단추", ["haru", "bot"], "Haru presses a big generation button; a new row of portraits appears"),
+     ("퍼짐이 준다", ["haru", "fly"], "a scatter of colored dots on a board shrinks into a small cluster"),
+     ("드문 얼굴부터 사라진다", ["doctor", "haru"], "the Professor's portrait at the edge of the board fades out first"),
+     ("점수는 높아 보이는데", ["bot", "sia"], "AbaBot shows a perfect score lamp while every portrait on the wall looks the same; Sia sighs")],
+ 5: [("굳은 엔진의 얼굴", ["bot"], "the drawing machine prints the same face again and again"),
+     ("생성 0 조립 얼굴과 나란히", ["bot", "haru"], "the printed face is laid next to a simple parts-assembled face from the first episode; they look alike"),
+     ("주판봇의 깨달음", ["bot", "teacher"], "AbaBot realizes it is his old formula; the Drawing Teacher pats his screen"),
+     ("무엇이 빠졌나", ["doctor", "fly"], "an empty spot on the map where a new character should stand")],
+ 6: [("새 그림 섞기", ["fly", "moa"], "the Fruit Fly pours fresh reference pictures into the machine's tray"),
+     ("사람이 고르기", ["haru", "doctor"], "Haru picks an unusual portrait from the discard bin and puts it back"),
+     ("일부러 빈 곳 탐험", ["sia", "fly"], "Sia walks into an empty corner of the floor map with a lantern"),
+     ("셋을 함께", ["haru", "sia", "moa"], "the board of dots spreads out again in many colors")],
+ 7: [("자동화가 맡는 것", ["bot", "fly"], "AbaBot happily runs the repeating machines: copying, checking, fixing"),
+     ("사람이 맡는 것", ["haru", "teacher"], "Haru and the Drawing Teacher discuss a map with a question mark over an empty spot"),
+     ("분류 5와 한 화면", ["judges", "doctor"], "two windows side by side: the records room with a reopened encyclopedia and the studio with colorful easels"),
+     ("새 일일 알바 모집 공고", ["bot", "newbie"], "AbaBot pins a new recruitment poster; the new part-timer from last time waves at it")],
+}
+B = {
+ 1: [("s1_1", "전부 남긴다면", "AbaBot keeps every portrait, not only the neatest ones.", "모든 그림이 남았나"),
+     ("s1_4", "버리지 않는다면", "the unusual portraits go back on the shelf instead of the bin.", "선반에 다시 놓였나")],
+ 2: [("s2_1", "항목을 지키면", "AbaBot keeps the checklist line and fixes the drawing instead.", "줄이 남았나"),
+     ("s2_4", "처음 점검표로", "the Professor checks with the original list and stops the smudged portrait.", "막혔나")],
+ 3: [("s3_2", "모두 같은 결말", "all six urns end up with the same mix.", "여섯이 같은가"),
+     ("s3_4", "굳기 전에", "AbaBot reshapes the clay while it is still soft.", "모양이 바뀌었나")],
+ 4: [("s4_2", "퍼짐이 지켜지면", "the dots stay spread over the whole board.", "점이 퍼져 있나"),
+     ("s4_3", "드문 얼굴이 남으면", "the Professor's portrait stays bright at the edge.", "박사 그림이 남았나")],
+ 5: [("s5_2", "다르다면", "the printed face looks clearly different from the assembled face.", "달라 보이나"),
+     ("s5_4", "빈 곳이 채워지면", "a new character stands on the spot.", "자리가 채워졌나")],
+ 6: [("s6_1", "새 그림 없이", "the tray stays empty and the board stays shrunk.", "판이 그대로인가"),
+     ("s6_3", "탐험하지 않으면", "Sia stays in the bright center and the corner stays dark.", "구석이 어두운가")],
+ 7: [("s7_2", "사람이 빠지면", "the map has no one discussing it and the question mark fades.", "물음표가 흐려졌나"),
+     ("s7_4", "공고가 없다면", "the bulletin board is empty and AbaBot sits.", "게시판이 비었나")],
+}
+IL = [
+ (1, "복사본이 점점 흐려지는 복사기", ["bot"], "copies getting paler from a copy machine"),
+ (3, "빨간 공이 가득한 항아리와 파란 공이 가득한 항아리", ["fly"], "two urns full of red and blue balls"),
+ (4, "같은 얼굴이 줄지어 반복되며 바래는 액자들", ["haru"], "a row of faded identical portraits"),
+ (6, "무너진 모래성 옆에서 다시 쌓기 시작하는 세 사람", ["haru", "sia", "moa"], "rebuilding a sand castle"),
+ (7, "일어서서 다시 그리기 시작하는 주판봇", ["bot"], "AbaBot standing up at an easel with a fresh canvas"),
+ (0, "고정 장면 ① 연구실 단체 사진 — 세대 1(다채로움)", ALL + ["newbie", "teacher"], "a group photo in full color; white background"),
+ (0, "고정 장면 ① 연구실 단체 사진 — 세대 10(바래고 비슷해짐)", ALL + ["newbie", "teacher"], "the same group photo but desaturated and everyone's pose and expression strangely identical; white background"),
+ (0, "고정 장면 ① 연구실 단체 사진 — 처방 뒤(다시 다채로움)", ALL + ["newbie", "teacher"], "the same group photo bursting back into color with everyone in their own pose; white background"),
+ (0, "고정 장면 ② 주판봇의 작업대 — 생성편 5판", ["bot"], "AbaBot's workbench: an abacus, a copy machine, two urns, a recruitment poster"),
+ (0, "마지막 그림 — 분류 0·생성 0 패러디 장면과 같은 구도, 일어선 주판봇", ALL + ["teacher"], "the same composition as the very first episode's opening scene in the lab, but now AbaBot stands up proudly in the center holding a blank canvas, everyone around him smiling; warm colors"),
+]
+KEYS = ("반복", "여러", "비교", "전후", "과정", "변화", "단체", "모래", "복사")

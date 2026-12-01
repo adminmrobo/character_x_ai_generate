@@ -1,0 +1,42 @@
+# 대화 25 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, R029.jpg, sia_anime_base.png, sia_sheet.png, R151.jpg, R028.jpg
+
+==================== g7_40.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R029의 구도·포즈·화풍 — 후드와 각진 가면을 쓴 인물이 권총을 세워 든 갈색 톤 포스터
+
+Illustration, square 1:1.
+Use the attached reference image 'R029.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 사진 합성. 세피아·갈색 단색 톤이고, 인물에 흰 테두리를 둘러 스티커처럼 오려 붙인 느낌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 정사각형. 인물이 화면 아래 중앙~오른쪽을 차지하고 위쪽에 제목 빈 여백를 위한 여백이 있다 / 눈높이에서 약간 아래, 상반신 클로즈업 / 몸을 살짝 비스듬히 돌리고, 장갑 낀 오른손으로 권총을 얼굴 옆에 수직으로 세워 듦 / 가면으로 표정이 가려져 무표정하고 위압적임 / 적갈색 단색 배경에 중앙에서 퍼지는 방사형 빛줄기 / 위쪽 정면에서 오는 약한 빛과 깊은 그림자. 어둡고 긴장감 있는 분위기에 뒤쪽 방사형 빛줄기 / 소품: 후드 망토, 다면체 가면, 가죽 장갑 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_41.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R151의 구도·포즈·화풍 — 아래에서 올려다본 구도의 SD 캐릭터가 시큰둥한 반쯤 감은 눈으로 위를 바라보는 짤 그림
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R151.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): SD(치비) 개그 만화체 셀 채색, 굵고 일정한 검은 외곽선, 단순한 2단 명암, 파스텔 톤 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 얼굴과 상반신이 화면 아래쪽을 크게 채우고 위쪽은 하늘색 여백, 왼쪽 위에 말줄임표 효과, 거의 정사각형 비율 / 아래에서 올려다봄(강한 로우앵글), 얼굴~어깨 클로즈업 / 고개를 뒤로 젖혀 턱을 들고 위를 바라봄, 몸은 살짝 비스듬함 / 반쯤 감긴 눈에 무심하고 시큰둥한 표정, 아무 감흥 없는 무표정 개그 / 단색 하늘색 배경(SNS 게시물 화면 캡처 안에 있음) / 위쪽에서 오는 부드러운 정면광, 턱 아래 연한 그림자, 밝고 가벼운 분위기 / 소품: 물방울 모양 붉은 귀걸이, 금색 테두리 흰 코트, 붉은 보석 단추, 말줄임표 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_42.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R028의 구도·포즈·화풍 — 정장 차림 남성이 빨강·파랑 카드 두 장을 들고 은근한 미소를 짓는 밈 이미지
+
+Illustration, square 1:1.
+Use the attached reference image 'R028.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 실사 사진 컷아웃, 인물 테두리에 흰 손그림 외곽선, 단색 그래픽 배경과 합성한 밈·포스터 느낌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 정사각형 화면, 인물이 중앙 하단에 배치되고 카드 든 손이 왼쪽 앞으로 나옴, 위쪽 여백에 제목 / 눈높이, 상반신 클로즈업 / 오른손으로 카드 두 장을 얼굴 옆에 들어 보이며 상대에게 제안하는 몸짓, 몸은 살짝 비스듬함 / 입꼬리만 올린 여유롭고 속을 알 수 없는 미소, 시선은 화면 오른쪽 옆 / 짙은 청록 단색 배경, 뒤쪽에 큰 원과 방사형 집중선 / 정면에서 오는 부드러운 실내광, 차분하고 약간 어두운 분위기 / 소품: 빨간 카드, 파란 카드, 정장과 넥타이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

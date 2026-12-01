@@ -1,0 +1,43 @@
+# 대화 13 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R274.jpg, haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, R472.jpg, R092.jpg
+
+==================== g1_04.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R274의 구도·포즈·화풍 — 같은 단발 여성 인물을 '아침/밤' 두 컷으로 대비한 비교 그림
+
+Illustration, square 1:1.
+Use the attached reference image 'R274.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 셀 채색 애니풍, 가는 갈색 선, 수채 느낌의 옅은 하늘색 그림자, 볼에 홍조
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 두 컷을 좌우로 나란히 배치, 컷마다 한 명, 위쪽에 제목 띠 / 왼쪽은 눈높이 상반신, 오른쪽은 약간 위에서 내려다본 상반신 / 왼쪽은 팔짱을 끼고 몸을 비튼 자세, 오른쪽은 양팔을 아래로 짚고 앞으로 몸을 기울인 자세 / 왼쪽은 볼을 부풀린 채 옆으로 흘겨보는 뾰로통한 얼굴, 오른쪽은 입을 살짝 벌리고 정면을 보는 놀란 얼굴 / 무늬 없는 흰 배경 / 흰 배경에 고르게 퍼지는 부드러운 빛, 그림자가 약함 / 소품: 완장, 셔츠 리본, 고양이 귀 머리띠, 흰 티셔츠와 끈 원피스 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_05.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R472의 구도·포즈·화풍 — 세 나라의 상징 동물과 인물을 나란히 그린 비교 그림(국기)
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R472.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 귀여운 플랫 일러스트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 전신 가로 세 줄 / 동물을 껴안음 / 소품: 용, 판다, 호랑이, 곰, 시바견 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g1_06.webp (참고 갤러리 · 1부)
+그림 설명: 참고 R092의 구도·포즈·화풍 — 아늑한 실내 벽난로 앞에 대가족처럼 모여 찍은 단체 기념사진 구도의 표지 일러스트
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R092.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 고밀도 반실사풍 애니 일러스트. 섬세한 선, 부드러운 그라데이션 채색, 옷 주름과 머리카락을 세밀하게 묘사, 따뜻한 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 14명이 소파를 중심으로 3~4단 피라미드형으로 빽빽하게 모인 세로형 화면. 뒷줄은 서 있고 가운데 줄은 소파에 앉았으며 앞줄은 바닥에 앉음. 왼쪽 위에 큰 제목 로고가 있음 / 눈높이보다 살짝 위, 단체 전신과 상반신이 섞인 중거리 / 어깨에 손 얹기, 소파에 기대기, 볼 찌르기, 브이 사인, 무릎 세우고 바닥에 앉기, 상자 들여다보기 등 친밀하고 편안한 단체 포즈 / 대부분 밝은 미소와 활짝 웃는 얼굴. 일부는 잔잔한 미소, 앞줄 아이는 놀란 표정 / 왼쪽 창문의 역광과 오른쪽 벽난로 불빛이 섞인 따뜻한 황금빛 조명, 포근하고 축하하는 분위기 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

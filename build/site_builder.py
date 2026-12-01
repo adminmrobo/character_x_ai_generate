@@ -88,6 +88,10 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         h.append(talk(end))
     if s.get("interp"):
         h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
+    if s.get("examples"):
+        al = alts or {}
+        h.append('<div class="exs"><h4>그림으로 보는 예</h4><div class="exgrid">' + "".join(f'<figure><a href="../assets/img/{IMG["ep"]}/{E(key)}.webp" target="_blank" rel="noopener"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(al.get(key, key))}" loading="lazy"></a><figcaption>{E(al.get(key, ""))}</figcaption></figure>' for key, _ in s["examples"]) + "</div>"
+                 + "<p>" + " ".join(E(n) for _, n in s["examples"] if n) + "</p></div>")
     ik = s.get("img", f"s{i}_{k}")
     if ik is not False:
         h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))
@@ -209,9 +213,15 @@ def part_page(ep, i, p):
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(f"il{i}_{k}", t, "개념 일러스트") for k, t in enumerate(p.get("illust", []), 1)))
     parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
     parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
-    gal = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["part"] == i]
-    gal = [x for x in gal if x["key"] not in (ep.get("hold") or {})]
-    if gal:
+    placed = {key for pp in ep["parts"] for st in (pp.get("steps_rich") or []) for key, _ in (st.get("examples") or [])}
+    gal = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["part"] == i and x["key"] not in placed]
+    if placed and not gal:
+        gal = None
+    if gal is not None:
+        gal = [x for x in gal if x["key"] not in (ep.get("hold") or {})]
+    if gal is None:
+        pass
+    elif gal:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p><div class="gal">'
                      + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>")
     else:

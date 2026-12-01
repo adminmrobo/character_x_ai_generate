@@ -168,7 +168,7 @@ def part_page(ep, i, p):
     if p.get("cast"):
         parts.append('<h2 id="cast">처음 만나는 사람들</h2><div class="cast">' + "".join(f'<div class="cm"><img src="../assets/chars/{w}_{e}.webp" alt="{E(n)}" width="64" height="64"><div><b style="color:{COLOR.get(w, "#1f3a5f")}">{E(n)}</b><p>{E(d)}</p></div></div>' for w, n, e, d in p["cast"]) + "</div>")
     parts.append(f'<h2 id="task">오늘의 과제</h2>{talk(p["talk"])}')
-    parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + ('<p class="small">아래 단계 1~4에서 하나씩 만들 규칙 판정기의 완성 모습을 먼저 봅니다. 낯선 말은 단계에서 차례로 풀어 갑니다.</p>' if p.get("steps_rich") else "") + f'<p>{E(p["map_intro"])}</p>')
+    parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
     if p.get("engine"):

@@ -1,0 +1,67 @@
+# 대화 09 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: fruitfly_sprites_6.png, jupanbot_ref_genspark_v0.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png
+
+==================== s6_1.webp (본문 · 6부)
+그림 설명: 역할 나누기
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright production studio split into stations (planning desk, drawing desk, inspection window, archive shelves), whiteboards with colored sticky notes, red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: four desks labeled by icons (lightbulb, brush, magnifier, notebook); the Fruit Fly and three judges sit at them
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_2.webp (본문 · 6부)
+그림 설명: 주고받는 문서
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright production studio split into stations (planning desk, drawing desk, inspection window, archive shelves), whiteboards with colored sticky notes, red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: papers fly between the four desks along arrows drawn on the floor
+Characters:
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s6_3.webp (본문 · 6부)
+그림 설명: 여럿이면 느리고 비싸다
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright production studio split into stations (planning desk, drawing desk, inspection window, archive shelves), whiteboards with colored sticky notes, red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: six desks are crowded and a pile of papers grows tall; AbaBot is buried, Moa sighs
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m6_1b.webp (직접 만들기 B · 6부)
+그림 설명: 알맞은 수
+(바로 위 s6_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 더미가 줄었나)
+
+Same image. Change only: only four desks remain and the paper pile is small. Keep the same characters, framing, outfits and art style.
+
+==================== s6_4.webp (본문 · 6부)
+그림 설명: 의견이 갈리면
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright production studio split into stations (planning desk, drawing desk, inspection window, archive shelves), whiteboards with colored sticky notes, red approval stamps; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the painter judge gives a thumbs up, the checker judge a thumbs down; the Professor steps in
+Characters:
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m6_2b.webp (직접 만들기 B · 6부)
+그림 설명: 의견이 같으면
+(바로 위 s6_4.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 박사가 앉아 있나)
+
+Same image. Change only: both judges give a thumbs up and the Professor stays seated. Keep the same characters, framing, outfits and art style.

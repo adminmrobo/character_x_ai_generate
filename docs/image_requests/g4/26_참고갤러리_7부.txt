@@ -1,0 +1,43 @@
+# 대화 26 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, R038.jpg, haru_anime_base.png, haru_sheet.png, R104.jpg, fruitfly_sprites_6.png, R256.jpg
+
+==================== g7_40.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R038의 구도·포즈·화풍 — 쌀 포대에 인쇄된, 파란 머리 남성이 나른하게 미소 짓는 순정만화풍 상반신 그림
+
+Illustration, square 1:1.
+Use the attached reference image 'R038.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 웹툰·순정만화풍 셀 채색, 가는 펜선, 파스텔 핑크 바탕, 재킷에 거친 질감 톤
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 남성 1명이 화면 왼쪽에 크게 배치, 오른쪽은 제목·정보 텍스트 영역, 세로형 포장 디자인 / 눈높이에서 약간 올려다봄, 상반신 / 몸을 살짝 비스듬히 틀고 고개를 기울여 내려다봄, 팔은 자연스럽게 내린 상태 / 반쯤 감은 눈, 은근한 미소, 볼 홍조의 여유롭고 매혹적인 표정 / 연분홍 단색 바탕에 하트와 원형 장식, 실제로는 마트 진열대의 쌀 포대 사진 / 정면의 고르고 평면적인 빛, 부드럽고 달콤한 분위기 / 소품: 파란 데님 느낌 재킷, 가는 목걸이, 귀걸이, 하트 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_41.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R104의 구도·포즈·화풍 — 같은 단발 여성 인물을 80·90·2000·2010년대 애니 화풍으로 비교한 4분할 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R104.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 애니 화풍의 시대별 변화: 80년대는 굵은 선과 진한 그림자, 90년대는 큰 하이라이트와 각진 머리, 2000년대는 깔끔한 셀, 2010년대는 얇은 선과 옅고 부드러운 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형 2×2 컷, 각 컷 중앙에 같은 인물 1명 흉상, 컷마다 위에 연도 라벨 / 눈높이, 약간 비스듬한 정면, 얼굴~가슴 위 클로즈업 / 몸을 살짝 틀고 고개를 약간 기울인 정적인 자세 / 수줍고 살짝 곤란한 듯한 미소, 입을 조금 벌림 / 흰 배경, 검은 컷 테두리와 제목 띠 / 왼쪽 위에서 오는 평범한 빛, 밝고 가벼운 분위기 / 소품: 노란 리본 타이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_42.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R256의 구도·포즈·화풍 — 어두운 기지 안에서 주황 긴 머리 여성이 무릎 꿇고 앉아 두 팔을 머리 뒤로 올리고, 옆에 펭귄이 서 있는 반실사 그림
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R256.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 디지털 페인팅, 젖은 듯한 광택 질감, 붉은색·주황 위주의 채도 높은 색, 가는 머리카락 묘사가 촘촘함
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로 화면, 인물이 중앙에서 약간 왼쪽에 크게 배치되고 오른쪽 가장자리에 펭귄이 작게 있음, 대각선 흐름 / 약간 낮은 눈높이, 측면 3/4 각도, 무릎까지 오는 거의 전신 / 바닥에 무릎 꿇고 앉아 상체를 세우고, 두 팔을 머리 뒤로 올려 머리카락을 잡음, 얼굴은 정면 쪽으로 돌림 / 무표정에 가까운 도도하고 차분한 시선 / 어두운 공업 시설 내부, 금속 벽, 경고 줄무늬, 붉은 램프, 젖은 바닥 반사 / 뒤와 위에서 들어오는 붉은 경고등 빛, 어두운 배경에 강한 반사광과 하이라이트, 긴장감 있는 분위기 / 소품: 초커, 십자·물방울 귀걸이, 광택 있는 빨간 슈트 바지, 숫자 적힌 크롭 상의, 목걸이 찬 펭귄 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

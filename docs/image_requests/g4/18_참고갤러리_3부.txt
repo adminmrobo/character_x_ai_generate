@@ -1,0 +1,43 @@
+# 대화 18 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, moa_anime_base.png, moa_sheet.png, R025.jpg, jupanbot_ref_genspark_v0.png, R016.jpg, haru_anime_base.png, haru_sheet.png, R182.jpg
+
+==================== g3_16.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R025의 구도·포즈·화풍 — 풀밭에서 남녀가 번갈아 대화하는 4컷 밈. 여자의 밝은 웃음이 마지막 컷에서 불안한 표정으로 바뀌는 반전 구조
+
+Illustration, square 1:1.
+Use the attached reference image 'R025.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 실사 영화 스틸 컷. 부드러운 초점, 따뜻한 색감, 밈용 고대비 보정
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각형 2x2 분할. 왼쪽 열은 남성, 오른쪽 열은 여성이 마주 보는 교차 배치이며 각 컷 하단에 흰 자막 상자가 있음 / 눈높이. 위 컷은 상반신, 아래 컷은 얼굴 클로즈업으로 점점 가까워짐 / 남성은 정면에서 살짝 비스듬히 앉아 고개를 돌리고, 여성은 정면을 보며 대화함. 몸짓은 거의 없고 시선과 표정으로 전달 / 남성은 무표정하고 은근히 진지함. 여성은 활짝 웃다가 마지막 컷에서 웃음이 사라지고 불안하게 확인하는 표정 / 키 큰 풀과 들꽃이 있는 초원, 흐린 보케 처리 / 야외 자연광. 따뜻하고 부드러운 오후 햇빛, 배경은 녹색 보케 / 소품: 꽃 장식 머리띠, 그물 머리망, 어두운 가죽 조끼, 땋은 머리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_17.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R016의 구도·포즈·화풍 — 긴 주황 머리의 흰 고양이 마스코트가 눈을 감고 두 손 모아 돈을 비는 장면
+
+Illustration, square 1:1.
+Use the attached reference image 'R016.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 채색 만화풍, 굵은 검은 외곽선, 단순하고 선명한 원색, 머리카락에 결선 묘사, 반짝이 효과
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각 화면 중앙에 1인물 단독 배치, 머리카락이 오른쪽 위로 크게 휘날림, 주위에 지폐가 흩날림, 하단 중앙에 자막 / 눈높이, 전신(2~3등신 치비 비율) / 정면으로 서서 가슴 앞에 두 손을 깍지 끼고 기도하는 자세, 고개를 살짝 숙임 / 눈을 감은 간절하고 경건한 표정, 코믹한 느낌 / 노랑·하늘·연보라 파스텔이 섞인 흐린 배경, 앞뒤로 지폐가 날아다님 / 정면에서 오는 부드럽고 밝은 빛, 파스텔 무지개 배경과 반짝임으로 몽환적·축복받는 분위기 / 소품: 흩날리는 5만 원권 지폐(고양이 얼굴 그림), 반짝이 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g3_18.webp (참고 갤러리 · 3부)
+그림 설명: 참고 R182의 구도·포즈·화풍 — 노을 지는 옥상에서 분홍 머리 여성이 바람에 날리는 머리를 잡고 가방을 멘 채 즐겁게 옆을 보는 장면
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R182.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 느낌이 섞인 애니메 셀 화풍. 선은 얇고 깔끔하며 파스텔 분홍·하늘색이 부드럽게 섞인 채색에 하이라이트가 강하다
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로로 긴 화면에 인물 한 명이 크게 차지하고, 화면을 비스듬히 기울인 더치 앵글이다. 인물은 왼쪽을 향하고 오른쪽 뒤로 도시와 해가 보인다 / 눈높이에서 약간 아래쪽, 가까운 거리에서 허벅지 위까지 잡은 반신 구도 / 몸을 앞으로 기울여 걷거나 뛰는 듯한 동작. 한 손은 머리 옆에서 머리카락을 잡고, 다른 손은 어깨에 멘 토트백 끈을 쥐고 있다 / 입을 벌리고 웃으며 옆을 바라보는 밝고 설레는 표정, 볼에 살짝 홍조 / 건물 옥상 난간 너머로 펼쳐진 도시 풍경과 노을 하늘, 구름과 빛 입자 / 오른쪽 뒤에서 들어오는 노을 역광. 머리카락과 피부 가장자리에 림라이트와 빛 번짐이 있어 따뜻하고 몽환적이다 / 소품: 토트백, 넥타이, 벨트, 꽃 머리핀, 귀걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,42 @@
+# 대화 16 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R011.jpg, doctor_sheet.png, R046.jpg, R156.jpg
+
+==================== g2_10.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R011의 구도·포즈·화풍 — 햇살 드는 서양식 저택 실내에서 메이드복 차림의 긴 머리 여성이 차분하게 서 있는 상반신 그림
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R011.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 고밀도 애니풍 반실사 셀 채색, 가는 선과 부드러운 그라데이션, 눈과 머리카락에 강한 하이라이트, 배경은 회화풍으로 디테일 많음
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면, 머리부터 허벅지까지 화면을 채움 / 눈높이에서 약간 위, 상반신~무릎 위 거리 / 어깨를 살짝 비스듬히 틀고 서서 고개를 약간 기울임, 두 팔을 내려 손을 몸 앞에서 모음 / 무표정에 가까운 차분한 얼굴, 볼에 옅은 홍조, 정면 응시 / 아치형 창과 나무 기둥, 무늬 벽지가 있는 고풍스러운 저택 실내 / 왼쪽 창에서 들어오는 따뜻한 역광·측광, 머리카락 가장자리 빛 번짐, 포근하고 고요한 오후 분위기 / 소품: 프릴 머리 장식(헤드드레스), 검은 리본 머리핀, 검은 리본 넥타이, 흰 프릴 앞치마, 털 방울 해골 얼굴 키링, 벽걸이 랜턴 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_11.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R046의 구도·포즈·화풍 — 근육질 노인 무술가가 원형 문양을 등지고 한 손은 위로, 한 손은 앞으로 내민 우키요에풍 포스터
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R046.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 일본 목판화(우키요에)풍, 굵고 일정한 검은 윤곽선, 과장된 근육 선, 낡은 종이 질감, 베이지·주황·검정·자주의 채도 낮은 색
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 세로형, 인물 1명 중앙 배치, 뒤에 큰 원형 후광, 아래 양옆을 구름 문양이 감싸는 대칭 구도 / 눈높이에서 약간 아래, 허리 위 상반신 / 정면, 오른팔은 머리 위로 들어 손가락을 갈고리처럼 펼치고 왼손은 손바닥을 위로 해 앞으로 내미는 무술 자세 / 선글라스 뒤로 눈을 가린 채 미간을 찌푸린 엄숙하고 위압적인 표정 / 검은 바탕에 주황 원과 한자 문양, 소나무 산수화, 소용돌이 구름, 붉은 꽃무늬 직물 테두리 / 뚜렷한 광원 없이 평면적, 선으로 입체를 표현한 고풍스러운 분위기 / 소품: 선글라스, 허리에 묶은 흰 띠, 원형 문양 후광, 족자형 제목 패 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g2_12.webp (참고 갤러리 · 2부)
+그림 설명: 참고 R156의 구도·포즈·화풍 — 아래에서 올려다본 각도의 은발 엘프 여성 상반신 그림. 목이 과하게 길게 그려진 '각도 실패' 밈 스크린숏
+
+Illustration, square 1:1.
+Use the attached reference image 'R156.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 디지털 셀풍. 얇은 선과 평면 채색, 음영은 최소한. 아마추어 스케치 느낌
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인. 인물이 화면 오른쪽 아래에 치우쳐 있고 왼쪽 위는 넓게 비어 있음. 가로가 약간 긴 화면 / 아래에서 올려다봄, 상반신(목·얼굴 중심) / 고개를 들고 턱을 치켜든 채 시선만 아래로 내림. 목이 비정상적으로 길게 늘어나 있음 / 무심하고 덤덤함, 살짝 내려다보는 느낌 / 단색 하늘색 배경. 바깥은 레딧 게시글 화면(제목, 버튼, 숫자) / 평면적인 균일광, 강한 그림자 없음, 담담한 분위기 / 소품: 붉은 물방울 귀걸이, 금색 테두리 흰 옷깃, 양갈래 긴 머리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

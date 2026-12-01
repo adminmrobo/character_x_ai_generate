@@ -19,14 +19,16 @@ CH = {
  "fly": "the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)",
  "bot": "AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)",
  "teacher": "the Drawing Teacher (adult woman in her late thirties, short dark navy bob haircut, one yellow pencil tucked behind her right ear, gray work shirt with rolled-up sleeves, dark trousers, holding a croquis sketchbook, calm warm eyes; she has NO white hair, NO round glasses and a normal slim adult build)",
+ "newbie": "the new one-day part-timer (adult woman in her twenties, shoulder-length light apricot hair with soft side-swept bangs, violet eyes, one small gold crescent hairpin on her RIGHT side, friendly calm face; clearly different from Haru, Sia and Moa)",
  "judges": "three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)",
 }
 OUT = {"haru": "lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat",
        "sia": "charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron",
        "moa": "camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt",
-       "doctor": "white lab coat over a black vest, white shirt and black tie"}
+       "doctor": "white lab coat over a black vest, white shirt and black tie",
+       "newbie": "mint-green work apron over a white shirt, beige trousers, a staff ID badge on a lanyard"}
 BASE = {"haru": ["haru_anime_base.png", "haru_sheet.png"], "sia": ["sia_anime_base.png", "sia_sheet.png"], "moa": ["moa_anime_base.png", "moa_sheet.png"],
-        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": [], "teacher": ["teacher_sheet.png"]}
+        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": [], "teacher": ["teacher_sheet.png"], "newbie": ["newbie_sheet.png"]}
 KO2KEY = {"시아": "sia", "모아": "moa", "하루": "haru", "박사": "doctor", "주판봇": "bot", "초파리": "fly"}
 
 ST = {

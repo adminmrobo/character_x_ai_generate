@@ -1,0 +1,42 @@
+# 대화 19 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: doctor_sheet.png, R034.jpg, sia_anime_base.png, sia_sheet.png, R010.jpg, R014.jpg
+
+==================== g4_19.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R034의 구도·포즈·화풍 — 코딩할 때는 허리를 짚고 괴로워하고, 게임할 때는 웃으며 엄지를 드는 대비형 2단 밈
+
+Illustration, square 1:1.
+Use the attached reference image 'R034.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 실사 스톡 사진풍, 밝고 깨끗한 색감, 만화체 손글씨 폰트로 흩어진 짧은 문구
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 위아래 2단 분할 비교 구도, 각 컷에 남성 1명이 중앙 배치, 각 컷 위 검은 띠 제목과 인물 주변 짧은 문구 / 눈높이, 위 컷은 상반신, 아래 컷은 상반신 정면 / 위: 소파에서 몸을 비틀며 한 손으로 허리를 짚음 / 아래: 소파에 앉아 정면을 보며 엄지척 / 위: 찡그린 고통과 피로 / 아래: 어색하게 억지로 웃는 미소 / 밝은 거실 실내, 흰 벽과 흐린 가구 / 밝고 고른 실내 자연광, 부드러운 그림자, 화사한 분위기 / 소품: 소파, 쿠션, 등나무 스탠드 조명, 머그컵, 노트북 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_20.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R010의 구도·포즈·화풍 — 실내 아이스링크에서 무릎에 손을 짚고 몸을 숙인 채 고개를 갸웃하는 겨울옷 차림의 여성 한 명
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R010.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사에 가까운 애니 셀풍, 가는 선과 부드러운 그라데이션, 흰색과 하늘색 중심의 차갑고 밝은 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 한 명이 가운데 선 세로로 긴 전신 구도, 발끝까지 화면을 채우고 위쪽 여백은 밝은 창 / 눈높이보다 살짝 위, 전신 / 상체를 앞으로 숙여 두 손으로 무릎을 짚고, 고개를 한쪽으로 기울이며 스케이트 위에서 균형을 잡는 자세 / 살짝 멍하고 차분한 시선, 입술을 조금 벌린 무심한 표정 / 실내 아이스링크, 파란 펜스와 난간, 큰 창이 있는 빛바랜 관중석, 빙판 반사 / 뒤쪽 큰 창에서 들어오는 강한 역광, 렌즈 플레어와 빛망울, 하얗게 번지는 겨울 아침 분위기 / 소품: 니트 비니, 꽈배기 니트 목도리, 털 달린 손가락 없는 장갑, 흰 피겨 스케이트, 데님 반바지와 검은 타이츠, 흰 니트 상의 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g4_21.webp (참고 갤러리 · 4부)
+그림 설명: 참고 R014의 구도·포즈·화풍 — 달밤 고딕 거리의 돌난간에 다리를 꼬고 앉아 턱을 괸 검은 코트 차림의 여성
+
+Illustration, vertical 2:3.
+Use the attached reference image 'R014.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 느낌이 섞인 애니풍 셀 채색. 가죽과 금속 버클의 광택 표현이 세밀하고, 검정·보라·은색 위주의 차가운 색감
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인, 세로로 긴 화면, 인물이 중앙에서 화면 대부분을 차지하고 오른쪽 위에 보름달과 가로등, 성이 원근으로 이어짐 / 약간 아래에서 올려다보는 전신 구도. 바꿔 그릴 때는 치마 쪽으로 시선이 가지 않게 카메라 높이를 조금 올린다 / 돌난간에 걸터앉아 다리를 꼬고, 한 손은 턱에 대고 다른 손은 난간을 짚음. 어깨에는 숄더백, 긴 머리가 바람에 날림 / 무심하고 나른한 무표정, 정면을 응시 / 달밤의 고딕풍 성과 거리, 철제 난간과 가로등, 비에 젖은 돌바닥, 장미 덩굴이 있는 석조 벽 / 차가운 보름달 역광에 가로등의 따뜻한 점광원이 더해짐. 젖은 바닥에 빛이 반사되는 몽환적인 밤 분위기 / 소품: 롱 트렌치코트, 벨트·버클 장식, 끈 달린 롱부츠, 숄더백, 체인 목걸이, 장갑 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

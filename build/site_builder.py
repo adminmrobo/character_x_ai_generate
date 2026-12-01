@@ -58,8 +58,12 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         lead += f'<p><b>이 단계에서 배울 것</b> {E(s["point"])}</p>'
     if lead:
         h.append(f'<div class="lead">{lead}</div>')
-    dl = s["dialog"]
-    h.append(talk(dl[:-1]))
+    dl = s.get("dialog") or []
+    end = [s["dialog_end"]] if s.get("dialog_end") else dl[-1:]
+    if not s.get("dialog_end"):
+        dl = dl[:-1]
+    if dl:
+        h.append(talk(dl))
     w = s["why"]
     h.append('<div class="box why"><h4>왜 이렇게 하나</h4>'
              f'<p><b>무엇이 문제인가</b> — {E(w["problem"])}</p><p><b>그냥 하면 막히는 곳</b> — {E(w["stuck"])}</p>'
@@ -78,14 +82,21 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
                  + talk([("haru", m["aside"], "e10")]) + "</div>")
     if s.get("diagram"):
         h.append('<div class="es">' + '<span class="arr">→</span>'.join(f'<div class="esb"><b>{E(a)}</b><small>{E(b)}</small><p>{E(c)}</p></div>' for a, b, c in s["diagram"]) + "</div>")
-    h.append(f'<div class="panel"><div class="ph"><b>실험 — {E(s["panel_title"])}</b><small>{E(s["panel_note"])}</small></div><div {scene_attr}="{E(s["panel"])}"></div></div>')
-    h.append(talk(dl[-1:]))
-    h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
+    if s.get("panel"):
+        h.append(f'<div class="panel"><div class="ph"><b>실험 — {E(s["panel_title"])}</b><small>{E(s["panel_note"])}</small></div><div {scene_attr}="{E(s["panel"])}"></div></div>')
+    if end:
+        h.append(talk(end))
+    if s.get("interp"):
+        h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
     ik = s.get("img", f"s{i}_{k}")
-    h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))
-    h.append(f'<details class="fold"><summary>일상으로 치면 · 그림·검수 현장에서는</summary><p><b>일상</b> — {E(s["daily_ex"])}</p><p><b>현장</b> — {E(s["field_ex"])}</p></details>')
-    h.append(f'<div class="box ai"><h4>AI 결과, 그대로 써도 될까?</h4><p>{E(s["ai"]["q"])}</p><details><summary>답 보기</summary><p>{E(s["ai"]["a"])}</p></details></div>')
-    h.append(f'<details class="fold caution"><summary>주의할 점</summary><p>{E(s["caution"])}</p></details>')
+    if ik is not False:
+        h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))
+    if s.get("daily_ex"):
+        h.append(f'<details class="fold"><summary>일상으로 치면 · 그림·검수 현장에서는</summary><p><b>일상</b> — {E(s["daily_ex"])}</p><p><b>현장</b> — {E(s["field_ex"])}</p></details>')
+    if s.get("ai"):
+        h.append(f'<div class="box ai"><h4>AI 결과, 그대로 써도 될까?</h4><p>{E(s["ai"]["q"])}</p><details><summary>답 보기</summary><p>{E(s["ai"]["a"])}</p></details></div>')
+    if s.get("caution"):
+        h.append(f'<details class="fold caution"><summary>주의할 점</summary><p>{E(s["caution"])}</p></details>')
     h.append(quiz_html(s["quiz"], f"q{i}_{k}") + "</div>")
     return "".join(h)
 
@@ -135,6 +146,8 @@ def make_section(ep, i):
     A = {x["key"]: x for x in items}
     Bs = [x for x in items if x["part"] == i and x.get("b_of")]
     if not Bs:
+        if ep["parts"][i - 1].get("no_make"):
+            return f'<p>{E(ep["parts"][i - 1]["no_make"])}</p>'
         return '<p class="todo">A·B 프롬프트는 그림 요청 뒤 채웁니다.</p>'
     h = ['<p>이 부의 그림을 <b>실제로 만든 프롬프트(A)</b>와, 원리 하나만 바꾼 <b>비교 문장(B)</b>입니다. Genspark 같은 생성 도구에 기준 그림을 첨부하고 A를 넣은 뒤, 같은 대화에 B를 이어 넣어 차이를 보세요.</p>']
     for n, b in enumerate(Bs, 1):
@@ -226,7 +239,14 @@ def index_page(ep):
     h.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span>')
     h.append(f'<h1>{E(ep["title"])}</h1><p class="kicker">{E(ep["sub"])}</p><p class="by">{AUTHOR}</p>')
     h.append('<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol>' + "".join(f"<li>{E(x)}</li>" for x in ep["three"]) + "</ol></div>")
+    if ep.get("goals_ep"):
+        h.append('<div class="goals"><h3>이 편의 학습 목표 — 다 읽고 나면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(g)} <span class="small">({E(w)})</span></li>' for g, w in ep["goals_ep"]) + "</ol>"
+                 + (f'<p class="small">{E(ep["reading"])}</p>' if ep.get("reading") else "") + "</div>")
+    if ep.get("sources_ep"):
+        h.append('<h2>이론과 적용 — 이 편이 기대는 두 콘텐츠</h2><table><tr><th>구분</th><th>콘텐츠</th><th>이 편에서 쓰는 부분</th></tr>' + "".join(f'<tr><td>{E(a)}</td><td><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></td><td>{E(c)}</td></tr>' for a, t, u, c in ep["sources_ep"]) + "</table>")
     h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
+    if ep.get("flow"):
+        h.append('<h2>전체 흐름 — 1부부터 6부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
     h.append('<h2>부 목록</h2><div class="parts">' + "".join(f'<a href="p{i}.html"><b>{i}부 · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for i, p in enumerate(ep["parts"], 1)) + "</div>")
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]

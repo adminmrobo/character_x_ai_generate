@@ -1,0 +1,42 @@
+# 대화 25 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R173.jpg, haru_anime_base.png, haru_sheet.png, R474.jpg, moa_anime_base.png, moa_sheet.png, R452.jpg
+
+==================== g7_40.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R173의 구도·포즈·화풍 — 같은 인물의 '초라한 모습'과 '꾸민 모습'을 좌우로 대비한 2컷 밈 그림(성인으로 바꿔 그림)
+
+Illustration, square 1:1.
+Use the attached reference image 'R173.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 왼쪽: 애니 방송 캡처풍 셀 채색, 굵은 선, 일부러 무너뜨린 작화. 오른쪽: 일러스트풍 셀 채색, 섬세한 선, 반짝임 효과, 파스텔 블루 위주
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 좌우 2분할, 각 컷에 1명씩 상반신~허벅지까지 세로로 채움, 상단 흰 띠에 대비형 문구 / 왼쪽: 눈높이, 상반신. 오른쪽: 원본은 아래에서 올려다본 무릎 위 구도이나 치마를 강조하지 않도록 눈높이 상반신~전신으로 바꿈 / 왼쪽: 팔짱을 끼고 몸을 움츠림. 오른쪽: 몸을 살짝 기울이고 양손 검지로 옆을 가리키는 자신만만한 포즈 / 왼쪽: 눈을 크게 뜨고 입을 다문 어색하고 불안한 표정. 오른쪽: 볼을 붉히고 식은땀 한 방울을 흘리며 짓는 능청스러운 미소 / 왼쪽: 파란 하늘과 처마, 흐린 나무. 오른쪽: 밝은 건물 외벽과 창문, 하늘 / 맑은 낮의 자연광, 위쪽에서 오는 부드러운 빛, 밝고 청량한 분위기 / 소품: 리본 타이, 머리 리본(오른쪽), 줄무늬 니삭스(오른쪽, 바꿀 대상), 반짝임 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_41.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R474의 구도·포즈·화풍 — 같은 청록 트윈테일 인물의 표정 5컷 모음
+
+Illustration, square 1:1.
+Use the attached reference image 'R474.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니 일러스트
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 상반신 여러 컷 / 브이·웃음·옆모습 / 소품: 헤드셋 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g7_42.webp (참고 갤러리 · 7부)
+그림 설명: 참고 R452의 구도·포즈·화풍 — 갈색 머리 인물 옆에 혀를 내민 한냐 가면이 붙은 밈 컷
+
+Illustration, wide 16:9.
+Use the attached reference image 'R452.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니 캡처 합성
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 상반신 / 주먹 쥔 두 손을 들고 긴장 / 소품: 한냐 가면, 철망 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,0 +1,85 @@
+# 대화 01 · 표지 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, sia_anime_base.png, sia_sheet.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png, fruitfly_sprites_6.png, jupanbot_ref_genspark_v0.png, teacher_sheet.png, pixel_style_ref_prev_cover.png
+
+==================== cover_index.webp (표지)
+그림 설명: 생성편 3 표지 — 점수 등불을 보며 그림을 고쳐 가는 작업실
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a sunny painting studio: AbaBot as a tiny painter walks over stepping stones toward an easel while a lamp board above glows brighter with each step; Haru holds a clipboard, Sia and Moa pose as models, the Fruit Fly holds a rubber band tied to AbaBot's belt, the Professor smiles
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== cover_p1.webp (표지 · 1부)
+그림 설명: 1부 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot holding a brush takes one step on a floor map of tiny portrait tiles while a lamp above him lights up; Haru watches
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== cover_p2.webp (표지 · 2부)
+그림 설명: 2부 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: three brushes of different sizes on a stand like slot machine levers; the Fruit Fly hands AbaBot the one he rarely uses
+Characters:
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== cover_p3.webp (표지 · 3부)
+그림 설명: 3부 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a finished painting in a gift box at the top of a staircase; AbaBot climbs one step at a time while Haru waits at the top
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== cover_p4.webp (표지 · 4부)
+그림 설명: 4부 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Drawing Teacher points to three icon cards in order on a chalkboard: an outline sketch, a color swatch, a smiling face; AbaBot tries to reorder them
+Characters:
+  - the Drawing Teacher (adult woman in her late thirties, short dark navy bob haircut, one yellow pencil tucked behind her right ear, gray work shirt with rolled-up sleeves, dark trousers, holding a croquis sketchbook, calm warm eyes; she has NO white hair, NO round glasses and a normal slim adult build)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== cover_p5.webp (표지 · 5부)
+그림 설명: 5부 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading; no smooth gradients. Bright daytime laboratory, soft sunlight through large windows, clean white walls, light lavender, mint and pink accents. Match the attached references' colors and proportions in this pixel style.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the three judges each choose one of two portraits of Haru held up side by side; Haru waits beside them
+Characters:
+  - three small dark navy silhouette judges with white dot eyes (one with a pink side-ponytail bow, one with a beret and teal round glasses, one with a cat-ear hood and yellow pompoms)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom).
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

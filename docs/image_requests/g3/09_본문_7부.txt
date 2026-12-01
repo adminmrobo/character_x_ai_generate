@@ -1,0 +1,67 @@
+# 대화 09 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: jupanbot_ref_genspark_v0.png, haru_anime_base.png, haru_sheet.png, doctor_sheet.png, fruitfly_sprites_6.png, sia_anime_base.png, sia_sheet.png
+
+==================== s7_1.webp (본문 · 7부)
+그림 설명: 원래 그림에서 멀어진다
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright painting studio turned into a gentle hill-climbing game; easels, score boards with colored lamps (no numbers), stepping stones and brushes; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot walks far away across the floor map from the original portrait
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s7_2.webp (본문 · 7부)
+그림 설명: 고무줄 벌점
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright painting studio turned into a gentle hill-climbing game; easels, score boards with colored lamps (no numbers), stepping stones and brushes; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru ties a rubber band from the original easel to AbaBot's waist
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m7_1b.webp (직접 만들기 B · 7부)
+그림 설명: 고무줄이 없으면
+(바로 위 s7_2.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 멀리 가 버렸나)
+
+Same image. Change only: the rubber band is cut and AbaBot runs off the edge of the map. Keep the same characters, framing, outfits and art style.
+
+==================== s7_3.webp (본문 · 7부)
+그림 설명: 벌점 세기
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright painting studio turned into a gentle hill-climbing game; easels, score boards with colored lamps (no numbers), stepping stones and brushes; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: the Professor swaps a thin rubber band for a thicker one; the Fruit Fly tests the stretch
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m7_2b.webp (직접 만들기 B · 7부)
+그림 설명: 너무 센 고무줄
+(바로 위 s7_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 거의 안 움직였나)
+
+Same image. Change only: a very thick rubber band pulls AbaBot back right next to the original easel. Keep the same characters, framing, outfits and art style.
+
+==================== s7_4.webp (본문 · 7부)
+그림 설명: 기획은 누가?
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: a bright painting studio turned into a gentle hill-climbing game; easels, score boards with colored lamps (no numbers), stepping stones and brushes; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: AbaBot stands in front of a blank canvas scratching his head, unsure what to paint; Sia offers a planning notebook
+Characters:
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

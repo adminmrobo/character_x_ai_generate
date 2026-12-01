@@ -1,0 +1,75 @@
+# -*- coding: utf-8 -*-
+"""생성편 3 그림 장면 글 (requests_g3.py가 읽는다)"""
+MOOD = "Mood: a bright painting studio turned into a gentle hill-climbing game; easels, score boards with colored lamps (no numbers), stepping stones and brushes; white or very light background. No text anywhere."
+STYLE = "warm"
+ALL = ["haru", "sia", "moa", "doctor", "fly", "bot"]
+COVERS = [
+ ("cover_index", 0, "생성편 3 표지 — 점수 등불을 보며 그림을 고쳐 가는 작업실", ALL, "a sunny painting studio: AbaBot as a tiny painter walks over stepping stones toward an easel while a lamp board above glows brighter with each step; Haru holds a clipboard, Sia and Moa pose as models, the Fruit Fly holds a rubber band tied to AbaBot's belt, the Professor smiles"),
+ ("cover_p1", 1, "1부 표지", ["bot", "haru"], "AbaBot holding a brush takes one step on a floor map of tiny portrait tiles while a lamp above him lights up; Haru watches"),
+ ("cover_p2", 2, "2부 표지", ["fly", "bot"], "three brushes of different sizes on a stand like slot machine levers; the Fruit Fly hands AbaBot the one he rarely uses"),
+ ("cover_p3", 3, "3부 표지", ["haru", "bot"], "a finished painting in a gift box at the top of a staircase; AbaBot climbs one step at a time while Haru waits at the top"),
+ ("cover_p4", 4, "4부 표지", ["teacher", "bot"], "the Drawing Teacher points to three icon cards in order on a chalkboard: an outline sketch, a color swatch, a smiling face; AbaBot tries to reorder them"),
+ ("cover_p5", 5, "5부 표지", ["judges", "haru"], "the three judges each choose one of two portraits of Haru held up side by side; Haru waits beside them"),
+ ("cover_p6", 6, "6부 표지", ["bot", "moa"], "AbaBot proudly points at a fully lit lamp board while behind him the canvas face is melting like wax; Moa covers her mouth"),
+ ("cover_p7", 7, "7부 표지", ["haru", "bot"], "Haru holds a rubber band tied around AbaBot's waist so he cannot wander far from the original portrait"),
+ ("cover_p8", 8, "연습장 표지", ALL, "four workbenches in the studio with lamp boards, stepping stones, levers and magnifying glasses; the lab members work at each"),
+]
+BODY = {
+ 1: [("지금 얼굴이 상태", ["haru", "bot"], "a portrait pinned on an easel with a small marker showing where it sits on a floor map; Haru points at the marker"),
+     ("한 걸음이 행동", ["bot", "fly"], "AbaBot nudges one slider on a small mixing console and the portrait's hair gets slightly lighter; the Fruit Fly watches"),
+     ("판별기 점수가 보상", ["doctor", "judges"], "the three judges' lamp board lights up a little more after the change; the Professor nods"),
+     ("정답 대신 점수만", ["sia", "bot"], "Sia hides an answer sheet behind her back while AbaBot only looks at the lamp board")],
+ 2: [("레버 세 개", ["bot", "haru"], "three brush levers (big brush, small brush, a scatter brush) on a stand; AbaBot reaches for the big one; Haru keeps a tally with dots"),
+     ("늘 최선만 쓰면", ["bot", "moa"], "AbaBot keeps using only the big brush and the portrait barely improves; Moa looks bored"),
+     ("가끔 새 시도", ["fly", "bot"], "the Fruit Fly rolls a small die and hands AbaBot the scatter brush"),
+     ("덜 써 본 것에 가산점", ["haru", "doctor"], "Haru adds a small star sticker to the least used brush; the Professor approves")],
+ 3: [("완성 점수는 끝에", ["haru", "bot"], "a gift box with a finished painting waiting at the top of a staircase; AbaBot at the bottom"),
+     ("멀리 보는 화가", ["bot", "fly"], "AbaBot looks through a telescope at the top of the staircase; the Fruit Fly pushes him upward"),
+     ("서두르는 화가", ["bot", "sia"], "AbaBot grabs a small candy on the first step and stops climbing; Sia sighs"),
+     ("γ 다이얼", ["doctor", "haru"], "the Professor turns a dial that makes the far staircase look nearer or farther; Haru watches")],
+ 4: [("Q표", ["teacher", "haru"], "the Drawing Teacher draws a big grid of sticky notes on a board, rows of situations and columns of jobs, with colored dots instead of writing; Haru helps"),
+     ("해 보고 고친다", ["bot", "fly"], "AbaBot paints the face first, then has to erase it when the outline changes; the Fruit Fly moves a sticky note lower"),
+     ("외곽 → 색 → 표정", ["teacher", "sia"], "three canvases in a row: outline sketch, flat colors, finished expression; the Drawing Teacher nods to Sia"),
+     ("표가 커지면 모델로", ["doctor", "haru"], "the sticky note board grows huge and the Professor replaces it with a small glowing device")],
+ 5: [("둘 중 고르기", ["judges", "haru"], "a judge chooses one of two portraits held up side by side by Haru"),
+     ("고른 결과 모으기", ["fly", "bot"], "the Fruit Fly drops colored beads into a jar for each choice; AbaBot counts the jar"),
+     ("점수 모델", ["doctor", "sia"], "the beads arrange themselves into a smooth slope on a tray; the Professor shows Sia"),
+     ("취향이 다르면", ["judges", "moa"], "three judges pick three different portraits of Moa: one bright, one dark, one cheerful")],
+ 6: [("점수 만점", ["bot", "haru"], "AbaBot dances in front of a fully lit lamp board; Haru looks at the canvas suspiciously"),
+     ("얼굴이 무너진다", ["moa", "bot"], "the canvas face is stretched and melting; Moa holds a reference photo of the real face next to it"),
+     ("점검표의 빈틈", ["fly", "doctor"], "the Fruit Fly peeks through a gap in the judges' checklist board; the Professor frowns"),
+     ("사람이 직접 본다", ["sia", "haru"], "Sia and Haru look at the canvas with a big magnifying glass")],
+ 7: [("원래 그림에서 멀어진다", ["bot", "haru"], "AbaBot walks far away across the floor map from the original portrait"),
+     ("고무줄 벌점", ["haru", "bot"], "Haru ties a rubber band from the original easel to AbaBot's waist"),
+     ("벌점 세기", ["doctor", "fly"], "the Professor swaps a thin rubber band for a thicker one; the Fruit Fly tests the stretch"),
+     ("기획은 누가?", ["bot", "sia"], "AbaBot stands in front of a blank canvas scratching his head, unsure what to paint; Sia offers a planning notebook")],
+}
+B = {
+ 1: [("s1_2", "다른 축을 움직이면", "AbaBot moves a different slider and the portrait's eye color changes instead.", "다른 곳이 바뀌었나"),
+     ("s1_3", "점수가 내려가면", "the lamp board dims a little after the change.", "등불이 어두워졌나")],
+ 2: [("s2_3", "탐험하지 않으면", "the Fruit Fly keeps the die in his pocket; AbaBot holds only the big brush.", "큰 붓만 남았나"),
+     ("s2_1", "레버가 하나뿐이면", "only one brush lever stays on the stand.", "레버가 하나인가")],
+ 3: [("s3_3", "서두르지 않으면", "AbaBot ignores the candy and keeps climbing.", "계속 오르는가"),
+     ("s3_1", "계단이 짧으면", "the staircase has only two steps.", "계단이 짧아졌나")],
+ 4: [("s4_3", "순서를 뒤집으면", "the three canvases are in reverse order: expression first, then colors, then outline, and the expression is smudged.", "순서가 뒤집혔나"),
+     ("s4_2", "실수하지 않으면", "AbaBot draws the outline first and has nothing to erase.", "지울 것이 없나")],
+ 5: [("s5_4", "취향이 같으면", "all three judges pick the same bright portrait.", "셋이 같은 그림을 골랐나"),
+     ("s5_1", "점수를 매기게 하면", "the judge holds a slider instead of choosing between two portraits and looks puzzled.", "망설이는가")],
+ 6: [("s6_2", "해킹이 없다면", "the canvas shows a clean, natural face with the lamp board fully lit.", "얼굴이 멀쩡한가"),
+     ("s6_4", "보지 않으면", "Sia and Haru turn away and the magnifying glass lies on the table.", "아무도 안 보나")],
+ 7: [("s7_2", "고무줄이 없으면", "the rubber band is cut and AbaBot runs off the edge of the map.", "멀리 가 버렸나"),
+     ("s7_3", "너무 센 고무줄", "a very thick rubber band pulls AbaBot back right next to the original easel.", "거의 안 움직였나")],
+}
+IL = [
+ (1, "주판봇이 얼굴 지도 위를 붓을 들고 한 걸음씩 걷는 장면", ["bot"], "AbaBot walking with a brush across a big floor map of tiny portrait tiles"),
+ (2, "초파리가 잘 안 쓰던 붓을 주판봇에게 건네는 장면", ["fly", "bot"], "the Fruit Fly handing AbaBot a dusty scatter brush"),
+ (3, "하루가 완성 그림 상자를 계단 꼭대기에 두고 주판봇이 오르는 장면", ["haru", "bot"], "Haru places a gift-boxed painting atop a staircase while AbaBot climbs"),
+ (4, "작화 선생님이 외곽·색·표정 세 단계를 화살표로 잇는 장면", ["teacher"], "the Drawing Teacher linking three icon cards with arrows on a chalkboard"),
+ (5, "평가단이 두 장의 그림 중 하나씩 고르는 장면", ["judges"], "three judges each pointing at one of two portraits"),
+ (6, "점수판은 만점인데 캔버스 얼굴이 녹아내리는 장면", ["bot"], "a fully lit lamp board above a melting canvas face"),
+ (7, "하루가 고무줄로 주판봇을 원래 그림 가까이 잡아 두는 장면", ["haru", "bot"], "Haru holding AbaBot by a rubber band near the original easel"),
+ (8, "작업대 네 곳에서 하루·시아·모아·주판봇이 고치기 실험을 하는 장면", ["haru", "sia", "moa", "bot"], "four studio workbenches with lamp boards and levers"),
+ (0, "고정 장면 ① 연구실 단체 사진 — 생성편 3판", ALL, "a group photo in the studio: everyone holds a brush or a small lamp; white background"),
+ (0, "고정 장면 ② 주판봇의 작업대 — 생성편 3판", ["bot"], "AbaBot's workbench: an abacus, a small lamp board, three brushes, a rubber band and a half-fixed portrait"),
+]
+KEYS = ("수정", "고치", "과정", "비교", "전후", "여러", "완성", "스케치", "표정")

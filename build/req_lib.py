@@ -9,6 +9,7 @@ import os, csv, json, zipfile, shutil
 HOME = "/home/claude"
 REFS_REPO = os.path.join(HOME, "character_refs")
 BASE_DIR = os.path.join(HOME, "drawing_lab_07", "assets", "refs")          # 인물 기준 그림(연구실 그림)
+BASE_DIR2 = os.path.join(HOME, "character_x_ai", "shared", "refs")        # 시리즈에서 새로 만든 기준 그림(새 일일 알바 등)
 DATA_A = os.path.join(HOME, "character_x_ai", "data", "ahnboat_dataset", "img")
 
 CH = {
@@ -319,6 +320,8 @@ class Pack:
                     z.write(os.path.join(DATA_A, a), "attach/" + a)
                 elif os.path.exists(os.path.join(BASE_DIR, a)):
                     z.write(os.path.join(BASE_DIR, a), "attach/" + a)
+                elif os.path.exists(os.path.join(BASE_DIR2, a)):
+                    z.write(os.path.join(BASE_DIR2, a), "attach/" + a)
                 # 없는 첨부(예: teacher_sheet.png)는 이 꾸러미 안에서 먼저 만들어 저장하는 그림
         return zp, len(files), cnt
 
@@ -346,4 +349,6 @@ def make_redo(P, HOLD, REDO, zip_dir, tag="재요청1"):
                 z.write(os.path.join(DATA_A, a), "attach/" + a)
             elif os.path.exists(os.path.join(BASE_DIR, a)):
                 z.write(os.path.join(BASE_DIR, a), "attach/" + a)
+            elif os.path.exists(os.path.join(BASE_DIR2, a)):
+                z.write(os.path.join(BASE_DIR2, a), "attach/" + a)
     return zp

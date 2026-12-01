@@ -9,7 +9,7 @@ from requests_g4_scenes import MOOD, STYLE, COVERS, BODY, B, IL, KEYS, SHEET
 P = Pack("g4", "생성편4 제작에이전트 — 캐릭터 × 인공지능", ROOT, MOOD)
 A = P.add
 ALL = ["haru", "sia", "moa", "doctor", "fly", "bot"]
-A(SHEET[0], 0, "설정 시트", SHEET[1], "16:9", "cel", [], SHEET[2])
+A(SHEET[0], 0, "설정 시트", SHEET[1], "16:9", "cel", ["newbie"], SHEET[2])
 for key, part, alt, chars, scene in COVERS:
     A(key, part, "표지", alt, "16:9", "pixel", chars, scene)
 for i, steps in BODY.items():

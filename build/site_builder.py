@@ -24,8 +24,86 @@ def topnav(ep, cur, depth):
     return '<nav class="top"><div class="wrap">' + "".join(items) + "</div></nav>"
 
 
-def talk(lines):
-    return '<div class="talk">' + "".join(f"<p><b>{E(WHO.get(w, w))}</b> {E(t)}</p>" for w, t in lines) + "</div>"
+# 대화 표정 그림 — assets/chars/<인물>_<표정>.webp (fruitfly-lab-expressions 표정, 작화 선생님은 설정 시트에서 자른 얼굴)
+# e01 기쁨 · e04 놀람 · e07 설명 · e08 안내 · e09 생각 · e10 좋아요 · e13 보통 · e14 쑥스러움 · e15 당황 · e16 자신만만 · e19 신남 · e20 머쓱 · e24 충격
+EXPR = {"doctor": "e09", "haru": "e10", "sia": "e13", "moa": "e08", "jupanbot": "e16", "fruitfly": "e07", "teacher": "e09"}
+COLOR = {"doctor": "#7a3fd6", "haru": "#c42a6e", "sia": "#3d3d52", "moa": "#93651a", "jupanbot": "#0b7a86", "fruitfly": "#c93030", "teacher": "#1f3a5f"}
+
+
+def talk(lines, up="../"):
+    h = ['<div class="talk">']
+    for ln in lines:
+        w, t = ln[0], ln[1]
+        e = ln[2] if len(ln) > 2 else EXPR.get(w, "e13")
+        name = WHO.get(w, w)
+        img = f'<img src="{up}assets/chars/{w}_{e}.webp" alt="{E(name)}" width="56" height="56">' if w in EXPR else f'<span class="noimg">{E(name[:1])}</span>'
+        h.append(f'<div class="line">{img}<div class="bub"><b style="color:{COLOR.get(w, "#1f3a5f")}">{E(name)}</b>{E(t)}</div></div>')
+    return "".join(h) + "</div>"
+
+
+def quiz_html(q, qid):
+    opts = "".join(f'<button type="button" class="qopt" data-ok="{1 if n == q["ans"] else 0}">{"①②③④"[n]} {E(o)}</button>' for n, o in enumerate(q["opts"]))
+    return (f'<div class="quiz" id="{qid}"><p class="qq"><b>확인 퀴즈</b> — {E(q["q"])}</p><div class="qopts">{opts}</div>'
+            f'<details class="hint"><summary>힌트</summary>{E(q["hint"])}</details><p class="qres" hidden></p>'
+            f'<details class="qexp"><summary>정답과 해설</summary><b>{"①②③④"[q["ans"]]}</b> {E(q["exp"])}</details></div>')
+
+
+def rich_step(i, k, s, scene_attr="data-step"):
+    h = [f'<div class="step rich" id="s{k}"><h3>{i}-{k}. {E(s["title"])}</h3><p class="sub">{E(s["sub"])}</p>',
+         f'<p class="chips"><span class="chip">방법 · {E(s["method"])}</span><span class="chip">일상 · {E(s["daily"])}</span></p>']
+    if s.get("point"):
+        h.append(f'<p class="spoint"><b>이 단계의 학습 포인트</b> {E(s["point"])}</p>')
+    w = s["why"]
+    h.append('<div class="box why"><h4>왜 이렇게 하나</h4>'
+             f'<p><b>무엇이 문제인가</b> — {E(w["problem"])}</p><p><b>그냥 하면 막히는 곳</b> — {E(w["stuck"])}</p>'
+             f'<p><b>이렇게 푼다</b> — {E(w["solve"])}</p><p class="easy"><b>쉽게 말하면</b> {E(w["easy"])}</p></div>')
+    m = s.get("math")
+    if m:
+        h.append('<div class="box math"><h4>수식 상자</h4>' + talk([("haru", m["q"], "e09")]) +
+                 f'<p><b>말로 하면</b> — {E(m["words"])}</p><p><b>숫자로 한 번 해 보기</b></p><ol class="nums">' + "".join(f"<li>{E(x)}</li>" for x in m["nums"]) + "</ol>"
+                 f'<p><b>학교 수학으로 보면</b> — {E(m["school"])}</p><p class="formula">{E(m["formula"])}</p>'
+                 '<table class="parts-t"><tr><th>식 조각</th><th>뜻</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td></tr>" for a, b in m["parts"]) + "</table>"
+                 + talk([("haru", m["aside"], "e10")]) + "</div>")
+    h.append(f'<div class="grid2 ex"><div class="box"><h4>일상으로 치면</h4><p>{E(s["daily_ex"])}</p></div><div class="box"><h4>그림·검수 현장에서는</h4><p>{E(s["field_ex"])}</p></div></div>')
+    h.append(talk(s["dialog"]))
+    h.append(f'<div class="panel"><div class="ph"><b>실험 — {E(s["panel_title"])}</b><small>{E(s["panel_note"])}</small></div><div {scene_attr}="{E(s["panel"])}"></div></div>')
+    h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
+    h.append(img_slot(f"s{i}_{k}", s.get("img_alt", s["title"])))
+    h.append(f'<div class="box ai"><h4>AI 결과, 그대로 써도 될까?</h4><p>{E(s["ai"]["q"])}</p><details><summary>답 보기</summary><p>{E(s["ai"]["a"])}</p></details></div>')
+    h.append(f'<div class="box caution"><h4>주의할 점</h4><p>{E(s["caution"])}</p></div>')
+    h.append(quiz_html(s["quiz"], f"q{i}_{k}") + "</div>")
+    return "".join(h)
+
+
+def end_sections(ep, i, p):
+    h = []
+    if p.get("goals"):
+        h.append('<h2 id="check">학습 목표 점검</h2><p>처음에 세운 목표를 스스로 확인합니다. 확인한 목표에 표시하세요(이 화면에서만 쓰이고 저장되지 않습니다).</p><ul class="gcheck">'
+                 + "".join(f'<li><label><input type="checkbox"> {E(g)}</label> <a href="#{a}" class="small">다시 보기</a></li>' for g, a, c in p["goals"]) + "</ul>")
+    ev = p.get("eval")
+    if ev:
+        tot = [sum(r[1]) for r in ev["rows"]]
+        h.append('<h2 id="eval">평가 — 평가단의 채점</h2><table><tr><th>평가단</th>' + "".join(f"<th>{E(x)}</th>" for x in ev["items"]) + '<th>합계(15)</th><th>한 줄 평</th></tr>'
+                 + "".join(f'<tr><td><b>{E(r[0])}</b></td>' + "".join(f"<td>{v:.1f}</td>" for v in r[1]) + f"<td><b>{t:.1f}</b></td><td>{E(r[2])}</td></tr>" for r, t in zip(ev["rows"], tot))
+                 + f'</table><p class="small">점수는 5점 만점이며 이 페이지를 위한 예시값입니다. 평균 합계 {sum(tot) / len(tot):.1f}점.</p>' + talk([("doctor", ev["doctor"], "e08")]))
+    sm = p.get("summary")
+    if sm:
+        h.append('<h2 id="sum">정리</h2><table><tr><th>단계</th><th>식·숫자</th><th>작업 요령</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td></tr>" for a, b, c in sm) + "</table>")
+    nx = p.get("next")
+    if nx:
+        h.append('<h2 id="next">다음으로</h2>' + talk(nx["talk"]) + f'<p class="go"><a href="{E(nx["link"])}">{E(nx["label"])}</a></p>')
+    kg = p.get("kg")
+    if kg:
+        h.append('<h2 id="kg">지식 색인</h2><table><tr><th>종류</th><th>이름</th><th>뜻</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td></tr>" for a, b, c in kg) + "</table>")
+        import json as _j
+        pack = {"@context": "https://schema.org", "@type": "LearningResource", "name": p["title"], "isPartOf": ep["title"], "author": "안상선 ((주)M-Robo 대표)",
+                "about": [{"@type": "DefinedTerm", "termCode": a, "name": b, "description": c} for a, b, c in kg],
+                "citation": [{"@type": "CreativeWork", "author": a, "datePublished": y, "name": t, "publisher": pub} for a, y, t, pub in p.get("bib", [])]}
+        js = _j.dumps(pack, ensure_ascii=False)
+        h.append('<h2 id="export">온톨로지·서지 꾸러미</h2><p>이 부의 개념 노드와 참고 문헌을 JSON-LD로 내려받습니다.</p>'
+                 f'<script type="application/ld+json">{js}</script><button type="button" class="dl" data-json=\'{E(js)}\'>JSON-LD 내려받기</button>'
+                 '<ul class="bib">' + "".join(f"<li>{E(a)} ({y}). <i>{E(t)}</i>. {E(pub)}.</li>" for a, y, t, pub in p.get("bib", [])) + "</ul>")
+    return "".join(h)
 
 
 IMG = {"root": None, "ep": None}   # build()가 채운다: 그림이 들어오면 assets/img/<편>/<키>.webp를 보인다
@@ -55,6 +133,13 @@ def make_section(ep, i):
     return "".join(h)
 
 
+PAGE_JS = ("<script>document.querySelectorAll('.quiz').forEach(function(q){var r=q.querySelector('.qres');q.querySelectorAll('.qopt').forEach(function(b){b.addEventListener('click',function(){"
+           "q.querySelectorAll('.qopt').forEach(function(x){x.classList.remove('ok','no')});var ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');r.hidden=false;"
+           "r.textContent=ok?'맞았습니다! 아래 해설도 확인해 보세요.':'아쉬워요. 힌트를 열어 보고 다시 골라 보세요.';})})});"
+           "document.querySelectorAll('button.dl').forEach(function(b){b.addEventListener('click',function(){var a=document.createElement('a');"
+           "a.href=URL.createObjectURL(new Blob([b.dataset.json],{type:'application/ld+json'}));a.download='ontology.jsonld';a.click();})});</script>")
+
+
 def part_page(ep, i, p):
     depth = 1
     parts = [head(f'{p["title"]} — {ep["track_name"]} {ep["no"]}', depth, ep["scripts"]), topnav(ep, i, depth), '<main class="wrap">']
@@ -62,6 +147,9 @@ def part_page(ep, i, p):
     parts.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span><span class="tag">{i}부</span>')
     parts.append(f'<h1>{E(p["title"])}</h1><p class="kicker">{E(p["sub"])}</p><p class="by">{AUTHOR}</p>')
     parts.append('<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol>' + "".join(f"<li>{E(x)}</li>" for x in p["three"]) + "</ol></div>")
+    if p.get("goals"):
+        parts.append('<div class="goals"><h3>학습 목표 — 이 부를 마치면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(g)} <a href="#{a}" class="small">확인: {E(c)}</a></li>' for g, a, c in p["goals"]) + "</ol>"
+                     '<h3>학습 포인트 — 꼭 가져갈 낱말</h3><dl class="pts">' + "".join(f"<dt>{E(a)}</dt><dd>{E(b)}</dd>" for a, b in p.get("points", [])) + "</dl></div>")
     parts.append(f'<h2 id="task">오늘의 과제</h2>{talk(p["talk"])}')
     parts.append(f'<h2 id="map">지도로 먼저 보기</h2><p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
@@ -70,10 +158,15 @@ def part_page(ep, i, p):
         en = p["engine"]
         parts.append(f'<h2 id="engine">엔진실 — {E(en["title"])}</h2><p>{E(en["intro"])}</p>')
         parts.append(f'<div class="panel"><div class="ph"><b>{E(ep["engine_name"])}</b><small>{E(en["note"])}</small></div><div data-scene="{E(en["scene"])}"></div></div>')
-    for k, s in enumerate(p["steps"], 1):
-        parts.append(f'<div class="step" id="s{k}"><h3>{i}-{k}. {E(s[0])}</h3><p class="sub">{E(s[1])}</p>')
-        parts.append(img_slot(f"s{i}_{k}", s[2] if len(s) > 2 else "단계 그림"))
-        parts.append('<p class="todo">본문(왜 이렇게 하나 · 수식 상자 · 대화 · 실험 · 풀이 · AI 결과 · 주의할 점 · 퀴즈)은 확인 뒤 채웁니다.</p></div>')
+    if p.get("steps_rich"):
+        parts.append('<nav class="toc"><b>이 부의 단계</b> ' + " · ".join(f'<a href="#s{k}">{i}-{k}. {E(s["title"])}</a>' for k, s in enumerate(p["steps_rich"], 1)) + "</nav>")
+        for k, s in enumerate(p["steps_rich"], 1):
+            parts.append(rich_step(i, k, s))
+    else:
+        for k, s in enumerate(p["steps"], 1):
+            parts.append(f'<div class="step" id="s{k}"><h3>{i}-{k}. {E(s[0])}</h3><p class="sub">{E(s[1])}</p>')
+            parts.append(img_slot(f"s{i}_{k}", s[2] if len(s) > 2 else "단계 그림"))
+            parts.append('<p class="todo">본문(왜 이렇게 하나 · 수식 상자 · 대화 · 실험 · 풀이 · AI 결과 · 주의할 점 · 퀴즈)은 확인 뒤 채웁니다.</p></div>')
     ils = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == i]
     if ils:
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(x["key"], x["alt"], "개념 일러스트") for x in ils))
@@ -88,12 +181,16 @@ def part_page(ep, i, p):
                      + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>")
     else:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p class="todo">참고 그림의 구도·포즈·화풍을 연구실 인물로 다시 그린 그림이 들어갑니다(1차 그림 뒤).</p>')
+    parts.append(end_sections(ep, i, p))
     nav = ['<div class="next">']
     nav.append(f'<a href="p{i-1}.html">← {i-1}부</a>' if i > 1 else '<a href="index.html">← 목차</a>')
     nav.append(f'<a href="p{i+1}.html">{i+1}부 →</a>' if i < len(ep["parts"]) else f'<a href="{E(ep["pair_link"])}">짝 편으로 →</a>')
     parts.append("".join(nav) + "</div></main>")
     parts.append(f'<footer><div class="wrap">{ep["footer"]}</div></footer>')
     parts.append(f'<script src="../assets/js/{ep["scenes_js"]}"></script>')
+    if p.get("steps_js"):
+        parts.append(f'<script src="../assets/js/{p["steps_js"]}"></script>')
+    parts.append(PAGE_JS)
     parts.append("<script>document.querySelectorAll('button.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.previousElementSibling.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='복사했어요'},function(){b.textContent='직접 선택해 복사하세요'});setTimeout(function(){b.textContent='복사'},1500)})})</script></body></html>")
     return "".join(parts)
 

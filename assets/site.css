@@ -58,3 +58,28 @@ button.copy{border:1px solid #1f3a5f;background:#fff;color:#1f3a5f;border-radius
 .bench .wb.blue{border-left-color:#2458d6}.bench .wb.green{border-left-color:#0f8f84}.bench .wb h3{margin:0 0 4px;font-size:17px}
 .bench .goal{color:var(--muted);font-size:14px;margin:0 0 8px}.pass{color:#0f8f84}.fail{color:#c9302c}
 .bench .grid figure select{width:100%;font-size:12px;margin-top:4px}
+/* v1.3 단계 본문 · 대화 표정 · 퀴즈 · 평가 */
+.talk{margin:14px 0;display:flex;flex-direction:column;gap:10px}.talk p{background:none;padding:0;margin:0}
+.talk .line{display:flex;gap:10px;align-items:flex-start}.talk .line img,.talk .noimg{width:56px;height:56px;border-radius:12px;flex:none;background:var(--soft);object-fit:cover}
+.talk .noimg{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--track)}
+.talk .bub{background:var(--soft);border-radius:12px;padding:8px 12px;font-size:15px;max-width:760px}.talk .bub b{display:block;font-size:13px;line-height:1.4}
+.toc{background:var(--soft);border-radius:12px;padding:10px 14px;margin:18px 0;font-size:14px;line-height:1.9}.toc a{margin-right:4px}
+.step.rich{border-left:4px solid var(--track);padding-left:18px;margin:40px 0}.step.rich h3{font-size:21px;color:var(--track)}
+.chips{margin:4px 0 10px}.chip{display:inline-block;font-size:12.5px;padding:2px 10px;border-radius:20px;background:#e8f3f2;color:var(--teal);margin-right:6px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:12px 0;background:#fff}.box h4{margin:0 0 6px;font-size:16px;color:var(--track)}.box p{margin:6px 0}
+.box.why{border-left:5px solid var(--teal)}.box .easy{background:#eef7f2;border-radius:8px;padding:6px 10px}
+.box.math{border:2px solid #c9d3df;background:#fbfcfe}.formula{font-family:"Cambria Math","Times New Roman",serif;font-size:18px;text-align:center;background:#fff;border:1px dashed #c9d3df;border-radius:8px;padding:8px;margin:10px 0}
+.nums{margin:4px 0 8px;padding-left:22px}.parts-t td:first-child{white-space:nowrap;font-weight:600}
+.grid2.ex .box{margin:0}.box.interp{border-left:5px solid var(--orange)}.box.ai{border-left:5px solid #7a3fd6}.box.caution{border-left:5px solid #b08900;background:#fffbea}
+details summary{cursor:pointer;color:var(--teal);font-weight:600}
+.quiz{border:2px solid var(--track);border-radius:12px;padding:12px 16px;margin:14px 0}.quiz .qq{margin:0 0 8px}.qopts{display:flex;flex-direction:column;gap:6px}
+.qopt{text-align:left}.qopt.ok{background:#0f8f84;border-color:#0f8f84;color:#fff}.qopt.no{background:#c9302c;border-color:#c9302c;color:#fff}.qres{font-weight:600;margin:8px 0}
+.sbar{display:flex;height:22px;border-radius:6px;overflow:hidden;margin:8px 0;font-size:12px;color:#fff}.sbar span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.mrow{display:flex;gap:12px;align-items:flex-start;margin:6px 0}.mcv{width:200px;height:200px;border-radius:10px;border:2px solid var(--line);image-rendering:pixelated}
+.swatch{display:inline-block;width:22px;height:14px;border-radius:4px;vertical-align:-2px;margin-left:8px;border:1px solid #ccc}
+.small{font-size:13px;color:var(--muted)}.go a{font-weight:700;font-size:17px}.bib{font-size:14px}
+.goals{border:2px solid var(--teal);border-radius:14px;padding:12px 18px;margin:18px 0;background:#f6fbfa}.goals h3{margin:6px 0;font-size:16px;color:var(--teal)}.goals ol{margin:0 0 6px;padding-left:20px}
+.pts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:4px 0;font-size:15px}.pts dt{font-weight:700;color:var(--track)}.pts dd{margin:0}
+.spoint{background:#f6fbfa;border-left:4px solid var(--teal);border-radius:6px;padding:6px 10px;margin:6px 0 10px;font-size:15px}.spoint b{color:var(--teal);margin-right:6px}
+.gcheck{list-style:none;padding:0}.gcheck li{margin:6px 0}
+@media(max-width:640px){.pts{grid-template-columns:1fr}.pts dd{margin-bottom:6px}.mrow{flex-direction:column}}

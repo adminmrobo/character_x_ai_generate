@@ -90,8 +90,11 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
     if s.get("examples"):
         al = alts or {}
-        h.append('<div class="exs"><h4>그림으로 보는 예</h4><div class="exgrid">' + "".join(f'<figure><a href="../assets/img/{IMG["ep"]}/{E(key)}.webp" target="_blank" rel="noopener"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(al.get(key, key))}" loading="lazy"></a><figcaption>{E(al.get(key, ""))}</figcaption></figure>' for key, _ in s["examples"]) + "</div>"
-                 + "<p>" + " ".join(E(n) for _, n in s["examples"] if n) + "</p></div>")
+        h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(빨간 테두리) 머리 자리의 밝기·붉은기·노란기를 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
+                 + "".join(f'<div class="exrow"><figure class="exfig" data-gal="{E(key)}"><a href="../assets/img/{IMG["ep"]}/{E(key)}.webp" target="_blank" rel="noopener"><span class="exwrap"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(al.get(key, key))}" loading="lazy"></span></a><figcaption>{E(al.get(key, ""))}</figcaption></figure>'
+                           f'<div class="exan"><div class="exmeas" data-gal="{E(key)}"></div><p>{E(n)}</p></div></div>' for key, n in s["examples"])
+                 + (f'<div class="panel"><div class="ph"><b>실험 — {E(s["ex_panel"][1])}</b><small>{E(s["ex_panel"][2])}</small></div><div data-step="{E(s["ex_panel"][0])}"></div></div>' if s.get("ex_panel") else "")
+                 + "</div>")
     ik = s.get("img", f"s{i}_{k}")
     if ik is not False:
         h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))

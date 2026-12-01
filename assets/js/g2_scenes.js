@@ -18,7 +18,7 @@
   var lo = [9, 9, 9], hi = [-9, -9, -9]; Z.forEach(function (z) { for (var j = 0; j < 3; j++) { lo[j] = Math.min(lo[j], z[j]); hi[j] = Math.max(hi[j], z[j]); } });
   var SC = Math.max(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]);
   function to3(z) { return [0, 1, 2].map(function (j) { return Math.max(-1.3, Math.min(1.3, (z[j] - (lo[j] + hi[j]) / 2) / SC * 1.8)); }); }
-  var P3 = Z.map(to3), CARD = '../../assets/faces/', rc = Space3D.rng(5), CS = {}; while (Object.keys(CS).length < 110) CS[Math.floor(rc() * n)] = 1;
+  var P3 = Z.map(to3), CARD = '../assets/faces/', rc = Space3D.rng(5), CS = {}; while (Object.keys(CS).length < 110) CS[Math.floor(rc() * n)] = 1;
   function el(t, h, c) { var e = document.createElement(t); if (h != null) e.innerHTML = h; if (c) e.className = c; return e; }
   function scaffold(host, label) { var box = el('div'), ctl = el('div', null, 'ctl'), out = el('div', null, 'out'), grid = el('div', null, 'grid'); host.appendChild(box); host.appendChild(ctl); host.appendChild(out); host.appendChild(grid);
     return { sp: new Space3D(box, { axes: ['엔진 축 1', '엔진 축 2', '엔진 축 3'], label: label }), ctl: ctl, out: out, grid: grid }; }

@@ -1,6 +1,6 @@
 /* 생성편 0 · 규칙으로 조립해 그리기 — 부품 조립 엔진과 3D 규칙 상자, 연습장. 새로 작성. RuleCore(rule_core.js) 사용 */
 (function () {
-  var RC = RuleCore, D = RC.D, F = D.f, L = D.lab, n = F.length, P3 = F.map(RC.to3), CARD = '../../assets/faces/';
+  var RC = RuleCore, D = RC.D, F = D.f, L = D.lab, n = F.length, P3 = F.map(RC.to3), CARD = '../assets/faces/';
   var rc = Space3D.rng(3), CS = {}; while (Object.keys(CS).length < 90) CS[Math.floor(rc() * n)] = 1;
   var BOXC = { haru: '#e86fa0', sia: '#2b2f3a', moa: '#b08900' };
   var HAIR = [['pink', '분홍'], ['black', '검정'], ['beige', '베이지'], ['charcoal', '짙은 회색']], EYE = [['blue', '파랑'], ['gray', '회색'], ['amber', '호박색']];

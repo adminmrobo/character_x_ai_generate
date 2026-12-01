@@ -17,7 +17,7 @@
   var SC = Math.max(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]);
   function to3(z) { return [0, 1, 2].map(function (j) { return (z[j] - (lo[j] + hi[j]) / 2) / SC * 1.8; }); }
   function from3(p) { return [0, 1, 2].map(function (j) { return p[j] / 1.8 * SC + (lo[j] + hi[j]) / 2; }); }
-  var P3 = Z.map(to3), CARD = '../../assets/faces/';
+  var P3 = Z.map(to3), CARD = '../assets/faces/';
   var rc = Space3D.rng(5), CARDSET = {}; while (Object.keys(CARDSET).length < 150) CARDSET[Math.floor(rc() * n)] = 1;
   function el(tag, h, cls) { var e = document.createElement(tag); if (h != null) e.innerHTML = h; if (cls) e.className = cls; return e; }
   function scaffold(host, label) { var box = el('div'), ctl = el('div', null, 'ctl'), out = el('div', null, 'out'), grid = el('div', null, 'grid'); host.appendChild(box); host.appendChild(ctl); host.appendChild(out); host.appendChild(grid);

@@ -33,7 +33,7 @@ IMG = {"root": None, "ep": None}   # build()가 채운다: 그림이 들어오�
 
 def img_slot(key, what, kind="본문"):
     if IMG["root"] and os.path.exists(os.path.join(IMG["root"], "assets", "img", IMG["ep"], key + ".webp")):
-        return f'<figure class="pic" id="img-{E(key)}"><img src="../../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(what)}" loading="lazy"><figcaption>{E(what)}</figcaption></figure>'
+        return f'<figure class="pic" id="img-{E(key)}"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(what)}" loading="lazy"><figcaption>{E(what)}</figcaption></figure>'
     return f'<div class="ph-img" id="img-{E(key)}">그림 준비 중 · {E(kind)} <code>{E(key)}</code><br>{E(what)}</div>'
 
 
@@ -56,7 +56,7 @@ def make_section(ep, i):
 
 
 def part_page(ep, i, p):
-    depth = 2
+    depth = 1
     parts = [head(f'{p["title"]} — {ep["track_name"]} {ep["no"]}', depth, ep["scripts"]), topnav(ep, i, depth), '<main class="wrap">']
     parts.append(img_slot(f"cover_p{i}", f"{i}부 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
     parts.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span><span class="tag">{i}부</span>')
@@ -93,13 +93,13 @@ def part_page(ep, i, p):
     nav.append(f'<a href="p{i+1}.html">{i+1}부 →</a>' if i < len(ep["parts"]) else f'<a href="{E(ep["pair_link"])}">짝 편으로 →</a>')
     parts.append("".join(nav) + "</div></main>")
     parts.append(f'<footer><div class="wrap">{ep["footer"]}</div></footer>')
-    parts.append(f'<script src="../../assets/js/{ep["scenes_js"]}"></script>')
+    parts.append(f'<script src="../assets/js/{ep["scenes_js"]}"></script>')
     parts.append("<script>document.querySelectorAll('button.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.previousElementSibling.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='복사했어요'},function(){b.textContent='직접 선택해 복사하세요'});setTimeout(function(){b.textContent='복사'},1500)})})</script></body></html>")
     return "".join(parts)
 
 
 def index_page(ep):
-    depth = 2
+    depth = 1
     h = [head(f'{ep["title"]} — {ep["track_name"]} {ep["no"]}', depth, ep["scripts"]), topnav(ep, "index", depth), '<main class="wrap">']
     h.append(img_slot("cover_index", "편 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
     h.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span>')

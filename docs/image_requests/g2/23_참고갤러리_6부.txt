@@ -1,0 +1,44 @@
+# 대화 23 · 참고 갤러리 · 3장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: sia_anime_base.png, sia_sheet.png, R503.jpg, moa_anime_base.png, moa_sheet.png, haru_anime_base.png, haru_sheet.png, R174.jpg, doctor_sheet.png, R063.jpg
+
+==================== g6_34.webp (참고 갤러리 · 6부)
+그림 설명: 참고 R503의 구도·포즈·화풍 — 검은 오프숄더 드레스 차림 흑발 여성의 빈티지 패션 화보
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R503.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 빈티지 패션 일러스트, 크림색 바탕과 창문
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 눈높이, 전신 + 얼굴 둥근 사각 컷 / 한 손을 들고 선 전신, 얼굴 컷은 미소 / 소품: 검은 드레스, 장갑 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_35.webp (참고 갤러리 · 6부)
+그림 설명: 참고 R174의 구도·포즈·화풍 — 여성 인물 9명을 3x3 격자로 배치하고 아래에 이름 자막을 넣은 애니메이션 캡처 모음
+
+Illustration, vertical 3:4.
+Use the attached reference image 'R174.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션 셀 채색, 깔끔한 얇은 선, 낮은 채도의 부드러운 색, 단순한 그림자 두 단계
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 정사각형에 가까운 3x3 격자, 한 컷에 한 명씩 중앙 배치, 각 컷 하단에 굵은 흰 글씨 자막 / 대부분 눈높이, 일부는 약간 아래나 위에서 봄. 상반신 중심이고 일부는 전신·뒷모습 / 어깨 너머로 돌아보기, 탕에 몸 담그기, 쪼그려 앉기, 정면 서기, 상자에 상반신을 넣고 엎드리기, 머리카락을 휘날리며 지팡이 쥐기 등 컷마다 다름 / 대체로 무표정하고 차분함. 은근한 미소와 졸린 눈, 단호한 눈빛이 섞임 / 어두운 실내, 나무 욕탕, 성당 의자, 숲, 밤하늘, 돌 유적 등 컷마다 다른 배경 / 컷마다 다름. 실내 따뜻한 조명, 숲의 자연광, 푸른 밤빛, 어두운 실내의 차가운 빛 / 소품: 온천탕, 꽃 장식 관, 보물상자(미믹), 긴 지팡이, 프릴 망토, 머리 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== g6_36.webp (참고 갤러리 · 6부)
+그림 설명: 참고 R063의 구도·포즈·화풍 — 검은 배경에서 복싱 글러브를 끼고 주먹을 든 근육질 남성 격투가의 세로 일러스트
+
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R063.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀화 기반, 굵고 거친 먹선과 붓 터치, 흑백 위주에 빨강·주황 포인트, 물감 튀김 효과가 강한 고대비 화풍
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: 1인 중앙 배치, 세로로 긴 화면(약 1:2), 인물이 화면을 꽉 채움 / 약간 아래에서 올려다봄, 무릎 위까지 보이는 반신~전신 / 오른 주먹을 가슴 앞까지 들어 올리고 왼팔은 아래로 내린 채 몸을 살짝 비튼 전투 대기 자세 / 눈썹을 찌푸리고 입을 다문 결연하고 날카로운 표정 / 검은 단색 배경에 빨간 물감 튀김과 사선 효과선 / 앞쪽 위에서 오는 강한 빛, 피부는 하얗게 날리고 그림자는 짙음, 어두운 배경과 붉은 효과로 긴장감 있는 분위기 / 소품: 주황색 복싱 글러브, 손목 밴드, 끈 달린 검정·빨강 트레이닝 바지 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters:
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Keep the reference's own art style as described above.
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

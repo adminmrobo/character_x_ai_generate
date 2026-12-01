@@ -1,0 +1,67 @@
+# 대화 07 · 본문 · 6장
+Genspark에서 새 대화를 열고, 아래 그림을 먼저 첨부한 뒤 그림을 한 장씩 요청하세요.
+첨부: haru_anime_base.png, haru_sheet.png, fruitfly_sprites_6.png, sia_anime_base.png, sia_sheet.png, jupanbot_ref_genspark_v0.png, moa_anime_base.png, moa_sheet.png, doctor_sheet.png
+
+==================== s5_1.webp (본문 · 5부)
+그림 설명: 한 걸음 노이즈
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: an art studio where swirling sand and mist gather into pictures; canvases, brushes and warm colors; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a portrait with a light sprinkle of sand over it; the Fruit Fly holds a tiny sand shaker
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m5_1b.webp (직접 만들기 B · 5부)
+그림 설명: 노이즈가 많으면
+(바로 위 s5_1.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 모래가 두꺼워졌나)
+
+Same image. Change only: the portrait has a thick layer of sand already. Keep the same characters, framing, outfits and art style.
+
+==================== s5_2.webp (본문 · 5부)
+그림 설명: 열 걸음, 백 걸음
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: an art studio where swirling sand and mist gather into pictures; canvases, brushes and warm colors; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a row of the same portrait getting sandier step by step; Sia and AbaBot walk along it
+Characters:
+  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== s5_3.webp (본문 · 5부)
+그림 설명: 끝은 모래알
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: an art studio where swirling sand and mist gather into pictures; canvases, brushes and warm colors; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: a canvas completely covered in uniform sand with no face visible; Moa and the Fruit Fly stare
+Characters:
+  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt
+  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+
+==================== m5_2b.webp (직접 만들기 B · 5부)
+그림 설명: 모래알이 아니라면
+(바로 위 s5_3.webp를 만든 같은 대화에 이어서 넣으세요. 결과에서 확인할 것: 희미한 얼굴이 남았나)
+
+Same image. Change only: the final canvas still shows a faint face under the sand. Keep the same characters, framing, outfits and art style.
+
+==================== s5_4.webp (본문 · 5부)
+그림 설명: 거꾸로 걸을 수 있다면?
+
+Illustration, wide 16:9.
+Art style: warm workshop anime illustration, soft pencil-like lines, warm palette (honey, coral, cream, light wood), gentle painterly shading, cozy studio light.
+Mood: an art studio where swirling sand and mist gather into pictures; canvases, brushes and warm colors; white or very light background. No text anywhere.
+Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
+Scene: Haru points from the sand canvas back toward the clean portrait with a curved arrow drawn in the air (no text); the Professor thinks
+Characters:
+  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie
+Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

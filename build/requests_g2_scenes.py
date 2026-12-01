@@ -1,0 +1,75 @@
+# -*- coding: utf-8 -*-
+"""생성편 2 그림 장면 글 (requests_g2.py가 읽는다)"""
+MOOD = "Mood: an art studio where swirling sand and mist gather into pictures; canvases, brushes and warm colors; white or very light background. No text anywhere."
+STYLE = "warm"
+ALL = ["haru", "sia", "moa", "doctor", "fly", "bot"]
+COVERS = [
+ ("cover_index", 0, "생성편 2 표지 — 모래 바람이 캔버스 위에서 얼굴로 모이는 작업실", ALL, "a sunny art studio: a swirl of glowing sand rises from a jar and gathers on a big canvas into a soft face; Haru holds a dial, Sia and Moa hold name tags, the Fruit Fly sweeps with a brush, AbaBot watches amazed, the Professor smiles"),
+ ("cover_p1", 1, "1부 표지", ["haru", "bot"], "Haru clips name tags to rows of portrait sketches on a drying line while AbaBot hands her more"),
+ ("cover_p2", 2, "2부 표지", ["moa", "haru"], "Moa mixes two jars of colored paint labeled only by color swatches, pouring 7 parts and 3 parts onto a palette; Haru watches"),
+ ("cover_p3", 3, "3부 표지", ["sia", "haru"], "Sia holds a mask with Haru's expression; behind it her own face shows the very same expression"),
+ ("cover_p4", 4, "4부 표지", ["haru", "fly"], "word tiles with simple icons float and connect by threads to matching portrait cards on a big board; Haru and the Fruit Fly pull the threads"),
+ ("cover_p5", 5, "5부 표지", ["haru"], "Haru's portrait on an easel gradually dissolving into sand from left to right in a gentle wind"),
+ ("cover_p6", 6, "6부 표지", ["fly", "sia"], "the Fruit Fly sweeps a pile of sand with a tiny brush, revealing a face underneath; Sia leans in"),
+ ("cover_p7", 7, "7부 표지", ["haru", "sia"], "Haru turns a big brass dial; sand swirls toward a canvas and forms Sia's face more strongly"),
+ ("cover_p8", 8, "연습장 표지", ALL, "four workbenches in the studio with dials, sand trays and canvases; the lab members work at each"),
+]
+BODY = {
+ 1: [("이름표는 어디서 오나", ["haru", "bot"], "Haru sorts portrait sketches into folders by character; AbaBot carries folders"),
+     ("요청문 = 이름표", ["sia", "fly"], "Sia pins a picture-request card (icons only) next to the finished portrait it produced; the Fruit Fly compares them"),
+     ("이름표가 틀리면 그림도 틀린다", ["bot", "moa"], "AbaBot put Moa's portrait in Sia's folder by mistake; Moa points it out"),
+     ("분류 2와 같은 이름표", ["haru", "doctor"], "Haru hands a tagged folder to the Professor, who carries it to a judging room next door")],
+ 2: [("이름표별 평균 얼굴", ["haru", "moa"], "a soft blurry average portrait glows above a stack of Haru's sketches; Moa holds the stack"),
+     ("평균 + 한 축", ["sia", "doctor"], "the Professor slides a brightness lever and the average portrait becomes lighter while staying the same person; Sia watches"),
+     ("섞인 이름표 — 7 : 3", ["moa", "haru"], "two paint jars pour 7 parts and 3 parts into one cup; the cup's paint becomes a new soft face"),
+     ("평균의 한계 — 흐림", ["bot", "fly"], "AbaBot squints at a very blurry average portrait; the Fruit Fly wipes its glasses")],
+ 3: [("이름표를 함께 넣어 줄이기", ["haru", "fly"], "a portrait goes into a funnel together with a small name tag; the funnel outputs a few beads and the tag separately"),
+     ("같은 숫자, 다른 이름표", ["sia", "moa"], "the same few beads go back into the reverse funnel with a different name tag, producing a different character with the same head tilt"),
+     ("인물은 바뀌고 표정은 남는다", ["sia", "haru"], "four portraits in a row: Haru, Sia, Moa and the Professor all with the same head tilt and lighting"),
+     ("분류 2 판별기로 채점", ["doctor", "judges"], "the three judges hold up colored tags confirming each swapped portrait; the Professor records")],
+ 4: [("글과 그림을 같은 지도에", ["haru", "fly"], "word tiles (simple icons: pink hair, buns, glasses) and portrait cards float on the same map; similar ones drift together"),
+     ("맞는 짝은 가깝게, 틀린 짝은 멀게", ["sia", "bot"], "Sia pulls a matching word tile toward its portrait with a thread while AbaBot pushes a wrong pair apart"),
+     ("낱말로 얼굴 찾기", ["moa", "haru"], "Moa drops a glasses-icon tile onto the map and nearby portraits light up"),
+     ("큰 도구가 글을 알아듣는 방식", ["doctor", "haru"], "a giant machine reading word tiles and turning them into glowing coordinates on a map; the Professor explains to Haru")],
+ 5: [("한 걸음 노이즈", ["haru", "fly"], "a portrait with a light sprinkle of sand over it; the Fruit Fly holds a tiny sand shaker"),
+     ("열 걸음, 백 걸음", ["sia", "bot"], "a row of the same portrait getting sandier step by step; Sia and AbaBot walk along it"),
+     ("끝은 모래알", ["moa", "fly"], "a canvas completely covered in uniform sand with no face visible; Moa and the Fruit Fly stare"),
+     ("거꾸로 걸을 수 있다면?", ["haru", "doctor"], "Haru points from the sand canvas back toward the clean portrait with a curved arrow drawn in the air (no text); the Professor thinks")],
+ 6: [("한 걸음 걷어 내기를 배운다", ["fly", "sia"], "the Fruit Fly gently brushes away one thin layer of sand; a faint outline appears; Sia takes notes"),
+     ("걸음 수와 또렷함", ["haru", "bot"], "three canvases: brushed once (still sandy), brushed five times (clear face), brushed fifty times (clear face); Haru and AbaBot compare"),
+     ("평균이 아니라 한 장", ["moa", "haru"], "from three different sand piles three different clear faces appear; Moa compares them with one blurry average portrait"),
+     ("왜 큰 도구가 또렷한가", ["doctor", "sia"], "the Professor shows Sia a small box of beads being brushed instead of the full canvas, then the beads become a big clear painting")],
+ 7: [("조건을 붙인 걷어 내기", ["haru", "sia"], "Haru brushes the sand while holding Sia's name tag; the face appearing is clearly Sia"),
+     ("조건 세기 다이얼", ["haru", "doctor"], "a brass dial with three positions; the Professor turns it while three canvases show the same face more and more strongly"),
+     ("너무 약하면 아무나, 너무 세면 과장", ["bot", "moa"], "three canvases: weak dial gives a random person, middle gives Moa, strongest gives an exaggerated caricature of Moa; AbaBot laughs, Moa frowns"),
+     ("프롬프트가 하는 일", ["haru", "fly"], "a word tile slides into the dial and the dial turns by itself; Haru and the Fruit Fly watch the canvas")],
+}
+B = {
+ 1: [("s1_3", "이름표가 맞았다면", "Moa's portrait is now in the correct folder and AbaBot gives a thumbs up.", "폴더가 바로잡혔나"),
+     ("s1_2", "요청문이 없다면", "remove the request card; Sia holds only the portrait.", "요청 카드가 사라졌나")],
+ 2: [("s2_3", "섞지 않으면", "pour only one jar; the cup becomes the plain average face of one character.", "한 인물 얼굴인가"),
+     ("s2_4", "평균이 또렷했다면", "the average portrait is perfectly sharp; AbaBot smiles.", "또렷해졌나")],
+ 3: [("s3_2", "이름표를 바꾸지 않으면", "the same name tag goes back in and the original character comes out.", "같은 인물이 나왔나"),
+     ("s3_3", "표정까지 바뀐다면", "the four portraits now each have a different head tilt and lighting.", "자세가 제각각인가")],
+ 4: [("s4_2", "짝을 엉뚱하게 지으면", "the threads connect word tiles to the wrong portraits.", "엉뚱한 짝인가"),
+     ("s4_3", "다른 낱말을 넣으면", "Moa drops a pink-hair-icon tile instead and different portraits light up.", "빛나는 얼굴이 바뀌었나")],
+ 5: [("s5_1", "노이즈가 많으면", "the portrait has a thick layer of sand already.", "모래가 두꺼워졌나"),
+     ("s5_3", "모래알이 아니라면", "the final canvas still shows a faint face under the sand.", "희미한 얼굴이 남았나")],
+ 6: [("s6_2", "한 번만 쓸면", "all three canvases were brushed only once and stay sandy.", "셋 다 모래투성이인가"),
+     ("s6_3", "같은 씨앗이면", "all three sand piles produce the identical face.", "세 얼굴이 같은가")],
+ 7: [("s7_2", "다이얼을 끄면", "the dial is at zero and the three canvases show three random people.", "아무나 나왔나"),
+     ("s7_3", "가장 세게", "all three canvases show the exaggerated caricature.", "셋 다 과장됐나")],
+}
+IL = [
+ (1, "하루가 얼굴 카드마다 이름표를 달아 서랍에 넣는 장면", ["haru"], "Haru clips tags on portrait cards and files them into a drawer cabinet"),
+ (2, "모아가 두 색 물감을 7:3으로 섞어 새 얼굴을 칠하는 장면", ["moa"], "Moa mixes two paints on a palette and paints a new soft face"),
+ (3, "시아가 하루의 가면을 벗기자 같은 표정의 시아 얼굴이 나오는 장면", ["sia", "haru"], "Sia lowers a mask with Haru's face, revealing her own face with the same expression; Haru giggles"),
+ (4, "낱말 카드와 얼굴 카드가 실로 짝지어져 같은 판 위에 모이는 장면", ["fly"], "icon tiles and portrait cards tied together by threads gathering on one board"),
+ (5, "하루의 초상화가 모래 폭풍 속에서 조금씩 흩어지는 장면", ["haru"], "a portrait of Haru dissolving into a sand swirl; real Haru watches calmly"),
+ (6, "초파리가 모래 언덕을 붓으로 쓸어내자 얼굴이 드러나는 장면", ["fly"], "the Fruit Fly brushing a sand dune revealing a face"),
+ (7, "하루가 조건 세기 다이얼을 돌리자 그림이 점점 과장되는 장면", ["haru"], "Haru turns a big dial while a canvas portrait becomes more exaggerated"),
+ (8, "연구실 작업대 네 곳에서 하루·시아·모아·주판봇이 각자 다이얼과 모래 상자를 다루는 장면", ["haru", "sia", "moa", "bot"], "four studio workbenches with dials and sand trays"),
+ (0, "고정 장면 ① 연구실 단체 사진 — 생성편 2판", ALL, "a group photo in the studio: everyone holds a small sand jar or a brush; white background"),
+ (0, "고정 장면 ② 주판봇의 작업대 — 생성편 2판", ["bot"], "AbaBot's workbench: an abacus, a jar of glowing sand, brushes, a brass dial and a small canvas with a soft face"),
+]
+KEYS = ("안개", "스케치", "과정", "모래", "화풍", "여러", "완성", "흐릿", "빛")

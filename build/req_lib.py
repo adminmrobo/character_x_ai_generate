@@ -29,7 +29,7 @@ OUT = {"haru": "lavender hoodie with white drawstrings over a white t-shirt, ope
        "doctor": "white lab coat over a black vest, white shirt and black tie",
        "newbie": "mint-green work apron over a white shirt, beige trousers, a staff ID badge on a lanyard"}
 BASE = {"haru": ["haru_anime_base.png", "haru_sheet.png"], "sia": ["sia_anime_base.png", "sia_sheet.png"], "moa": ["moa_anime_base.png", "moa_sheet.png"],
-        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": [], "teacher": ["teacher_sheet.png"], "newbie": ["newbie_sheet.png"]}
+        "doctor": ["doctor_sheet.png"], "fly": ["fruitfly_sprites_6.png"], "bot": ["jupanbot_ref_genspark_v0.png"], "judges": ["judges_ref.png"], "teacher": ["teacher_sheet.png"], "newbie": ["newbie_sheet.png"]}
 KO2KEY = {"시아": "sia", "모아": "moa", "하루": "haru", "박사": "doctor", "주판봇": "bot", "초파리": "fly"}
 
 ST = {
@@ -46,6 +46,10 @@ ST = {
  "retro80": "Art style: 1980s TV-anime cel look with thick outlines, flat colors, slightly faded film colors.",
  "cg3d": "Art style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.",
  "chibi_sticker": "Art style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.",
+ "figure_photo": "Art style: realistic product photograph of a small painted collectible figure (super-deformed, about two heads tall) on a plain white table, soft studio light, shallow depth of field.",
+ "raw_print": "Art style: realistic photograph of an unpainted light-gray 3D-printed plastic figure with faint horizontal layer lines and small support marks, on a white table, soft studio light.",
+ "turnaround": "Art style: clean character turnaround model sheet, flat colors, thin even lines, neutral light gray background, orthographic views aligned on one horizontal baseline, no labels.",
+ "game_asset": "Art style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.",
  "photo_cos": "Art style: realistic photograph of fictional adult cosplay models (not resembling any real person) dressed as our characters, natural studio light, white seamless background.",
 }
 RULE = ("Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. "

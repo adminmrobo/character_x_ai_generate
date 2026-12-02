@@ -14,6 +14,7 @@ from content_g8 import EP as G8
 NOTE = '갤러리 그림은 모두 <a href="../index.html#limit">리미터</a> 안쪽입니다. 더 과감한 그림은 만들지 않습니다.'
 for ep in [G0, G1, G2, G3, G4, G5, G6, G7, G8]:
     ep["gallery_note"] = NOTE
+    ep["gallery_cats"] = ep["fill_empty"] = ep["slug"] in ("g0", "g1", "g2", "g3", "g4", "g5")
     build(ep, ROOT)
 rows = [("0", "RULE BASE — 규칙으로 조립해 그리기", "00_rule/"), ("1", "비지도·자기지도 — 얼굴 엔진으로 그리기", "01_unsupervised/"), ("2", "지도학습 — 이름표로 그리기, 노이즈에서 그림으로", "02_supervised/"),
         ("3", "강화학습 — 고쳐 그리기", "03_reinforcement/"), ("4", "에이전트 — 제작 에이전트", "04_agent/"), ("5", "자기 개선 — 자기 그림만 되먹이면", "05_self_improve/"), ("특별 1", "그리기 전에 멈출 곳 — 실사풍 · 로고 · 글자 · 리미터", "06_limit/"),

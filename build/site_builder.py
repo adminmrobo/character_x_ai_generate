@@ -147,7 +147,40 @@ def end_sections(ep, i, p):
 IMG = {"root": None, "ep": None}   # build()가 채운다: 그림이 들어오면 assets/img/<편>/<키>.webp를 보인다
 
 
+GCAT = [("화풍 다시 그리기", None),
+        ("비교 · 설정 시트 · 여러 컷", r"분할|시트|비교|연도별|컷|콜라주|표정 모음|나열|턴어라운드|여러 장"),
+        ("여럿이 함께", r"두 여성|두 인물|두 사람|세 사람|세 인물|세 여성|여럿|단체|무리|사람들|둘이|친구|커플|함께|군중|자매"),
+        ("액션 · 판타지", r"전투|칼|검|마법|기사|갑옷|무기|판타지|괴물|총|격투|싸움|날개|용|로봇|메카|우주|SF|이세계"),
+        ("밤 · 어두운 장면", r"밤|야경|어두운|네온|달빛"),
+        ("야외 · 풍경", r"야외|거리|숲|나무|바다|하늘|공원|들판|해변|도시|정원|단풍|눈밭|벚꽃|강|산|길|역|골목|옥상|해질"),
+        ("실내 · 일상", r"방|책상|카페|창가|침대|작업실|부엌|소파|교실|도서관|의자|실내|욕실|가게"),
+        ("인물 초상", r".")]
+
+
+def gcat(x):
+    import re
+    if x["use"] == "갤러리 다시 그리기":
+        return GCAT[0][0]
+    for n, rx in GCAT[1:]:
+        if re.search(rx, x["alt"]):
+            return n
+
+
+def gal_grouped(xs):
+    """참고 갤러리를 분류별로 묶어 보인다"""
+    h = []
+    for n, _ in GCAT:
+        g = [x for x in xs if gcat(x) == n]
+        if g:
+            h.append(f'<h3 class="gcat">{E(n)} <small>{len(g)}장</small></h3><div class="gal">' + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in g) + "</div>")
+    return "".join(h)
+
+
 def img_slot(key, what, kind="본문"):
+    fk = IMG.get("fill", {}).get(key)
+    if fk and IMG["root"] and not os.path.exists(os.path.join(IMG["root"], "assets", "img", IMG["ep"], key + ".webp")):
+        return (f'<figure class="pic" id="img-{E(key)}"><img src="../assets/img/{IMG["ep"]}/{E(fk[0])}.webp" alt="{E(fk[1])}" loading="lazy">'
+                f'<figcaption>{E(fk[1])} <span class="small">(참고 갤러리에서 옮겨 온 그림 · 이 자리의 그림은 따로 만들지 않았습니다)</span></figcaption></figure>')
     if IMG["root"] and os.path.exists(os.path.join(IMG["root"], "assets", "img", IMG["ep"], key + ".webp")):
         return f'<figure class="pic" id="img-{E(key)}"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(what)}" loading="lazy"><figcaption>{E(what)}</figcaption></figure>'
     return f'<div class="ph-img" id="img-{E(key)}">그림 준비 중 · {E(kind)} <code>{E(key)}</code><br>{E(what)}</div>'
@@ -288,12 +321,13 @@ def part_page(ep, i, p):
     if placed and not gal:
         gal = None
     if gal is not None:
-        gal = [x for x in gal if x["key"] not in (ep.get("hold") or {})]
+        used = set(ep.get("moved") or {}) | {v[0] for v in IMG.get("fill", {}).values()}
+        gal = [x for x in gal if x["key"] not in (ep.get("hold") or {}) and x["key"] not in used]
     if gal is None:
         pass
     elif gal:
-        parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p>' + (f'<p class="small">{ep["gallery_note"]}</p>' if ep.get("gallery_note") else "") + '<div class="gal">'
-                     + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>")
+        parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p>' + (f'<p class="small">{ep["gallery_note"]}</p>' if ep.get("gallery_note") else "")
+                     + (gal_grouped(gal) if ep.get("gallery_cats") else '<div class="gal">' + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>"))
     else:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p class="todo">참고 그림의 구도·포즈·화풍을 연구실 인물로 다시 그린 그림이 들어갑니다(1차 그림 뒤).</p>')
     parts.append(end_sections(ep, i, p))
@@ -332,6 +366,12 @@ def index_page(ep):
         h.append('<h2>전체 흐름 — 1부부터 ' + str(len(ep["flow"])) + '부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
     h.append('<h2>부 목록</h2><div class="parts">' + "".join(f'<a href="p{i}.html"><b>{i}부 · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for i, p in enumerate(ep["parts"], 1)) + "</div>")
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
+    if ep.get("gallery_cats"):
+        used = set(ep.get("moved") or {}) | {v[0] for v in IMG.get("fill", {}).values()}
+        gl = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["key"] not in (ep.get("hold") or {}) and x["key"] not in used]
+        if gl:
+            h.append('<h2 id="gallery">참고 갤러리 — 분류별로 모아 보기</h2><p class="small">부마다 흩어져 있던 참고 갤러리 그림을 분류별로 모았습니다. 같은 그림은 각 부 페이지에도 분류별로 실려 있습니다.'
+                     + (f' {ep["gallery_note"]}' if ep.get("gallery_note") else "") + '</p>' + gal_grouped(gl))
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]
     if fixed:
         h.append('<h2>연구실 사람들과 공간</h2>' + "".join(img_slot(x["key"], x["alt"], "고정 장면") for x in fixed))
@@ -358,12 +398,26 @@ def build(ep, root):
         if os.path.exists(rp):
             import importlib.util
             spec = importlib.util.spec_from_file_location("res", rp); res = importlib.util.module_from_spec(spec); spec.loader.exec_module(res)
-            ep["result"] = res.RESULT; ep["hold"] = res.HOLD
+            ep["result"] = res.RESULT; ep["hold"] = res.HOLD; ep["moved"] = getattr(res, "MOVED", {})
             for it in ep["items"]:
                 if it["key"] in res.CAP:
                     it["alt"] = res.CAP[it["key"]]
         for it in ep["items"]:                      # 부를 새로 끼워 넣었을 때: 요청 때의 부 번호 → 지금 부 번호
             it["part"] = (ep.get("part_map") or {}).get(it["part"], it["part"])
+    IMG["fill"] = {}
+    if ep.get("fill_empty") and ep.get("items"):          # 그림을 요청하지 않은 본문·개념 일러스트 자리를 참고 갤러리 그림으로 채운다
+        have = lambda k: os.path.exists(os.path.join(root, "assets", "img", ep["slug"], k + ".webp"))
+        pool = [x for x in ep["items"] if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and have(x["key"]) and x["key"] not in (ep.get("hold") or {}) and x["key"] not in (ep.get("moved") or {})]
+        PREF = ["실내 · 일상", "비교 · 설정 시트 · 여러 컷", "여럿이 함께", "인물 초상", "야외 · 풍경", "화풍 다시 그리기", "밤 · 어두운 장면", "액션 · 판타지"]
+        for i, p in enumerate(ep["parts"], 1):
+            slots = [f"s{i}_{k}" for k in range(1, len(p.get("steps") or []) + 1)] if not p.get("steps_rich") else []
+            if not any(x["use"] == "개념 일러스트" and x["part"] == i for x in ep["items"]):
+                slots += [f"il{i}_{k}" for k in range(1, len(p.get("illust") or []) + 1)]
+            for k in slots:
+                if have(k) or not pool:
+                    continue
+                pool.sort(key=lambda x: (x["part"] != i, PREF.index(gcat(x))))
+                x = pool.pop(0); IMG["fill"][k] = (x["key"], x["alt"])
     out = os.path.join(root, ep["dir"])
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(index_page(ep))

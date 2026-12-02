@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""0편 실습 노트북: python3 build/make_notebooks0.py → 생성편 practice/g0_p1..6, 분류편 practice/c0_p1..6
+"""0편 실습 노트북: python3 build/make_notebooks0.py → 생성편 practice/g0_p1..6, 분류편 practice/c0_p1..7
 두 편 모두 practice/scripts/rule_engine.py(페이지 JS와 같은 수식)를 쓴다."""
 import os, json
 HOME = "/home/claude"
@@ -66,12 +66,34 @@ if MY:
     a = np.asarray(Image.open(MY).convert("RGB").resize((40, 40), Image.BOX), dtype=float) / 255
     f = R.measure(a); print(np.round(f, 3), "→", R.judge(R.DEFAULT_RULES, f))
 ''')]),
- 5: ("말로 다 적을 수 없는 판단", [("code", '''
+ 5: ("주변이 바뀌면 규칙이 무너진다", [("md", "## 1. 규칙을 조건부 확률로 — P(모아 | 노란기 ≥ 0.02)"), ("code", '''
+E = F[:, 2] >= 0.02
+for c in ("moa", "haru", "sia"): print(c, "중 조건에 맞는 비율 P(E|", c, ") =", round(float((E & (L == c)).sum() / (L == c).sum()), 3))
+print("조건에 맞은 그림 중 모아 P(모아|E) =", round(float((E & (L == "moa")).sum() / E.sum()), 3))
+'''), ("md", "## 2. 조명 섞기 — 같은 얼굴에 따뜻한 빛(1, 0.82, 0.48)을 t만큼"), ("code", '''
+for t in (0, 0.15, 0.3, 0.6):
+    k = (1 - t) + t * np.array([1.0, 0.82, 0.48]); s = R.score(R.DEFAULT_RULES, np.array([R.measure(a * k) for a in I[w]]), L)
+    print("t =", t, "맞힘", s["ok"], "· 모름", s["unknown"], "· 틀림", len(L) - s["ok"] - s["unknown"])
+'''), ("md", "## 3. 적대적 공격 — 하루 얼굴 머리 자리에 노란 점 찍기"), ("code", '''
+i = [k for k in range(len(L)) if L[k] == "haru" and R.judge(R.DEFAULT_RULES, F[k]) == "haru"][0]; a = I[w][i].copy(); hr = a[2:12, 6:34].reshape(-1, 3)
+order = np.argsort(hr[:, 1] - hr[:, 2])          # 노란기가 낮은 점부터 칠하면 효과가 가장 크다
+for k in range(0, 41):
+    b = a.copy(); h = b[2:12, 6:34].reshape(-1, 3); h[order[:k]] = [1, 1, 0]; b[2:12, 6:34] = h.reshape(10, 28, 3)
+    if R.judge(R.DEFAULT_RULES, R.measure(b)) == "moa": print("노란 점", k, "개(머리 자리 280점 중)에 모아로 바뀜"); break
+show([a, b], ["원래 하루", f"노란 점 {k}개"])
+'''), ("md", "## 4. 내 그림으로 — 조명을 바꿔 만든 그림을 재 보기\n생성 도구로 같은 인물을 저녁 창가와 푸른 스튜디오에서 한 장씩 만들고, 얼굴만 정면으로 잘라 넣으세요."), ("code", '''
+from PIL import Image
+MY = []   # 예: ["sia_sunset.png", "sia_blue.png"]
+for path in MY:
+    a = np.asarray(Image.open(path).convert("RGB").resize((40, 40), Image.BOX), dtype=float) / 255
+    f = R.measure(a); print(path, "밝기·붉은기·노란기", np.round(f, 3), "→", R.judge(R.DEFAULT_RULES, f))
+''')]),
+ 6: ("말로 다 적을 수 없는 판단", [("code", '''
 s = R.score(R.DEFAULT_RULES, F, L); bad = [i for i, (p, l) in enumerate(zip(s["pred"], L)) if p not in (l, "unknown")]
 print("다른 인물로 판정한 얼굴", len(bad), "장")
 show([I[w][i] for i in bad[:8]], [f"{L[i]}→{s['pred'][i]}" for i in bad[:8]])
 ''')]),
- 6: ("연습장", [("md", "페이지 연습장과 같은 계산입니다. 기준값을 바꿔 시험 18장 중 15장(이 시험지의 천장)을 넘겨 보세요."), ("code", '''
+ 7: ("연습장", [("md", "페이지 연습장과 같은 계산입니다. 기준값을 바꿔 시험 18장 중 15장(이 시험지의 천장)을 넘겨 보세요."), ("code", '''
 rng = fe.LCG(11); test = []
 idx = np.arange(len(F))
 for c in ("haru", "sia", "moa"):

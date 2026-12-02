@@ -90,7 +90,7 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
     if s.get("examples"):
         al = alts or {}
-        h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(빨간 테두리) 머리 자리의 밝기·붉은기·노란기를 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
+        h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(주황 테두리) 머리 자리의 밝기·붉은기·노란기를 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
                  + "".join(f'<div class="exrow"><figure class="exfig" data-gal="{E(key)}"><a href="../assets/img/{IMG["ep"]}/{E(key)}.webp" target="_blank" rel="noopener"><span class="exwrap"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(al.get(key, key))}" loading="lazy"></span></a><figcaption>{E(al.get(key, ""))}</figcaption></figure>'
                            f'<div class="exan"><div class="exmeas" data-gal="{E(key)}"></div><p>{E(n)}</p></div></div>' for key, n in s["examples"])
                  + (f'<div class="panel"><div class="ph"><b>실험 — {E(s["ex_panel"][1])}</b><small>{E(s["ex_panel"][2])}</small></div><div data-step="{E(s["ex_panel"][0])}"></div></div>' if s.get("ex_panel") else "")
@@ -178,7 +178,8 @@ PAGE_JS = ("<script>document.querySelectorAll('.quiz').forEach(function(q){var r
 def part_page(ep, i, p):
     depth = 1
     parts = [head(f'{p["title"]} — {ep["track_name"]} {ep["no"]}', depth, ep["scripts"]), topnav(ep, i, depth), '<main class="wrap">']
-    parts.append(img_slot(f"cover_p{i}", f"{i}부 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
+    if p.get("cover", "") is not None:
+        parts.append(img_slot(p.get("cover") or f"cover_p{i}", f"{i}부 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
     parts.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span><span class="tag">{i}부</span>')
     parts.append(f'<h1>{E(p["title"])}</h1><p class="kicker">{E(p["sub"])}</p><p class="by">{AUTHOR}</p>')
     parts.append('<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol>' + "".join(f"<li>{E(x)}</li>" for x in p["three"]) + "</ol></div>")
@@ -212,7 +213,7 @@ def part_page(ep, i, p):
     ils = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == i]
     if ils:
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(x["key"], x["alt"], "개념 일러스트") for x in ils))
-    else:
+    elif p.get("illust"):
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(f"il{i}_{k}", t, "개념 일러스트") for k, t in enumerate(p.get("illust", []), 1)))
     parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
     parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
@@ -259,7 +260,7 @@ def index_page(ep):
         h.append('<h2>이론적 배경과 적용 대상</h2><table><tr><th>구분</th><th>콘텐츠</th><th>이 편에서 다루는 내용</th></tr>' + "".join(f'<tr><td>{E(a)}</td><td><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></td><td>{E(c)}</td></tr>' for a, t, u, c in ep["sources_ep"]) + "</table>")
     h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
     if ep.get("flow"):
-        h.append('<h2>전체 흐름 — 1부부터 6부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
+        h.append('<h2>전체 흐름 — 1부부터 ' + str(len(ep["flow"])) + '부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
     h.append('<h2>부 목록</h2><div class="parts">' + "".join(f'<a href="p{i}.html"><b>{i}부 · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for i, p in enumerate(ep["parts"], 1)) + "</div>")
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]
@@ -291,6 +292,8 @@ def build(ep, root):
             for it in ep["items"]:
                 if it["key"] in res.CAP:
                     it["alt"] = res.CAP[it["key"]]
+        for it in ep["items"]:                      # 부를 새로 끼워 넣었을 때: 요청 때의 부 번호 → 지금 부 번호
+            it["part"] = (ep.get("part_map") or {}).get(it["part"], it["part"])
     out = os.path.join(root, ep["dir"])
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(index_page(ep))

@@ -148,7 +148,7 @@ def img_slot(key, what, kind="본문"):
     return f'<div class="ph-img" id="img-{E(key)}">그림 준비 중 · {E(kind)} <code>{E(key)}</code><br>{E(what)}</div>'
 
 
-VT_TAG = {"num": ("숫자에 잡힘", "pass"), "none": ("잡히지 않음", "muted"), "ctx": ("인물과 상관없는데 숫자를 움직임", "fail")}
+VT_TAG = {"num": ("숫자에 잡힘", "pass"), "none": ("잡히지 않음", "muted"), "ctx": ("인물과 상관없는데 숫자를 움직임", "fail"), "weak": ("근거를 찾지 못함", "muted")}
 
 
 def vt_section(ep, i, p):
@@ -156,7 +156,9 @@ def vt_section(ep, i, p):
     alts = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
     h = [f'<p>{ep.get("vt_intro", "")}</p>']
     for n, u in enumerate(p["vt"], 1):
-        h.append(f'<div class="mk vt"><h3>풀이 {n}. {E(u["title"])}</h3>')
+        h.append(f'<div class="mk vt"><h3>풀이 {n}. {E(u["title"])}</h3>' + (f'<p class="small"><span class="tagb">근거: {E(u["basis"])}</span></p>' if u.get("basis") else ""))
+        if u.get("panel"):
+            h.append(f'<div class="panel"><div data-step="{E(u["panel"])}"></div></div>')
         if u.get("figs"):
             h.append('<div class="vtfig">')
             for kind, key, cap in u["figs"]:

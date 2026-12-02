@@ -3,7 +3,7 @@ def setr(pg, loc, v):
     loc.evaluate("(r,v)=>{r.value=v;r.dispatchEvent(new Event('input'))}", v)
 with sync_playwright() as p:
     b=p.chromium.launch();pg=b.new_page()
-    pg.goto('http://localhost:8767/00_rule/p6.html');pg.wait_for_timeout(600)
+    pg.goto('http://localhost:8767/00_rule/p7.html');pg.wait_for_timeout(600)
     wb=pg.locator('.wb'); r=wb.nth(0).locator('input[type=range]')
     for k,v in enumerate([0,0.02,0.69,0.02]): setr(pg,r.nth(k),v)
     cb=wb.nth(1).locator('input[type=checkbox]'); cb.nth(0).check(); cb.nth(1).check()

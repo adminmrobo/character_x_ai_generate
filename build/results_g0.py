@@ -61,7 +61,16 @@ CAP = {
  "g6_56": "어두운 방에서 박사와 시아가 끌어안는 두 컷",
  "g6_57": "가방을 메고 웃으며 걷는 시아, 왼쪽에 흑백 스케치 인물들과 모아·하루",
 }
-RESULT = {}
+RESULT = {'m1_1b': '거의 달라지지 않았다 — 머리띠 위치가 A와 같아 부품이 겹치는 모습이 그대로 남았다.',
+ 'm1_2b': '부품 목록 카드와 빛나는 연결선이 사라졌다. 얼굴 판만 남아 어느 부품이 어디서 왔는지 설명할 근거가 없어졌다.',
+ 'm2_1b': '문장 틀 여섯 자리 가운데 뒤쪽 두 자리가 비었다.',
+ 'm2_2b': '크게 달라지지 않았다 — 줄 친 배지 타일은 벽에 그대로 있고, 시아가 그것을 문장 틀에 넣는 모습은 나오지 않았다.',
+ 'm3_1b': '뒤쪽 부품 서랍장이 사라지고 작은 상자 하나만 남았다.',
+ 'm3_2b': '금테 액자가 가운데 하나로 줄었고, 하루 머리 위에 물음표가 떴다.',
+ 'm4_1b': '거의 같다 — 모자와 머리의 이음매가 눈에 띄게 달라지지 않았다.',
+ 'm4_2b': '거의 같다 — 옆얼굴 윤곽에 부품 자리가 생긴 모습은 나오지 않았다.',
+ 'm5_1b': '두 이젤의 그림이 모두 부드러운 같은 초상으로 바뀌었다.',
+ 'm5_2b': '하루가 얼굴 그림 한 장만 들었고, 주판봇 화면이 어리둥절한 표정으로 바뀌었다.'}
 REVIEW = {
  "g6_56": "박사와 시아가 끌어안는 연출 — 분류편 5와 같은 장면(분류편 5는 위로하는 장면으로 바꿈)",
  "g4_30": "맨다리로 앉은 모아 — 수위 확인 대상", "g5_42": "분홍 천 위에 앉은 모아 — 수위 확인 대상",
@@ -73,4 +82,4 @@ REDO = {
  "g2_19": "Draw Sia in anime style (long straight jet-black hair, no hair accessories, gray eyes, lab outfit) as a character sheet; not photorealistic, not a real person.",
  "g6_56": "Extra (important): this is a comforting scene between a mentor and his intern, not a romantic one. They do NOT hug or embrace. Upper panel: Sia stands with her head slightly lowered; the Professor rests one hand lightly on her shoulder with a calm, kind expression. Lower panel: over-the-shoulder view, Sia looks up with a small relieved face while his hand stays on her shoulder. Keep a respectful distance between their bodies.",
 }
-HOLD = {"g2_19": "연구실 인물이 아닌 실존 인물처럼 보이는 실사 사진 — 다시 그리기"}
+HOLD = {}

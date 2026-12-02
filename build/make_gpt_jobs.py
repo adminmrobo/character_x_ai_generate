@@ -42,10 +42,25 @@ def find(a, refmap):
     return None
 
 
-def make(ep):
+REDO_LINE = ("Outfit and pose (important): each character wears her or his usual lab outfit described above, with a long skirt or trousers; "
+             "a calm, natural standing or sitting pose, camera at eye level; hands hold only a sketchbook, pencil or cup. Background without any writing.")
+
+
+def make(ep, redo=False):
     P = importlib.import_module(f"requests_{ep}").P
-    done = {f[:-5] for f in os.listdir(os.path.join(ROOT, "assets", "img", ep))} if os.path.isdir(os.path.join(ROOT, "assets", "img", ep)) else set()
+    if redo:   # 보류한 그림만 다시: 인물마다 평소 연구실 옷, 차분한 자세
+        R = importlib.import_module(f"results_{ep}")
+        for it in P.items:
+            if it["key"] in R.HOLD:
+                it["outfit"] = {}
+                it["extra"] = (it.get("extra") or "") + " " + REDO_LINE
+        done = {it["key"] for it in P.items if it["key"] not in R.HOLD}
+    else:
+        done = {f[:-5] for f in os.listdir(os.path.join(ROOT, "assets", "img", ep))} if os.path.isdir(os.path.join(ROOT, "assets", "img", ep)) else set()
     jobs = L.gpt_jobs(P, done)
+    for j in jobs:
+        if redo:
+            j["prompt_soft"] = j["prompt_soft"] + "\n" + REDO_LINE
     refmap = {it["ref"]: it["ref_file"] for it in P.items if it.get("ref")}
     need, missing = {}, set()
     for j in jobs:
@@ -57,13 +72,13 @@ def make(ep):
             else:
                 missing.add(a)
         j["refs"] = keep
-    D = os.path.join(ROOT, "docs", "image_requests", ep, "gpt"); os.makedirs(D, exist_ok=True)
+    D = os.path.join(ROOT, "docs", "image_requests", ep, "gpt_redo" if redo else "gpt"); os.makedirs(D, exist_ok=True)
     with open(os.path.join(D, "jobs.jsonl"), "w", encoding="utf-8") as f:
         for j in jobs:
             f.write(json.dumps(j, ensure_ascii=False) + "\n")
     title = P.title.split(" — ")[0]
     os.makedirs(ZIP_DIR, exist_ok=True)
-    zp = os.path.join(ZIP_DIR, f"{title}_GPT작업_{len(jobs)}장.zip")
+    zp = os.path.join(ZIP_DIR, f"{title}_GPT{'재요청' if redo else '작업'}_{len(jobs)}장.zip")
     with zipfile.ZipFile(zp, "w", zipfile.ZIP_DEFLATED) as z:
         z.write(os.path.join(D, "jobs.jsonl"), "jobs.jsonl")
         z.write(os.path.join(ROOT, "tools", "gpt_images.py"), "gpt_images.py")
@@ -74,6 +89,7 @@ def make(ep):
 
 
 if __name__ == "__main__":
-    for ep in sys.argv[1:] or ["g2"]:
-        zp, n, m, miss = make(ep)
+    redo = "--redo" in sys.argv
+    for ep in [a for a in sys.argv[1:] if not a.startswith("--")] or ["g2"]:
+        zp, n, m, miss = make(ep, redo)
         print(ep, n, "장 · 참고", m, "·", os.path.getsize(zp) // 1024, "KB ·", zp, "· 없는 첨부:", sorted(miss) or "없음")

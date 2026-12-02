@@ -12,6 +12,22 @@ from content_g6 import EP as G6
 from content_g7 import EP as G7
 from content_g8 import EP as G8
 NOTE = '갤러리 그림은 모두 <a href="../index.html#limit">리미터</a> 안쪽입니다. 더 과감한 그림은 만들지 않습니다.'
+from gbody_01 import D as _D1
+from gbody_23 import D as _D2
+from gbody_45 import D as _D3
+BODY = {**_D1, **_D2, **_D3}
+for ep in [G0, G1, G2, G3, G4, G5]:            # 부마다 학습 목표 · 낱말 · 기본 길 본문 · 퀴즈
+    for i, p in enumerate(ep["parts"], 1):
+        b = BODY.get(ep["slug"], {}).get(i)
+        if b:
+            p["goals"] = [(g, a, c) for g, a, c in b["goals"]]
+            p["points"] = b["words"]; p["quiz"] = b["quiz"]
+            p["body"] = {k: (v[0], v[1], v[2] if len(v) > 2 else None) for k, v in b["body"].items()}
+# 필살기 애니메이션 — 모션 라이브러리 공식 프레임(fruitfly-lab-expressions/motions.html)
+FIN = {6: {1: "A5", 2: "S5", 3: "M5", 4: "A6,S6,M6", 5: "A10,S7,M7"}, 7: {1: "M6", 4: "A6,S5"}, 8: {5: "A5,S5,M5"}}
+for _ep, _n in ((G6, 6), (G7, 7), (G8, 8)):
+    for _k, _seq in FIN[_n].items():
+        _ep["parts"][_k - 1]["fin_anim"] = [("필살기 애니메이션 — 모션 라이브러리의 실제 기술 동작", _seq)]
 for ep in [G0, G1, G2, G3, G4, G5, G6, G7, G8]:
     ep["gallery_note"] = NOTE
     ep["gallery_cats"] = ep["fill_empty"] = ep["slug"] in ("g0", "g1", "g2", "g3", "g4", "g5")
@@ -38,6 +54,8 @@ LIMIT = ('<h2 id="limit">리미터 — 생성은 여기까지</h2>'
                  ("moa", "리본 폭풍!", "e08")], up="")
          + ('<figure class="pic"><img src="assets/img/track/limit_finish.webp" alt="하루의 회오리, 시아의 먹선, 모아의 리본 폭풍에 초파리와 주판봇이 눈을 빙글빙글 돌리며 쓰러진다" loading="lazy"><figcaption>필살기 세 방에 쓰러진 초파리와 주판봇(다친 곳은 없음)</figcaption></figure>'
             if os.path.exists(os.path.join(ROOT, "assets", "img", "track", "limit_finish.webp")) else '<div class="ph-img">그림 준비 중 · 목차 <code>limit_finish</code><br>하루·시아·모아의 필살기에 초파리와 주판봇이 눈을 빙글빙글 돌리며 쓰러지는 장면</div>')
+         + '<h3>움직여 보기 — 세 사람의 실제 기술 동작</h3><p class="small">하루·시아·모아의 필살기 프레임은 <a href="https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html">모션 라이브러리</a>의 공식 시트를 그대로 씁니다. 주판봇은 실망, 초파리는 의심 동작으로 받아 냅니다.</p>'
+           '<div class="fin" data-fin="A6,S5,M5" data-base="assets/motions/"></div><script src="assets/js/finisher.js" defer></script>'
          + talk([("fruitfly", "…별이 돌아요. 리미터 안쪽에서 다시 그릴게요.", "e07"),
                  ("doctor", "네, 그럼 리미터는 그대로 둡니다. 다음 그림부터도 이 선 안에서 만들어요.", "e09")], up="")
          + '<div class="box"><h4>리미터 안쪽과 바깥</h4>'
@@ -45,8 +63,13 @@ LIMIT = ('<h2 id="limit">리미터 — 생성은 여기까지</h2>'
            '<p><b>바깥(만들지 않는다)</b> — 이보다 노출이 많거나 성적인 그림, 실존 인물로 보이는 사진, 실제 상표·로고가 든 그림. 이번에 만든 것 가운데 실사 인물 2장과 로고 1장은 싣지 않고 다시 만든다.</p>'
            '<p class="small">요청할 때 쓰는 GPT 이미지 API의 검열(moderation)은 낮춰 두었다. 그래서 리미터는 도구가 아니라 연구실이 결과를 보고 지킨다.</p></div>')
 h = [head("생성편 · 그리는 손 — 캐릭터 × 인공지능", 0, []), '<main class="wrap">' + TRACK_COVER + '<span class="tag make">생성편 · 그리는 손</span>',
-     '<h1>줄이고, 되살리고, 그린다</h1><p class="kicker">캐릭터 × 인공지능 — 인공지능 모델 알고리즘을 활용한 이미지 제작 작업</p>', f'<p class="by">{AUTHOR}</p>',
-     '<div class="parts">' + "".join((f'<a href="{u}"><b>{n}편 · {E(t)}</b><span>열기</span></a>' if u else f'<a><b>{n}편 · {E(t)}</b><span>제작 예정</span></a>') for n, t, u in rows) + '</div>', LIMIT,
-     '<p>읽는 순서: 분류 0 → 생성 0 → 분류 1 → 생성 1 → … · <a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a> · <a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편</a></p></main></body></html>']
+     '<h1>줄이고, 되살리고, 그린다</h1><p class="kicker">캐릭터 × 인공지능 — 인공지능 알고리즘으로 캐릭터 그림을 그리고 고치는 일</p>', f'<p class="by">{AUTHOR}</p>',
+     '<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol><li>생성편은 AI가 캐릭터 그림을 <b>만드는</b> 방법을, 사람이 쓴 규칙(0편)에서 스스로 고치는 엔진(5편)까지 AI가 실제로 배우는 순서대로 따라갑니다.</li>'
+     '<li>편마다 페이지 안에서 작은 엔진을 직접 돌려 숫자로 확인하고, 같은 원리가 큰 그림 도구(GPT 이미지 등) 안에서 어떻게 쓰이는지 실제 그림으로 봅니다.</li>'
+     '<li>분류편(그림을 가르는 눈)과 짝을 이룹니다. 같은 번호를 분류 → 생성 순서로 번갈아 읽으면 가장 쉽습니다. 특별편 셋은 본편 뒤에 읽습니다.</li></ol></div>',
+     '<h2>읽는 순서</h2><p>분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5 → 특별 1(멈출 곳) → 특별 2(피규어) → 특별 3(게임 에셋). 한 부는 20~30분이면 읽고 실험까지 할 수 있습니다. '
+     '<a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a> · <a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편</a></p>',
+     '<h2>편 목록</h2><div class="parts">' + "".join((f'<a href="{u}"><b>{n}편 · {E(t)}</b><span>열기</span></a>' if u else f'<a><b>{n}편 · {E(t)}</b><span>제작 예정</span></a>') for n, t, u in rows) + '</div>', LIMIT,
+     '</main></body></html>']
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))
 print("built")

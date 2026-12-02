@@ -1,7 +1,7 @@
 """캐릭터 × 인공지능 · 공통 부품 — 편 사이트 빌더 v1 (2026-12-01)
 트랙 저장소의 build/content_XX.py(EP 딕셔너리)를 읽어 편 목차와 부 페이지를 만든다.
 사용: python3 build/build.py  (트랙 저장소에서, 이 파일을 build/site_builder.py로 복사해 쓴다)"""
-import html, os
+import re, html, os
 
 E = html.escape
 AUTHOR = '글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a>'
@@ -15,11 +15,45 @@ def head(title, depth, scripts):
 <title>{E(title)}</title><link rel="stylesheet" href="{up}assets/site.css">{s}</head><body>"""
 
 
+def plabel(i, n):
+    """부 번호 i(1부터)를 두 개씩 묶은 큰 부 번호로: 1→1.1, 2→1.2, 3→2.1 … 홀수 개의 마지막은 큰 부 하나(예: 5개 중 5→3)."""
+    g = (i + 1) // 2
+    return str(g) if (i == n and n % 2 == 1) else f"{g}.{1 if i % 2 else 2}"
+
+
+def ngroups(n):
+    return (n + 1) // 2
+
+
+_PAIR = re.compile(r"(?<![\d.\w])(\d{1,2})([·~,–-])(\d{1,2})부(?![터분족])")
+_PRE = re.compile(r"(?<![\d.\w])(\d{1,2})부(?![터분족])")
+
+
+def relabel(html_text, n):
+    """완성된 페이지 글에서 'N부'를 묶음 번호로 바꾼다(태그 속 주소는 'N부'가 없어 그대로)."""
+    def f(m):
+        k = int(m.group(1))
+        return (plabel(k, n) + "부") if 1 <= k <= n else m.group(0)
+    def f2(m):
+        a, b = int(m.group(1)), int(m.group(3))
+        if 1 <= a <= n and 1 <= b <= n:
+            return plabel(a, n) + m.group(2) + plabel(b, n) + "부"
+        return m.group(0)
+    html_text = _PAIR.sub(f2, html_text)
+    return _PRE.sub(f, html_text)
+
+
 def topnav(ep, cur, depth):
     up = "../" * depth
     items = [f'<b>{E(ep["track_name"])} {ep["no"]}</b>', f'<a href="index.html" class="{"on" if cur == "index" else ""}">목차</a>']
-    for i, p in enumerate(ep["parts"], 1):
-        items.append(f'<a href="p{i}.html" class="{"on" if cur == i else ""}">{i}부</a>')
+    n = len(ep["parts"])
+    for g in range(1, ngroups(n) + 1):                 # 두 부씩 묶어 큰 부 하나로 보인다
+        ks = [k for k in (2 * g - 1, 2 * g) if k <= n]
+        on = "on" if cur in ks else ""
+        if len(ks) == 1:
+            items.append(f'<a href="p{ks[0]}.html" class="{on}">{g}&#xBD80;</a>')
+        else:
+            items.append(f'<span class="pgrp {on}"><i>{g}&#xBD80;</i><a href="p{ks[0]}.html" class="{"on" if cur == ks[0] else ""}">{g}.1</a><a href="p{ks[1]}.html" class="{"on" if cur == ks[1] else ""}">{g}.2</a></span>')
     items.append(f'<a href="{up}index.html">트랙 목차</a>')
     return '<nav class="top"><div class="wrap">' + "".join(items) + "</div></nav>"
 
@@ -288,18 +322,29 @@ def part_page(ep, i, p):
     if p.get("points"):
         parts.append('<h2 id="words">이 부에서 만날 낱말</h2><dl class="pts">' + "".join(f"<dt>{E(a)}</dt><dd>{E(b)}</dd>" for a, b in p["points"]) + "</dl>")
     if p.get("steps_rich"):
-        parts.append('<nav class="toc"><b>이 부의 단계</b> ' + " · ".join(f'<a href="#s{k}">{i}-{k}. {E(s["title"])}</a>' for k, s in enumerate(p["steps_rich"], 1)) + "</nav>")
+        parts.append('<nav class="toc"><b>이 부의 단계</b> ' + " · ".join(f'<a href="#s{k}">{k}. {E(s["title"])}</a>' for k, s in enumerate(p["steps_rich"], 1)) + "</nav>")
         for k, s in enumerate(p["steps_rich"], 1):
             parts.append(rich_step(i, k, s, alts={x["key"]: x["alt"] for x in (ep.get("items") or [])}))
     else:
         alts = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
         for k, s in enumerate(p["steps"], 1):
             parts.append(f'<div class="step" id="s{k}"><h3>{i}-{k}. {E(s[0])}</h3><p class="sub">{E(s[1])}</p>')
-            parts.append(img_slot(f"s{i}_{k}", alts.get(f"s{i}_{k}") or (s[2] if len(s) > 2 else "단계 그림")))
-            if len(s) > 3 and s[3]:                       # 짧은 본문(단락 목록)이 있으면 싣는다
+            if not (len(s) > 2 and s[2] is False):          # s[2] = False: 그림 없는 단계
+                parts.append(img_slot(f"s{i}_{k}", alts.get(f"s{i}_{k}") or (s[2] if len(s) > 2 and s[2] else "단계 그림")))
+            bd = (p.get("body") or {}).get(k)
+            if bd:                                          # 기본 길: 쉽게 말하면 → 풀이 → 더 깊이(접음)
+                parts.append(f'<p class="easy"><b>쉽게 말하면</b> {E(bd[0])}</p>' + "".join(f"<p>{x}</p>" for x in bd[1])
+                             + (f'<details class="deeper"><summary>더 깊이</summary>' + "".join(f"<p>{x}</p>" for x in bd[2]) + "</details>" if len(bd) > 2 and bd[2] else "") + "</div>")
+            elif len(s) > 3 and s[3]:                       # 짧은 본문(단락 목록)이 있으면 싣는다
                 parts.append("".join(f"<p>{x}</p>" for x in s[3]) + "</div>")
             else:
                 parts.append('<p class="todo">본문(왜 이렇게 하나 · 수식 상자 · 대화 · 실험 · 풀이 · AI 결과 · 주의할 점 · 퀴즈)은 확인 뒤 채웁니다.</p></div>')
+    for ft, fseq in p.get("fin_anim", []):
+        parts.append(f'<h2>{E(ft)}</h2><div class="fin" data-fin="{E(fseq)}" data-base="../assets/motions/"></div>')
+    if p.get("fin_anim"):
+        parts.append('<script src="../assets/js/finisher.js" defer></script>')
+    if p.get("quiz"):
+        parts.append('<h2 id="quiz">확인 퀴즈</h2>' + quiz_html(p["quiz"], f"q{i}"))
     for gt, keys in p.get("img_groups", []):               # 부마다 묶어 보이는 그림(비교 · 결과물 · 필살기 등)
         al = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
         parts.append(f'<h2>{E(gt)}</h2><div class="gal">' + "".join(img_slot(k2, al.get(k2, k2), "그림") for k2 in keys) + "</div>")
@@ -321,12 +366,13 @@ def part_page(ep, i, p):
     if placed and not gal:
         gal = None
     if gal is not None:
-        used = set(ep.get("moved") or {}) | {v[0] for v in IMG.get("fill", {}).values()}
+        used = set(ep.get("moved") or {})        # 빈자리에 옮겨 쓴 그림도 갤러리에는 그대로 남긴다
         gal = [x for x in gal if x["key"] not in (ep.get("hold") or {}) and x["key"] not in used]
     if gal is None:
         pass
     elif gal:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p>' + (f'<p class="small">{ep["gallery_note"]}</p>' if ep.get("gallery_note") else "")
+                     + ('<p class="small">이 부의 그림만 분류별로 실었습니다. 편 전체 그림은 <a href="index.html#gallery">편 목차의 참고 갤러리</a>에서 분류별로 모아 봅니다.' + (f' 경계 직전 그림 {len(ep["moved"])}장은 <a href="../06_limit/index.html">특별편 1 「그리기 전에 멈출 곳」</a>으로 옮겼습니다.' if any(k in (ep.get("moved") or {}) for k in [x["key"] for x in (ep.get("items") or []) if x["part"] == i]) else "") + '</p>' if ep.get("gallery_cats") else "")
                      + (gal_grouped(gal) if ep.get("gallery_cats") else '<div class="gal">' + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>"))
     else:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p class="todo">참고 그림의 구도·포즈·화풍을 연구실 인물로 다시 그린 그림이 들어갑니다(1차 그림 뒤).</p>')
@@ -364,10 +410,15 @@ def index_page(ep):
         h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
     if ep.get("flow"):
         h.append('<h2>전체 흐름 — 1부부터 ' + str(len(ep["flow"])) + '부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
-    h.append('<h2>부 목록</h2><div class="parts">' + "".join(f'<a href="p{i}.html"><b>{i}부 · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for i, p in enumerate(ep["parts"], 1)) + "</div>")
+    _n = len(ep["parts"])
+    _g = []
+    for g in range(1, ngroups(_n) + 1):
+        ks = [k for k in (2 * g - 1, 2 * g) if k <= _n]
+        _g.append(f'<div class="pgroup"><h3>{g}&#xBD80;</h3><div class="parts">' + "".join(f'<a href="p{k}.html"><b>{plabel(k, _n)}부 · {E(ep["parts"][k-1]["title"])}</b><span>{E(ep["parts"][k-1]["sub"])}</span></a>' for k in ks) + "</div></div>")
+    h.append(f'<h2>부 목록 — 큰 부 {ngroups(_n)}개, 작은 부 {_n}개</h2><p class="small">두 작은 부가 한 큰 부를 이룹니다(예: 1.1부 · 1.2부 = 1&#xBD80;). 앞 작은 부에서 원리를 보고, 뒤 작은 부에서 이어서 씁니다.</p>' + "".join(_g))
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
     if ep.get("gallery_cats"):
-        used = set(ep.get("moved") or {}) | {v[0] for v in IMG.get("fill", {}).values()}
+        used = set(ep.get("moved") or {})        # 빈자리에 옮겨 쓴 그림도 갤러리에는 그대로 남긴다
         gl = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["key"] not in (ep.get("hold") or {}) and x["key"] not in used]
         if gl:
             h.append('<h2 id="gallery">참고 갤러리 — 분류별로 모아 보기</h2><p class="small">부마다 흩어져 있던 참고 갤러리 그림을 분류별로 모았습니다. 같은 그림은 각 부 페이지에도 분류별로 실려 있습니다.'
@@ -420,7 +471,7 @@ def build(ep, root):
                 x = pool.pop(0); IMG["fill"][k] = (x["key"], x["alt"])
     out = os.path.join(root, ep["dir"])
     os.makedirs(out, exist_ok=True)
-    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(index_page(ep))
+    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(relabel(index_page(ep), len(ep["parts"])))
     for i, p in enumerate(ep["parts"], 1):
-        open(os.path.join(out, f"p{i}.html"), "w", encoding="utf-8").write(part_page(ep, i, p))
+        open(os.path.join(out, f"p{i}.html"), "w", encoding="utf-8").write(relabel(part_page(ep, i, p), len(ep["parts"])))
     return out

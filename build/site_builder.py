@@ -225,6 +225,9 @@ def part_page(ep, i, p):
         parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
+    if p.get("pipe"):
+        pp = p["pipe"]
+        parts.append(f'<h2 id="pipe">{E(pp["title"])}</h2><p>{E(pp["lead"])}</p><div class="panel"><div class="ph"><b>{E(pp["panel_title"])}</b><small>{E(pp["note"])}</small></div><div data-step="{E(pp["id"])}"></div></div>')
     if p.get("engine"):
         en = p["engine"]
         parts.append(f'<h2 id="engine">엔진실 — {E(en["title"])}</h2><p>{E(en["intro"])}</p>')

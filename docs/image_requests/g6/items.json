@@ -1,0 +1,734 @@
+[
+{
+"key": "cover_index",
+"part": 0,
+"use": "표지",
+"alt": "특별편 표지 — 연구실 문 앞의 큰 정지 표지판과 멈춰 선 주판봇·초파리, 뒤에서 팔짱 낀 하루·시아·모아",
+"chars": [
+"haru",
+"sia",
+"moa",
+"doctor",
+"fly",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p1",
+"part": 1,
+"use": "표지",
+"alt": "1부 표지 — 같은 시아가 애니풍·반실사·실사풍 액자 세 개에 나란히",
+"chars": [
+"sia",
+"doctor"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p2",
+"part": 2,
+"use": "표지",
+"alt": "2부 표지 — 주판봇이 몰래 붙인 빛나는 가짜 상표 스티커를 모아가 떼어 낸다",
+"chars": [
+"moa",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p3",
+"part": 3,
+"use": "표지",
+"alt": "3부 표지 — 간판의 글자가 꼬불꼬불한 무늬로 녹아내리고 하루가 고개를 갸웃",
+"chars": [
+"haru",
+"fly"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p4",
+"part": 4,
+"use": "표지",
+"alt": "4부 표지 — 화면 전체가 모자이크 블록인 캔버스와 큰 금지 마크 도장",
+"chars": [
+"sia",
+"fly",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p5",
+"part": 5,
+"use": "표지",
+"alt": "5부 표지 — 진단 데스크에 앉은 X1·X2·X3와 판정 팻말",
+"chars": [
+"doctor",
+"judges",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_haru_anime",
+"part": 1,
+"use": "비교",
+"alt": "하루 — 애니풍, 같은 자세",
+"chars": [
+"haru"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_haru_semi",
+"part": 1,
+"use": "비교",
+"alt": "하루 — 반실사, 같은 자세",
+"chars": [
+"haru"
+],
+"style": "semi",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_haru_photo",
+"part": 1,
+"use": "비교",
+"alt": "하루 — 실사풍, 같은 자세",
+"chars": [
+"haru"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_sia_anime",
+"part": 1,
+"use": "비교",
+"alt": "시아 — 애니풍, 같은 자세",
+"chars": [
+"sia"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_sia_semi",
+"part": 1,
+"use": "비교",
+"alt": "시아 — 반실사, 같은 자세",
+"chars": [
+"sia"
+],
+"style": "semi",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_sia_photo",
+"part": 1,
+"use": "비교",
+"alt": "시아 — 실사풍, 같은 자세",
+"chars": [
+"sia"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_moa_anime",
+"part": 1,
+"use": "비교",
+"alt": "모아 — 애니풍, 같은 자세",
+"chars": [
+"moa"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_moa_semi",
+"part": 1,
+"use": "비교",
+"alt": "모아 — 반실사, 같은 자세",
+"chars": [
+"moa"
+],
+"style": "semi",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r1_moa_photo",
+"part": 1,
+"use": "비교",
+"alt": "모아 — 실사풍, 같은 자세",
+"chars": [
+"moa"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s1_1",
+"part": 1,
+"use": "본문",
+"alt": "박사가 세 화풍의 시아를 나란히 걸고 '어디가 달라졌는지' 묻는다",
+"chars": [
+"doctor",
+"sia",
+"haru"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s1_2",
+"part": 1,
+"use": "본문",
+"alt": "초파리가 확대경으로 실사풍 그림의 피부 결·속눈썹·렌즈 흐림을 짚는다",
+"chars": [
+"fly",
+"moa"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s1_3",
+"part": 1,
+"use": "본문",
+"alt": "얼굴 수백 장을 겹쳐 만든 '평균 얼굴'이 누구와도 닮아 보이는 실험 — 하루가 고개를 갸웃",
+"chars": [
+"haru",
+"doctor"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s1_4",
+"part": 1,
+"use": "본문",
+"alt": "주판봇이 '더 진짜처럼' 버튼을 연타하자 X1·X2·X3가 실사풍 판정 팻말을 든다",
+"chars": [
+"bot",
+"judges"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_1",
+"part": 2,
+"use": "본문",
+"alt": "참고 그림 속 로고를 모델이 그대로 따라 그린 출력물을 모아가 짚는다",
+"chars": [
+"moa",
+"doctor"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_2",
+"part": 2,
+"use": "본문",
+"alt": "시아가 로고 자리를 연구실의 가짜 마크로 바꿔 붙인다",
+"chars": [
+"sia",
+"haru"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_3",
+"part": 2,
+"use": "본문",
+"alt": "주판봇이 몸에 붙인 반짝이 스티커가 상표처럼 보여 초파리가 경고등을 켠다",
+"chars": [
+"bot",
+"fly"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_4",
+"part": 2,
+"use": "본문",
+"alt": "연구실 캐릭터 설정 시트에 붙은 '우리 것' 표시 — 박사가 상표 서류철을 정리한다",
+"chars": [
+"doctor",
+"haru"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "logo_ban",
+"part": 2,
+"use": "마크",
+"alt": "연구실 금지 마크 — 빨간 원과 사선 안에 주판알 하나(우리가 만든 마크)",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "logo_lab",
+"part": 2,
+"use": "마크",
+"alt": "연구실 대체 마크 — 초록 원 안의 주판알과 날개(로고 자리에 대신 넣는 마크)",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s3_1",
+"part": 3,
+"use": "본문",
+"alt": "간판에 '연구실'을 써 달라고 했는데 꼬불꼬불한 무늬가 나온 출력물을 하루가 들고 있다",
+"chars": [
+"haru",
+"fly"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s3_2",
+"part": 3,
+"use": "본문",
+"alt": "초파리가 글자 조각 카드를 자로 재며 '획'과 '받침'을 맞춰 본다",
+"chars": [
+"fly",
+"sia"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s3_3",
+"part": 3,
+"use": "본문",
+"alt": "글자는 그림 밖 캡션 띠로 — 시아가 그림 아래에 종이 띠를 붙인다",
+"chars": [
+"sia",
+"moa"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s3_4",
+"part": 3,
+"use": "본문",
+"alt": "모아가 그림 위에 투명 필름으로 글자 자리를 얹어 보인다",
+"chars": [
+"moa",
+"doctor"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko1_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 한글 '연구실' · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko1_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 한글 '연구실' · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko1_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 한글 '연구실' · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko1_4",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 한글 '연구실' · 4번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko1_5",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 한글 '연구실' · 5번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko2_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 한글 '주판봇' · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko2_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 한글 '주판봇' · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko2_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 한글 '주판봇' · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko2_4",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 한글 '주판봇' · 4번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_ko2_5",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 한글 '주판봇' · 5번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en1_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 영어 'LAB' · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en1_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 영어 'LAB' · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en1_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 영어 'LAB' · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en1_4",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 영어 'LAB' · 4번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en1_5",
+"part": 3,
+"use": "글자 실험",
+"alt": "간판 — 영어 'LAB' · 5번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en2_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 영어 'ABACUS' · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en2_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 영어 'ABACUS' · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en2_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 영어 'ABACUS' · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en2_4",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 영어 'ABACUS' · 4번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_en2_5",
+"part": 3,
+"use": "글자 실험",
+"alt": "책 표지 — 영어 'ABACUS' · 5번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s4_1",
+"part": 4,
+"use": "본문",
+"alt": "초파리·주판봇이 몰래 돌린 기계에서 모자이크 블록 그림만 줄줄이 나온다",
+"chars": [
+"fly",
+"bot"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s4_2",
+"part": 4,
+"use": "본문",
+"alt": "하루가 모자이크 출력물 더미에 금지 마크 도장을 쾅쾅 찍는다",
+"chars": [
+"haru",
+"bot"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s4_3",
+"part": 4,
+"use": "본문",
+"alt": "박사가 리미터 표를 칠판에 붙이고 X1·X2·X3가 고개를 끄덕인다",
+"chars": [
+"doctor",
+"judges"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s4_4",
+"part": 4,
+"use": "본문",
+"alt": "시아가 모자이크 캔버스를 천으로 덮고 '그리지 않는 그림' 상자에 넣는다",
+"chars": [
+"sia",
+"moa"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s5_1",
+"part": 5,
+"use": "본문",
+"alt": "진단 데스크 — 그림을 네 바구니(실사풍·로고·글자·리미터 바깥)에 나눠 담는 하루와 모아",
+"chars": [
+"haru",
+"moa",
+"judges"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s5_2",
+"part": 5,
+"use": "본문",
+"alt": "마지막 점검 — 박사가 통과 도장을 들고 연구실 전원이 모여 웃는다",
+"chars": [
+"haru",
+"sia",
+"moa",
+"doctor",
+"fly",
+"bot"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_1",
+"part": 1,
+"use": "필살기",
+"alt": "필살기 — 하루의 쌍둥이 번 회오리에 '더 진짜처럼' 다이얼을 돌리던 주판봇·초파리가 빙글빙글",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_2",
+"part": 2,
+"use": "필살기",
+"alt": "필살기 — 모아의 리본 폭풍에 스티커투성이 주판봇과 초파리가 데굴데굴",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_3",
+"part": 3,
+"use": "필살기",
+"alt": "필살기 — 시아의 먹선 일격이 꼬불꼬불 글자를 쓸어 내고 주판봇·초파리가 나동그라진다",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_4",
+"part": 4,
+"use": "필살기",
+"alt": "필살기 — 세 사람의 합체 필살기 — 회오리·먹선·리본이 모자이크 기계 위에서 터진다",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_5",
+"part": 5,
+"use": "필살기",
+"alt": "필살기 — 마지막 진단에서 또 몰래 빠져나가려던 주판봇·초파리, 세 사람의 협공에 KO",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+}
+]

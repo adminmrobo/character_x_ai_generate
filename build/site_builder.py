@@ -235,7 +235,7 @@ def part_page(ep, i, p):
         parts.append('<h2 id="map">작화 선생님의 3D 설명 — 사진 구분에서는 어떻게 되나</h2>' + talk(rc["ask"]) + talk(rc["teacher"]) + f'<p>{E(p["map_intro"])}</p>')
     else:
         parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
-    parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
+    parts.append(f'<div class="panel"><div class="ph"><b>{E(p.get("map_title", "3D 지도"))}</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
     if p.get("engine"):
         en = p["engine"]
@@ -248,17 +248,27 @@ def part_page(ep, i, p):
         for k, s in enumerate(p["steps_rich"], 1):
             parts.append(rich_step(i, k, s, alts={x["key"]: x["alt"] for x in (ep.get("items") or [])}))
     else:
+        alts = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
         for k, s in enumerate(p["steps"], 1):
             parts.append(f'<div class="step" id="s{k}"><h3>{i}-{k}. {E(s[0])}</h3><p class="sub">{E(s[1])}</p>')
-            parts.append(img_slot(f"s{i}_{k}", s[2] if len(s) > 2 else "단계 그림"))
-            parts.append('<p class="todo">본문(왜 이렇게 하나 · 수식 상자 · 대화 · 실험 · 풀이 · AI 결과 · 주의할 점 · 퀴즈)은 확인 뒤 채웁니다.</p></div>')
+            parts.append(img_slot(f"s{i}_{k}", alts.get(f"s{i}_{k}") or (s[2] if len(s) > 2 else "단계 그림")))
+            if len(s) > 3 and s[3]:                       # 짧은 본문(단락 목록)이 있으면 싣는다
+                parts.append("".join(f"<p>{x}</p>" for x in s[3]) + "</div>")
+            else:
+                parts.append('<p class="todo">본문(왜 이렇게 하나 · 수식 상자 · 대화 · 실험 · 풀이 · AI 결과 · 주의할 점 · 퀴즈)은 확인 뒤 채웁니다.</p></div>')
+    for gt, keys in p.get("img_groups", []):               # 부마다 묶어 보이는 그림(비교 · 결과물 · 필살기 등)
+        al = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
+        parts.append(f'<h2>{E(gt)}</h2><div class="gal">' + "".join(img_slot(k2, al.get(k2, k2), "그림") for k2 in keys) + "</div>")
     ils = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == i]
     if ils:
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(x["key"], x["alt"], "개념 일러스트") for x in ils))
     elif p.get("illust"):
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(f"il{i}_{k}", t, "개념 일러스트") for k, t in enumerate(p.get("illust", []), 1)))
-    parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
-    if p.get("vt"):
+    if not p.get("no_code"):
+        parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
+    if p.get("no_make_section"):
+        pass
+    elif p.get("vt"):
         parts.append('<h2 id="make">글과 숫자로 풀어 보기 — 판정을 프롬프트로 읽기</h2>' + vt_section(ep, i, p))
     else:
         parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
@@ -314,7 +324,8 @@ def index_page(ep):
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]
     if fixed:
         h.append('<h2>연구실 사람들과 공간</h2>' + "".join(img_slot(x["key"], x["alt"], "고정 장면") for x in fixed))
-    h.append('<h2>실습 노트북</h2><p>부마다 Colab 노트북이 있습니다: ' + " · ".join(f'<a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{k}.ipynb">{k}부</a>' for k in range(1, len(ep["parts"]) + 1)) + '</p>')
+    if not ep.get("no_code"):
+        h.append('<h2>실습 노트북</h2><p>부마다 Colab 노트북이 있습니다: ' + " · ".join(f'<a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{k}.ipynb">{k}부</a>' for k in range(1, len(ep["parts"]) + 1)) + '</p>')
     h.append(f'<h2>짝 편</h2><p>{ep["pair_note"]}</p>')
     h.append(f'</main><footer><div class="wrap">{ep["footer"]}</div></footer></body></html>')
     return "".join(h)

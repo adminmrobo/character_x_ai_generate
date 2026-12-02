@@ -15,7 +15,7 @@ a = ap.parse_args()
 
 here = os.path.dirname(os.path.abspath(__file__))
 new = os.path.join(here, "gpt_images.py")
-dirs = sorted(d for d in glob.glob(os.path.join(here, "생성편*")) if os.path.exists(os.path.join(d, "jobs.jsonl")))
+dirs = sorted(d for d in glob.glob(os.path.join(here, "생성*")) if os.path.exists(os.path.join(d, "jobs.jsonl")))
 print("찾은 폴더:", ", ".join(os.path.basename(d) for d in dirs))
 
 

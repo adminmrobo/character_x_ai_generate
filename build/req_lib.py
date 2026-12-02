@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""캐릭터 × 인공지능 · 공통 부품 — 그림 요청 꾸러미 라이브러리 v1 (2026-12-01)
+"""캐릭터 × 인공지능 · 공통 부품 — 그림 요청 꾸러미 라이브러리 v1.1 (2026-12-02, GPT 이미지 API 작업 목록 추가)
 트랙 저장소의 build/requests_XX.py가 항목을 정하고 이 파일의 make()를 부른다.
 - 요청문(txt)과 checklist.csv는 공개 저장소 docs/image_requests/XX/에 남는다(참고 그림 원본은 넣지 않고 'R번호'만).
 - 참고 그림 원본이 든 zip은 docs/ 밖(.gitignore)에 만들어 회원님께만 전달한다.
@@ -352,3 +352,69 @@ def make_redo(P, HOLD, REDO, zip_dir, tag="재요청1"):
             elif os.path.exists(os.path.join(BASE_DIR2, a)):
                 z.write(os.path.join(BASE_DIR2, a), "attach/" + a)
     return zp
+
+# ---------- GPT 이미지 API용 짧은 프롬프트 (2026-12-02, 완화판)
+# Genspark용 RULE 문단은 '하지 마라' 목록이 길고 민감한 낱말(노출·성적·무기·피·술)을 직접 적는다.
+# GPT 이미지 API는 입력 문장만으로도 막는 경우가 있어, 금지 목록을 빼고 '무엇을 그릴지'만 긍정문으로 짧게 적는다.
+# 남기는 것: 성인 나이(긍정문), 일상복, 그림 속 글자 없음. 대문자 강조(EXACTLY 등)도 뺀다.
+import re as _re
+GPT_RATIO = {"16:9": "1536x864", "3:2": "1536x1024", "4:3": "1408x1056", "1:1": "1024x1024", "3:4": "1056x1408", "2:3": "1024x1536", "9:16": "864x1536"}
+GPT_TAIL = "A friendly, wholesome scene. No text, letters or logos in the image."
+GPT_SOFT = {"photo_cos": "Art style: photorealistic studio photo of an original fictional adult character in a handmade costume, natural light, plain white background."}
+
+
+def _calm(t):
+    t = _re.sub(r"\b(EXACTLY|ONLY|NO|NOT|CENTER|LEFT|RIGHT|TWO|ONE|SAME|ALL)\b", lambda m: m.group(0).lower(), t)
+    for a, b in (("(viewer's right side)", "(on the viewer's right)"), ("; she has no white hair, no round glasses and a normal slim adult build", ""),
+                 ("adult male build, ", ""), ("very thick", "thick")):
+        t = t.replace(a, b)
+    return t
+
+
+def gpt_prompt(P, it, soft=False):
+    """soft=True: 막혔을 때 한 번 더 시도하는 더 짧은 판(분위기·덧붙임 문장을 빼고 장면·인물만)"""
+    if it.get("b_of"):
+        return f"Edit this image. Change only: {it['change']} Keep everything else the same."
+    st = it["style"]
+    s = [("Website cover illustration" if st == "pixel" else "Illustration") + f", {RATIO[it['ratio']]}."]
+    if it.get("remake"):
+        s.append("Redraw the attached picture as a new illustration with the same characters, pose and composition, in this style. " + (GPT_SOFT.get(st) or ST[st]))
+    elif it.get("ref"):
+        s.append("The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.")
+        if not soft and it.get("ref_style"):
+            s.append("Art style (Korean description): " + it["ref_style"])
+    else:
+        s.append(GPT_SOFT.get(st) or ST[st])
+    if not soft and st not in ("pixel", "ref") and not it.get("remake"):
+        s.append(P.mood)
+    if any(BASE.get(c) for c in it["chars"]):
+        s.append("Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).")
+    s.append("Scene: " + it["scene"])
+    if it["chars"]:
+        s.append("Characters: " + "; ".join(_calm(who(c, it["outfit"].get(c))) for c in it["chars"]) + ".")
+    if it.get("extra") and not soft:
+        s.append(it["extra"])
+    if st == "pixel":
+        s.append("Keep faces and hands near the center.")
+    s.append(GPT_TAIL)
+    out = "\n".join(s)
+    for a, b in (("no school uniform, no logos", "everyday clothes"), ("(similar colors; everyday clothes)", "(similar colors)")):
+        out = out.replace(a, b)
+    return out
+
+
+def gpt_jobs(P, done=()):
+    """작업 목록: 키·크기·프롬프트·참고 그림(인물 시트 → 연구실 그림 → 참고 그림 순)"""
+    jobs = []
+    for it in P.items:
+        if it["key"] in done:
+            continue
+        a_of = next((x for x in P.items if x["key"] == it["b_of"]), None) if it.get("b_of") else None
+        base = a_of or it
+        att = [] if it.get("b_of") else P.attach_of([it])
+        if len(att) > 6:   # 인물이 많으면 인물마다 설정 시트 한 장만(입력 그림이 많을수록 비용이 늘고 섞이기 쉽다)
+            att = [a for a in att if not a.endswith("_anime_base.png")]
+        jobs.append(dict(key=it["key"], use=it["use"], part=it["part"], alt=it["alt"],
+                         size=GPT_RATIO[base["ratio"]], refs=att, after=it.get("b_of"),
+                         prompt=gpt_prompt(P, it), prompt_soft=gpt_prompt(P, it, soft=True)))
+    return jobs

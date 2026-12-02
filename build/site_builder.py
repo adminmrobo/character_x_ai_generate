@@ -90,7 +90,7 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
     if s.get("examples"):
         al = alts or {}
-        h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(주황 테두리) 머리 자리의 밝기·붉은기·노란기를 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
+        h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(주황 테두리) 머리 자리의 밝기·붉은빛·노란빛을 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
                  + "".join(f'<div class="exrow"><figure class="exfig" data-gal="{E(key)}"><a href="../assets/img/{IMG["ep"]}/{E(key)}.webp" target="_blank" rel="noopener"><span class="exwrap"><img src="../assets/img/{IMG["ep"]}/{E(key)}.webp" alt="{E(al.get(key, key))}" loading="lazy"></span></a><figcaption>{E(al.get(key, ""))}</figcaption></figure>'
                            f'<div class="exan"><div class="exmeas" data-gal="{E(key)}"></div><p>{E(n)}</p></div></div>' for key, n in s["examples"])
                  + (f'<div class="panel"><div class="ph"><b>실험 — {E(s["ex_panel"][1])}</b><small>{E(s["ex_panel"][2])}</small></div><div data-step="{E(s["ex_panel"][0])}"></div></div>' if s.get("ex_panel") else "")
@@ -168,7 +168,7 @@ def vt_section(ep, i, p):
         if u.get("prompt"):
             h.append(f'<p class="att">그림을 만든 프롬프트(발췌)</p><pre class="prompt">{E(u["prompt"])}</pre>')
         if u.get("vec"):
-            h.append('<table class="small"><tr><th>얼굴</th><th>밝기</th><th>붉은기</th><th>노란기</th><th>판정</th></tr>' + "".join(
+            h.append('<table class="small"><tr><th>얼굴</th><th>밝기</th><th>붉은빛</th><th>노란빛</th><th>판정</th></tr>' + "".join(
                 f'<tr><td>{E(a)}</td>' + "".join('<td>' + f'{v:.3f}'.replace('-0.000', '0.000') + '</td>' for v in f) + f'<td>{E(j)}</td></tr>' for a, f, j in u["vec"]) + '</table>')
         if u.get("words"):
             h.append('<table class="small"><tr><th>프롬프트 낱말</th><th>숫자 벡터에서는</th><th>구분</th></tr>' + "".join(

@@ -27,7 +27,7 @@
     function draw() { var px = RC.assemble(p), f = RC.measure(px), j = RC.judge(D.rules, f), q = RC.to3(f), rn = recipeName(p);
       g.sp.items = bg(); g.sp.extras = function (api, layer) { if (layer === 'front') { boxes(api); api.flag(q, '#e8590c'); api.line(q, [q[0], -1, q[2]], { stroke: '#e8590c', 'stroke-dasharray': '3 3' }); } }; g.sp.render();
       g.grid.innerHTML = ''; figc(g.grid, RC.toCanvas(px, 120), '조립한 얼굴');
-      g.out.innerHTML = '조립 규칙에 이름이 있나: <b>' + (rn ? RC.WHO[rn][0] + '의 조립 규칙과 같음' : '이름 없는 조합') + '</b><br>잰 값: 밝기 ' + f[0].toFixed(3) + ' · 붉은기 ' + f[1].toFixed(3) + ' · 노란기 ' + f[2].toFixed(3) +
+      g.out.innerHTML = '조립 규칙에 이름이 있나: <b>' + (rn ? RC.WHO[rn][0] + '의 조립 규칙과 같음' : '이름 없는 조합') + '</b><br>잰 값: 밝기 ' + f[0].toFixed(3) + ' · 붉은빛 ' + f[1].toFixed(3) + ' · 노란빛 ' + f[2].toFixed(3) +
         ' — 분류 0 판정기: <b>' + RC.WHO[j][0] + '</b> (' + RC.why(D.rules, f) + ')'; }
     partsUI(g.ctl, p, draw);
     sel(g.ctl, '조립 규칙 불러오기', [['', '고르기'], ['haru', '하루'], ['sia', '시아'], ['moa', '모아']], '', function (v) { if (!v) return; var r = D.recipes[v]; host.innerHTML = ''; S.g0_parts(host, r); });

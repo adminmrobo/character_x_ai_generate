@@ -33,7 +33,7 @@ SCORE = '''def report(rules, name=""):
     s = R.score(rules, F, L); print(name, "맞힘", s["ok"], "· 틀림", s["wrong"], "· 모름", s["unknown"], "/", s["n"], "· 함께 맞는 그림", R.conflicts(rules, F)); return s
 '''
 C = {
- 1: ("규칙은 '이러면 이렇다' 한 줄", [("md", "## 1. 규칙 세 줄로 537장 가르기\n규칙 = (이름, [(특징 번호, 최솟값, 최댓값)]) · 특징 0 밝기, 1 붉은기, 2 노란기"), ("code", SCORE + '''
+ 1: ("규칙은 '이러면 이렇다' 한 줄", [("md", "## 1. 규칙 세 줄로 537장 가르기\n규칙 = (이름, [(특징 번호, 최솟값, 최댓값)]) · 특징 0 밝기, 1 붉은빛, 2 노란빛"), ("code", SCORE + '''
 for r in R.DEFAULT_RULES: print(r)
 s = report(R.DEFAULT_RULES, "기본 규칙")
 '''), ("md", "## 2. 한 장 골라 까닭 보기"), ("code", '''
@@ -44,7 +44,7 @@ show([I[w][i]], ["고른 얼굴"])
 col = {"haru": "#e86fa0", "sia": "#2b2f3a", "moa": "#c9a77a"}
 fig = plt.figure(figsize=(6, 5)); ax = fig.add_subplot(projection="3d")
 for c in col: k = L == c; ax.scatter(F[k, 0], F[k, 1], F[k, 2], s=6, c=col[c], label=c)
-ax.set_xlabel("밝기"); ax.set_ylabel("붉은기"); ax.set_zlabel("노란기"); ax.legend(); plt.show()
+ax.set_xlabel("밝기"); ax.set_ylabel("붉은빛"); ax.set_zlabel("노란빛"); ax.legend(); plt.show()
 ''')]),
  2: ("규칙의 순서와 충돌", [("code", SCORE + '''
 r = R.DEFAULT_RULES
@@ -66,7 +66,7 @@ if MY:
     a = np.asarray(Image.open(MY).convert("RGB").resize((40, 40), Image.BOX), dtype=float) / 255
     f = R.measure(a); print(np.round(f, 3), "→", R.judge(R.DEFAULT_RULES, f))
 ''')]),
- 5: ("주변이 바뀌면 규칙이 무너진다", [("md", "## 1. 규칙을 조건부 확률로 — P(모아 | 노란기 ≥ 0.02)"), ("code", '''
+ 5: ("주변이 바뀌면 규칙이 무너진다", [("md", "## 1. 규칙을 조건부 확률로 — P(모아 | 노란빛 ≥ 0.02)"), ("code", '''
 E = F[:, 2] >= 0.02
 for c in ("moa", "haru", "sia"): print(c, "중 조건에 맞는 비율 P(E|", c, ") =", round(float((E & (L == c)).sum() / (L == c).sum()), 3))
 print("조건에 맞은 그림 중 모아 P(모아|E) =", round(float((E & (L == "moa")).sum() / E.sum()), 3))
@@ -76,7 +76,7 @@ for t in (0, 0.15, 0.3, 0.6):
     print("t =", t, "맞힘", s["ok"], "· 모름", s["unknown"], "· 틀림", len(L) - s["ok"] - s["unknown"])
 '''), ("md", "## 3. 적대적 공격 — 하루 얼굴 머리 자리에 노란 점 찍기"), ("code", '''
 i = [k for k in range(len(L)) if L[k] == "haru" and R.judge(R.DEFAULT_RULES, F[k]) == "haru"][0]; a = I[w][i].copy(); hr = a[2:12, 6:34].reshape(-1, 3)
-order = np.argsort(hr[:, 1] - hr[:, 2])          # 노란기가 낮은 점부터 칠하면 효과가 가장 크다
+order = np.argsort(hr[:, 1] - hr[:, 2])          # 노란빛이 낮은 점부터 칠하면 효과가 가장 크다
 for k in range(0, 41):
     b = a.copy(); h = b[2:12, 6:34].reshape(-1, 3); h[order[:k]] = [1, 1, 0]; b[2:12, 6:34] = h.reshape(10, 28, 3)
     if R.judge(R.DEFAULT_RULES, R.measure(b)) == "moa": print("노란 점", k, "개(머리 자리 280점 중)에 모아로 바뀜"); break
@@ -86,7 +86,7 @@ from PIL import Image
 MY = []   # 예: ["sia_sunset.png", "sia_blue.png"]
 for path in MY:
     a = np.asarray(Image.open(path).convert("RGB").resize((40, 40), Image.BOX), dtype=float) / 255
-    f = R.measure(a); print(path, "밝기·붉은기·노란기", np.round(f, 3), "→", R.judge(R.DEFAULT_RULES, f))
+    f = R.measure(a); print(path, "밝기·붉은빛·노란빛", np.round(f, 3), "→", R.judge(R.DEFAULT_RULES, f))
 ''')]),
  6: ("말로 다 적을 수 없는 판단", [("code", '''
 s = R.score(R.DEFAULT_RULES, F, L); bad = [i for i, (p, l) in enumerate(zip(s["pred"], L)) if p not in (l, "unknown")]

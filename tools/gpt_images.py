@@ -56,15 +56,23 @@ def blocked(e):
 
 def call(client, a, job, prompt, refs):
     kw = dict(model=a.model, prompt=prompt, size=job["size"], quality=a.quality, n=1,
-              output_format="webp", output_compression=90, moderation="low")
-    if refs:
+              output_format="webp", output_compression=90)
+    if refs:   # 파이썬 SDK의 edit()에는 moderation 인자가 없어 요청 본문(extra_body)으로 보낸다
         fs = [open(r, "rb") for r in refs]
         try:
-            return client.images.edit(image=fs, **kw)
+            try:
+                return client.images.edit(image=fs, extra_body=({"moderation": "low"} if a.moderation_edit else None), **kw)
+            except Exception as e:
+                if a.moderation_edit and "moderation" in str(e) and "moderation_blocked" not in str(e):
+                    a.moderation_edit = False   # 서버가 이 설정을 받지 않으면 빼고 다시
+                    for f in fs:
+                        f.seek(0)
+                    return client.images.edit(image=fs, **kw)
+                raise
         finally:
             for f in fs:
                 f.close()
-    return client.images.generate(**kw)
+    return client.images.generate(moderation="low", **kw)
 
 
 def run_one(client, a, d, job, log):
@@ -127,6 +135,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--fake", action="store_true", help="API 없이 빈 그림으로 흐름만 시험")
     ap.add_argument("--price-in", type=float, default=PRICE_IN); ap.add_argument("--price-out", type=float, default=PRICE_OUT)
     a = ap.parse_args()
+    a.moderation_edit = True
     PRICE_IN, PRICE_OUT = a.price_in, a.price_out
     d = a.dir; os.makedirs(os.path.join(d, "out"), exist_ok=True)
     jobs = load_jobs(d)
@@ -179,7 +188,7 @@ class Fake:
     def generate(self, **kw):
         return self._R(kw["size"])
 
-    def edit(self, image, **kw):
+    def edit(self, image, extra_body=None, **kw):
         assert image, "참고 그림 없음"
         if "Forbidden-test" in kw["prompt"]:
             raise Exception("Error code: 400 - moderation_blocked")

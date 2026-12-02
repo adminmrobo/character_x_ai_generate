@@ -58,16 +58,18 @@ def call(client, a, job, prompt, refs):
     kw = dict(model=a.model, prompt=prompt, size=job["size"], quality=a.quality, n=1,
               output_format="webp", output_compression=90)
     if refs:   # 파이썬 SDK의 edit()에는 moderation 인자가 없어 요청 본문(extra_body)으로 보낸다
+        MT = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp"}
         fs = [open(r, "rb") for r in refs]
+        ups = [(os.path.basename(r), f, MT.get(os.path.splitext(r)[1].lower(), "image/png")) for r, f in zip(refs, fs)]   # 파일 종류를 밝혀 보낸다(webp는 SDK가 못 알아봄)
         try:
             try:
-                return client.images.edit(image=fs, extra_body=({"moderation": "low"} if a.moderation_edit else None), **kw)
+                return client.images.edit(image=ups, extra_body=({"moderation": "low"} if a.moderation_edit else None), **kw)
             except Exception as e:
                 if a.moderation_edit and "moderation" in str(e) and "moderation_blocked" not in str(e):
                     a.moderation_edit = False   # 서버가 이 설정을 받지 않으면 빼고 다시
                     for f in fs:
                         f.seek(0)
-                    return client.images.edit(image=fs, **kw)
+                    return client.images.edit(image=ups, **kw)
                 raise
         finally:
             for f in fs:
@@ -189,7 +191,7 @@ class Fake:
         return self._R(kw["size"])
 
     def edit(self, image, extra_body=None, **kw):
-        assert image, "참고 그림 없음"
+        assert image and all(isinstance(x, tuple) and x[2].startswith("image/") for x in image), "참고 그림 없음"
         if "Forbidden-test" in kw["prompt"]:
             raise Exception("Error code: 400 - moderation_blocked")
         return self._R(kw["size"])

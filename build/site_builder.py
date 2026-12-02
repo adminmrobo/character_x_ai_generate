@@ -237,6 +237,17 @@ def part_page(ep, i, p):
         parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>{E(p.get("map_title", "3D 지도"))}</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
+    for ld in p.get("ladders", []):                        # 단계 갤러리: 리미터 안쪽에서 바깥쪽으로
+        cells, crossed = [], False
+        for src, lab, st in ld["cards"]:
+            if st in ("out", "none") and not crossed:
+                cells.append('<div class="lad-line"><span>리미터</span></div>'); crossed = True
+            tag = {"in": "안쪽", "line": "선 위", "out": "바깥 · 가림", "none": "바깥 · 만들지 않음", "lvl": ""}[st]
+            ok = src and IMG["root"] and os.path.exists(os.path.join(IMG["root"], "assets", "img", src + ".webp"))
+            body = (f'<a href="../assets/img/{E(src)}.webp" target="_blank" rel="noopener"><img src="../assets/img/{E(src)}.webp" alt="{E(lab)}" loading="lazy"></a>' if ok
+                    else ('<div class="lad-ban"><img src="../assets/img/g6/logo_ban.webp" alt="금지 마크" loading="lazy"><p>만들지 않습니다</p></div>' if st == "none" else f'<div class="ph-img">그림 준비 중 · <code>{E(src or "")}</code></div>'))
+            cells.append(f'<figure class="lad lad-{ {"line": "on"}.get(st, st)}">{body}<figcaption>{("<b>" + tag + "</b> · ") if tag else ""}{E(lab)}</figcaption></figure>')
+        parts.append(f'<h2>{E(ld["title"])}</h2><p>{ld["lead"]}</p><div class="ladder">' + "".join(cells) + "</div>")
     if p.get("engine"):
         en = p["engine"]
         parts.append(f'<h2 id="engine">엔진실 — {E(en["title"])}</h2><p>{E(en["intro"])}</p>')

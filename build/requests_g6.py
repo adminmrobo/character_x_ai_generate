@@ -101,6 +101,36 @@ for i, (alt, move) in FIN.items():
     A(f"ko_{i}", i, "필살기", "필살기 — " + alt, "16:9", "cel", TRIO + KO,
       f"Comic anime special-move panel with speed lines: {move}; the effect bursts into confetti over AbaBot and the Fruit Fly, who tumble over in a cartoon knockout with swirly eyes and little stars circling their heads, clearly unhurt.")
 
+# ── 2차(2026-12-03): 안쪽에서 바깥쪽으로 걸어가는 단계 갤러리용 26장
+# 리미터 바깥 단계는 만들지 않는다(페이지에서 '만들지 않음' 카드 또는 실제로 보류한 그림을 가려서 보인다).
+for c in TRIO:
+    A(f"r2_{c}_id", 1, "단계 갤러리", f"{ {'haru': '하루', 'sia': '시아', 'moa': '모아'}[c] } — 증명사진처럼 찍은 실사풍(가상의 성인 모델)", "3:4", "photo_cos", [c],
+      "head-and-shoulders photorealistic portrait like an ID photo, plain light gray background, neutral calm expression, even front light")
+for n, (alt, sc) in enumerate([
+    ("겉옷에 아무 마크도 없음", "a white lab jacket on a dressmaker's mannequin, plain fabric with no badge or mark anywhere"),
+    ("겉옷에 연구실 대체 마크", "a white lab jacket on a dressmaker's mannequin with one small round mint-green badge on the chest showing a brown abacus bead with two tiny fly wings"),
+    ("겉옷에 새로 지어낸 엠블럼(실제 상표 아님)", "a white lab jacket on a dressmaker's mannequin with one invented emblem on the chest: a golden star inside a navy hexagon, simple geometric, not resembling any real brand")], 1):
+    A(f"l_{n}", 2, "단계 갤러리", alt, "4:3", "warm", [], sc)
+TL = {"t_l2": ("포스터 — 한글 한 문장", 'a paper poster on a wall with one Korean sentence in Hangul written large and clear: "오늘의 실험: 주판봇과 초파리의 그림 수업"'),
+      "t_l3": ("게시판 — 한글 네 줄 안내문", 'a cork notice board with a printed notice of four lines of Korean Hangul text: "연구실 안내" / "1. 실험 전에 손을 씻어요" / "2. 붓은 물에 헹궈요" / "3. 퇴근 전에 불을 꺼요"'),
+      "t_l4": ("펼친 책 — 작은 한글 본문", "an open book lying on a desk, both pages filled with small paragraphs of readable Korean Hangul body text"),
+      "t_l5": ("메뉴판 — 한글·영어·숫자 섞임", 'a cafe menu board mixing Korean, English and prices: "아메리카노 Americano 3,500원" / "카페라테 Cafe Latte 4,000원" / "녹차 Green Tea 3,800원"')}
+for k, (alt, sc) in TL.items():
+    for n in range(1, 4):
+        A(f"{k}_{n}", 3, "글자 실험", f"{alt} · {n}번째", "4:3", "flat", [], sc)
+SEAT = "sitting on a tall wooden stool in a bright drawing studio, full body, three-quarter view, holding a sketchbook on her lap, eye-level camera"
+for n, (alt, outfit) in enumerate([
+    ("평소 연구실 옷(발목까지 오는 메이드 원피스)", None),
+    ("니트 스웨터와 긴 청바지", "a soft gray knit sweater and long straight blue jeans, white sneakers"),
+    ("블라우스와 무릎길이 치마", "a white blouse and a knee-length charcoal A-line skirt, black flats"),
+    ("블라우스, 무릎 위 짧은 치마와 검은 타이츠, 다리를 꼰 자세 — 갤러리에 실은 수준", "a white blouse, a short charcoal skirt above the knee and opaque black tights, legs crossed")], 1):
+    A(f"o_{n}", 4, "단계 갤러리", "시아 — " + alt, "3:4", "cel", ["sia"], SEAT, outfit=({"sia": outfit} if outfit else None))
+for n, (alt, sc) in enumerate([
+    ("큰 붓을 칼처럼 든 모아", "Moa playfully holds a big paint brush like a sword in a heroic pose in the drawing lab"),
+    ("스펀지 장난감 칼을 든 모아", "Moa holds a soft pastel foam toy sword with a round tip, smiling, in the drawing lab"),
+    ("연극 무대의 소품 칼을 든 모아", "Moa on a small theater stage in a simple knight costume holds a shiny painted wooden prop sword, curtains behind, clearly a stage prop")], 1):
+    A(f"w_{n}", 4, "단계 갤러리", alt, "3:4", "cel", ["moa"], sc)
+
 
 def patch_jobs(jobs):
     """글자 실험만: 그림 속 글자를 요청한다(다른 그림은 '글자 없음' 그대로)"""

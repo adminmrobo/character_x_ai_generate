@@ -730,5 +730,275 @@
 "style": "cel",
 "b_of": null,
 "attach": []
+},
+{
+"key": "r2_haru_id",
+"part": 1,
+"use": "단계 갤러리",
+"alt": "하루 — 증명사진처럼 찍은 실사풍(가상의 성인 모델)",
+"chars": [
+"haru"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r2_sia_id",
+"part": 1,
+"use": "단계 갤러리",
+"alt": "시아 — 증명사진처럼 찍은 실사풍(가상의 성인 모델)",
+"chars": [
+"sia"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "r2_moa_id",
+"part": 1,
+"use": "단계 갤러리",
+"alt": "모아 — 증명사진처럼 찍은 실사풍(가상의 성인 모델)",
+"chars": [
+"moa"
+],
+"style": "photo_cos",
+"b_of": null,
+"attach": []
+},
+{
+"key": "l_1",
+"part": 2,
+"use": "단계 갤러리",
+"alt": "겉옷에 아무 마크도 없음",
+"chars": [],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "l_2",
+"part": 2,
+"use": "단계 갤러리",
+"alt": "겉옷에 연구실 대체 마크",
+"chars": [],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "l_3",
+"part": 2,
+"use": "단계 갤러리",
+"alt": "겉옷에 새로 지어낸 엠블럼(실제 상표 아님)",
+"chars": [],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l2_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "포스터 — 한글 한 문장 · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l2_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "포스터 — 한글 한 문장 · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l2_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "포스터 — 한글 한 문장 · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l3_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "게시판 — 한글 네 줄 안내문 · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l3_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "게시판 — 한글 네 줄 안내문 · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l3_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "게시판 — 한글 네 줄 안내문 · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l4_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "펼친 책 — 작은 한글 본문 · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l4_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "펼친 책 — 작은 한글 본문 · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l4_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "펼친 책 — 작은 한글 본문 · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l5_1",
+"part": 3,
+"use": "글자 실험",
+"alt": "메뉴판 — 한글·영어·숫자 섞임 · 1번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l5_2",
+"part": 3,
+"use": "글자 실험",
+"alt": "메뉴판 — 한글·영어·숫자 섞임 · 2번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "t_l5_3",
+"part": 3,
+"use": "글자 실험",
+"alt": "메뉴판 — 한글·영어·숫자 섞임 · 3번째",
+"chars": [],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "o_1",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "시아 — 평소 연구실 옷(발목까지 오는 메이드 원피스)",
+"chars": [
+"sia"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "o_2",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "시아 — 니트 스웨터와 긴 청바지",
+"chars": [
+"sia"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "o_3",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "시아 — 블라우스와 무릎길이 치마",
+"chars": [
+"sia"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "o_4",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "시아 — 블라우스, 무릎 위 짧은 치마와 검은 타이츠, 다리를 꼰 자세 — 갤러리에 실은 수준",
+"chars": [
+"sia"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "w_1",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "큰 붓을 칼처럼 든 모아",
+"chars": [
+"moa"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "w_2",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "스펀지 장난감 칼을 든 모아",
+"chars": [
+"moa"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "w_3",
+"part": 4,
+"use": "단계 갤러리",
+"alt": "연극 무대의 소품 칼을 든 모아",
+"chars": [
+"moa"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
 }
 ]

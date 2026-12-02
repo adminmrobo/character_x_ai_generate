@@ -15,7 +15,9 @@ a = ap.parse_args()
 
 here = os.path.dirname(os.path.abspath(__file__))
 new = os.path.join(here, "gpt_images.py")
-dirs = sorted(d for d in glob.glob(os.path.join(here, "생성*")) if os.path.exists(os.path.join(d, "jobs.jsonl")))
+dirs = sorted(d for d in glob.glob(os.path.join(here, "*")) if os.path.isdir(d) and os.path.exists(os.path.join(d, "jobs.jsonl")))
+if os.path.exists(os.path.join(here, "jobs.jsonl")):   # 꾸러미 폴더 안에서 바로 실행한 경우
+    dirs = [here] + dirs
 print("찾은 폴더:", ", ".join(os.path.basename(d) for d in dirs))
 
 
@@ -33,7 +35,7 @@ def spent(d):
 
 
 for d in dirs:
-    if os.path.exists(new):
+    if os.path.exists(new) and os.path.abspath(d) != here:
         shutil.copy(new, os.path.join(d, "gpt_images.py"))   # 모든 폴더에 최신판을 넣는다
     total = sum(spent(x) for x in dirs)
     left = a.budget - total

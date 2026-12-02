@@ -100,11 +100,16 @@ def run_one(client, a, d, job, log):
                     log.write([time.strftime("%H:%M:%S"), job["key"], "막힘", name, round(time.time() - t0, 1), "", "", "", str(e)[:300]])
                     break   # 같은 문장으로 다시 보내지 않는다 → 짧은 판으로
                 st = getattr(e, "status_code", None)
-                if st in (400, 401, 403, 404):
+                if "insufficient_quota" in str(e) or "billing" in str(e).lower():
                     log.write([time.strftime("%H:%M:%S"), job["key"], "오류", name, 0, "", "", "", str(e)[:300]])
+                    raise SystemExit("크레딧(잔액)이 없습니다. platform.openai.com → Billing에서 크레딧이 들어왔는지 확인하세요: " + str(e)[:200])
+                if st in (400, 401, 403, 404, 422) or isinstance(e, (TypeError, ValueError, AttributeError)):
+                    log.write([time.strftime("%H:%M:%S"), job["key"], "오류", name, 0, "", "", "", str(e)[:300]])
+                    print(f"  [{job['key']}] {type(e).__name__}: {str(e)[:400]}", flush=True)
                     if st in (401, 403):
                         raise SystemExit("API 키나 조직 인증(Organization Verification)을 확인하세요: " + str(e)[:200])
                     return job["key"], "오류", total
+                print(f"  [{job['key']}] 잠시 뒤 다시 ({k + 1}/5): {type(e).__name__}: {str(e)[:200]}", flush=True)
                 time.sleep(min(60, 5 * 2 ** k))
         else:
             log.write([time.strftime("%H:%M:%S"), job["key"], "오류", name, 0, "", "", "", "다섯 번 다시 해도 실패"])

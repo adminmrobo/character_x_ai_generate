@@ -148,6 +148,34 @@ def img_slot(key, what, kind="본문"):
     return f'<div class="ph-img" id="img-{E(key)}">그림 준비 중 · {E(kind)} <code>{E(key)}</code><br>{E(what)}</div>'
 
 
+VT_TAG = {"num": ("숫자에 잡힘", "pass"), "none": ("잡히지 않음", "muted"), "ctx": ("인물과 상관없는데 숫자를 움직임", "fail")}
+
+
+def vt_section(ep, i, p):
+    """분류편: 그림을 만든 프롬프트 낱말과 판정기가 잰 숫자 벡터를 나란히 읽는다"""
+    alts = {x["key"]: x["alt"] for x in (ep.get("items") or [])}
+    h = [f'<p>{ep.get("vt_intro", "")}</p>']
+    for n, u in enumerate(p["vt"], 1):
+        h.append(f'<div class="mk vt"><h3>풀이 {n}. {E(u["title"])}</h3>')
+        if u.get("figs"):
+            h.append('<div class="vtfig">')
+            for kind, key, cap in u["figs"]:
+                src = f"../assets/img/{ep['slug']}/{key}.webp" if kind == "img" else f"../assets/{kind}/{key}"
+                h.append(f'<figure><img src="{E(src)}" alt="{E(alts.get(key, cap))}" loading="lazy"><figcaption>{E(cap)}</figcaption></figure>')
+            h.append('</div>')
+        if u.get("prompt"):
+            h.append(f'<p class="att">그림을 만든 프롬프트(발췌)</p><pre class="prompt">{E(u["prompt"])}</pre>')
+        if u.get("vec"):
+            h.append('<table class="small"><tr><th>얼굴</th><th>밝기</th><th>붉은기</th><th>노란기</th><th>판정</th></tr>' + "".join(
+                f'<tr><td>{E(a)}</td>' + "".join('<td>' + f'{v:.3f}'.replace('-0.000', '0.000') + '</td>' for v in f) + f'<td>{E(j)}</td></tr>' for a, f, j in u["vec"]) + '</table>')
+        if u.get("words"):
+            h.append('<table class="small"><tr><th>프롬프트 낱말</th><th>숫자 벡터에서는</th><th>구분</th></tr>' + "".join(
+                f'<tr><td><code>{E(w)}</code></td><td>{E(t)}</td><td><span class="{VT_TAG[k][1]}">{VT_TAG[k][0]}</span></td></tr>' for w, t, k in u["words"]) + '</table>')
+        h.append('<p><b>풀이</b></p><ul>' + "".join(f'<li>{E(x)}</li>' for x in u["read"]) + '</ul>')
+        h.append(f'<p class="result"><b>생성편에서 이어서</b> — {E(u["gen"])}</p></div>')
+    return "".join(h)
+
+
 def make_section(ep, i):
     items = ep.get("items") or []
     A = {x["key"]: x for x in items}
@@ -216,7 +244,10 @@ def part_page(ep, i, p):
     elif p.get("illust"):
         parts.append('<h2 id="illust">개념 일러스트</h2>' + "".join(img_slot(f"il{i}_{k}", t, "개념 일러스트") for k, t in enumerate(p.get("illust", []), 1)))
     parts.append(f'<h2 id="practice">실습 코드</h2><p><a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb">Colab에서 노트북 열기</a> · <a href="https://github.com/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{i}.ipynb"><code>practice/{ep["slug"]}_p{i}.ipynb</code></a> · 도구 <code>practice/scripts/</code> — {E(p.get("code", ""))}</p>')
-    parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
+    if p.get("vt"):
+        parts.append('<h2 id="make">글과 숫자로 풀어 보기 — 판정을 프롬프트로 읽기</h2>' + vt_section(ep, i, p))
+    else:
+        parts.append('<h2 id="make">프롬프트로 직접 만들어 보기</h2>' + make_section(ep, i))
     placed = {key for pp in ep["parts"] for st in (pp.get("steps_rich") or []) for key, _ in (st.get("examples") or [])}
     gal = [x for x in (ep.get("items") or []) if x["use"] in ("참고 갤러리", "갤러리 다시 그리기") and x["part"] == i and x["key"] not in placed]
     if placed and not gal:
@@ -258,14 +289,15 @@ def index_page(ep):
                  + (f'<p class="small">{E(ep["reading"])}</p>' if ep.get("reading") else "") + "</div>")
     if ep.get("sources_ep"):
         h.append('<h2>이론적 배경과 적용 대상</h2><table><tr><th>구분</th><th>콘텐츠</th><th>이 편에서 다루는 내용</th></tr>' + "".join(f'<tr><td>{E(a)}</td><td><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></td><td>{E(c)}</td></tr>' for a, t, u, c in ep["sources_ep"]) + "</table>")
-    h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
+    if ep.get("premise"):
+        h.append('<h2>이론 전제 0절</h2><div class="prem">' + "".join(f"<p>{x}</p>" for x in ep["premise"]) + "</div>")
     if ep.get("flow"):
         h.append('<h2>전체 흐름 — 1부부터 ' + str(len(ep["flow"])) + '부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
     h.append('<h2>부 목록</h2><div class="parts">' + "".join(f'<a href="p{i}.html"><b>{i}부 · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for i, p in enumerate(ep["parts"], 1)) + "</div>")
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
     fixed = [x for x in (ep.get("items") or []) if x["use"] == "개념 일러스트" and x["part"] == 0]
     if fixed:
-        h.append('<h2>고정 장면 — 편마다 같은 구도로</h2>' + "".join(img_slot(x["key"], x["alt"], "고정 장면") for x in fixed))
+        h.append('<h2>연구실 사람들과 공간</h2>' + "".join(img_slot(x["key"], x["alt"], "고정 장면") for x in fixed))
     h.append('<h2>실습 노트북</h2><p>부마다 Colab 노트북이 있습니다: ' + " · ".join(f'<a href="https://colab.research.google.com/github/adminmrobo/{ep["repo"]}/blob/main/practice/{ep["slug"]}_p{k}.ipynb">{k}부</a>' for k in range(1, len(ep["parts"]) + 1)) + '</p>')
     h.append(f'<h2>짝 편</h2><p>{ep["pair_note"]}</p>')
     h.append(f'</main><footer><div class="wrap">{ep["footer"]}</div></footer></body></html>')

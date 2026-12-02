@@ -271,7 +271,7 @@ def part_page(ep, i, p):
     if gal is None:
         pass
     elif gal:
-        parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p><div class="gal">'
+        parts.append('<h2 id="gallery">참고 갤러리</h2><p>참고 그림의 구도·포즈·화풍만 가져와 연구실 인물로 다시 그린 그림과, 연구실 그림을 다른 화풍으로 다시 그린 그림입니다. 참고 그림 원본은 싣지 않습니다.</p>' + (f'<p class="small">{ep["gallery_note"]}</p>' if ep.get("gallery_note") else "") + '<div class="gal">'
                      + "".join(img_slot(x["key"], x["alt"], x["use"]) for x in gal) + "</div>")
     else:
         parts.append('<h2 id="gallery">참고 갤러리</h2><p class="todo">참고 그림의 구도·포즈·화풍을 연구실 인물로 다시 그린 그림이 들어갑니다(1차 그림 뒤).</p>')

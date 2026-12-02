@@ -1,0 +1,693 @@
+[
+{
+"key": "cover_index",
+"part": 0,
+"use": "표지",
+"alt": "특별편 3 표지 — 게임 타이틀 화면처럼 선 하루·시아·모아, 뒤에 빌런 초파리와 메카 주판봇",
+"chars": [
+"haru",
+"sia",
+"moa",
+"doctor",
+"fly",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p1",
+"part": 1,
+"use": "표지",
+"alt": "1부 표지 — T자로 팔을 벌린 하루와 옆에서 줄자를 대는 박사",
+"chars": [
+"haru",
+"doctor"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p2",
+"part": 2,
+"use": "표지",
+"alt": "2부 표지 — 옷 부품이 하나씩 떠올라 모아에게 입혀진다",
+"chars": [
+"moa",
+"sia"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p3",
+"part": 3,
+"use": "표지",
+"alt": "3부 표지 — 시아의 먹선 이펙트가 입자로 흩어지는 순간",
+"chars": [
+"sia",
+"fly"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p4",
+"part": 4,
+"use": "표지",
+"alt": "4부 표지 — 멀어질수록 단순해지는 세 하루(가까이·중간·멀리)",
+"chars": [
+"haru",
+"bot"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "cover_p5",
+"part": 5,
+"use": "표지",
+"alt": "5부 표지 — 빌런 초파리와 메카 주판봇, 마을 입구의 NPC 셋",
+"chars": [
+"fly",
+"bot",
+"judges"
+],
+"style": "pixel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_1front",
+"part": 1,
+"use": "T포즈",
+"alt": "하루 — T포즈 정면(와이어프레임을 옅게 겹침)",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_2turn",
+"part": 1,
+"use": "T포즈",
+"alt": "하루 — T포즈 앞·옆·뒤",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_3outfit",
+"part": 2,
+"use": "모듈러 의상",
+"alt": "하루 — 의상 부품 분리(옷·겉옷·소매·신발·장신구)",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_4pbr",
+"part": 2,
+"use": "PBR 텍스처",
+"alt": "하루 — 텍스처 맵 다섯 장(색·요철·거칠기·금속·발광)",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_5anim",
+"part": 3,
+"use": "애니메이션",
+"alt": "하루 — 애니메이션 상태 여섯 컷(대기·걷기·달리기·기술·상호작용·표정)",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_6vfx",
+"part": 3,
+"use": "VFX",
+"alt": "하루 — 기술 이펙트 '쌍둥이 번 회오리' 세 단계와 아이콘",
+"chars": [],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_7lod",
+"part": 4,
+"use": "LOD",
+"alt": "하루 — 가까이·중간·멀리 세 단계 모델(LOD)",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_8uv",
+"part": 4,
+"use": "UV",
+"alt": "하루 — 펼친 텍스처 지도(UV 배치)",
+"chars": [
+"haru"
+],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_haru_9final",
+"part": 5,
+"use": "최종 시트",
+"alt": "하루 — 최종 프레젠테이션 시트",
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_1front",
+"part": 1,
+"use": "T포즈",
+"alt": "시아 — T포즈 정면(와이어프레임을 옅게 겹침)",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_2turn",
+"part": 1,
+"use": "T포즈",
+"alt": "시아 — T포즈 앞·옆·뒤",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_3outfit",
+"part": 2,
+"use": "모듈러 의상",
+"alt": "시아 — 의상 부품 분리(옷·겉옷·소매·신발·장신구)",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_4pbr",
+"part": 2,
+"use": "PBR 텍스처",
+"alt": "시아 — 텍스처 맵 다섯 장(색·요철·거칠기·금속·발광)",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_5anim",
+"part": 3,
+"use": "애니메이션",
+"alt": "시아 — 애니메이션 상태 여섯 컷(대기·걷기·달리기·기술·상호작용·표정)",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_6vfx",
+"part": 3,
+"use": "VFX",
+"alt": "시아 — 기술 이펙트 '먹선 일격' 세 단계와 아이콘",
+"chars": [],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_7lod",
+"part": 4,
+"use": "LOD",
+"alt": "시아 — 가까이·중간·멀리 세 단계 모델(LOD)",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_8uv",
+"part": 4,
+"use": "UV",
+"alt": "시아 — 펼친 텍스처 지도(UV 배치)",
+"chars": [
+"sia"
+],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_sia_9final",
+"part": 5,
+"use": "최종 시트",
+"alt": "시아 — 최종 프레젠테이션 시트",
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_1front",
+"part": 1,
+"use": "T포즈",
+"alt": "모아 — T포즈 정면(와이어프레임을 옅게 겹침)",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_2turn",
+"part": 1,
+"use": "T포즈",
+"alt": "모아 — T포즈 앞·옆·뒤",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_3outfit",
+"part": 2,
+"use": "모듈러 의상",
+"alt": "모아 — 의상 부품 분리(옷·겉옷·소매·신발·장신구)",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_4pbr",
+"part": 2,
+"use": "PBR 텍스처",
+"alt": "모아 — 텍스처 맵 다섯 장(색·요철·거칠기·금속·발광)",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_5anim",
+"part": 3,
+"use": "애니메이션",
+"alt": "모아 — 애니메이션 상태 여섯 컷(대기·걷기·달리기·기술·상호작용·표정)",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_6vfx",
+"part": 3,
+"use": "VFX",
+"alt": "모아 — 기술 이펙트 '리본 폭풍' 세 단계와 아이콘",
+"chars": [],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_7lod",
+"part": 4,
+"use": "LOD",
+"alt": "모아 — 가까이·중간·멀리 세 단계 모델(LOD)",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_8uv",
+"part": 4,
+"use": "UV",
+"alt": "모아 — 펼친 텍스처 지도(UV 배치)",
+"chars": [
+"moa"
+],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "p_moa_9final",
+"part": 5,
+"use": "최종 시트",
+"alt": "모아 — 최종 프레젠테이션 시트",
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_1front",
+"part": 1,
+"use": "T포즈",
+"alt": "초파리(빌런) — T포즈 정면(와이어프레임을 옅게 겹침)",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_2turn",
+"part": 1,
+"use": "T포즈",
+"alt": "초파리(빌런) — T포즈 앞·옆·뒤",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_3outfit",
+"part": 2,
+"use": "모듈러 의상",
+"alt": "초파리(빌런) — 의상 부품 분리(옷·겉옷·소매·신발·장신구)",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_4pbr",
+"part": 2,
+"use": "PBR 텍스처",
+"alt": "초파리(빌런) — 텍스처 맵 다섯 장(색·요철·거칠기·금속·발광)",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_5anim",
+"part": 3,
+"use": "애니메이션",
+"alt": "초파리(빌런) — 애니메이션 상태 여섯 컷(대기·걷기·달리기·기술·상호작용·표정)",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_6vfx",
+"part": 3,
+"use": "VFX",
+"alt": "초파리(빌런) — 기술 이펙트 '겹눈 스캐너 · 케이블 폭주' 세 단계와 아이콘",
+"chars": [],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_7lod",
+"part": 4,
+"use": "LOD",
+"alt": "초파리(빌런) — 가까이·중간·멀리 세 단계 모델(LOD)",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_8uv",
+"part": 4,
+"use": "UV",
+"alt": "초파리(빌런) — 펼친 텍스처 지도(UV 배치)",
+"chars": [
+"fly"
+],
+"style": "flat",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_fly_9final",
+"part": 5,
+"use": "최종 시트",
+"alt": "초파리(빌런) — 최종 프레젠테이션 시트",
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "v_bot_mech",
+"part": 5,
+"use": "빌런 메카",
+"alt": "주판봇 — 초파리가 조종하는 보스 메카(제안)",
+"chars": [
+"bot",
+"fly"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x1_1turn",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X1(분홍 리본) — 앞·옆·뒤",
+"chars": [
+"judges"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x1_2scene",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X1(분홍 리본) — 게임 속 역할 장면",
+"chars": [
+"judges",
+"haru"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x2_1turn",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X2(베레모·안경) — 앞·옆·뒤",
+"chars": [
+"judges"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x2_2scene",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X2(베레모·안경) — 게임 속 역할 장면",
+"chars": [
+"judges",
+"haru"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x3_1turn",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X3(고양이 귀) — 앞·옆·뒤",
+"chars": [
+"judges"
+],
+"style": "game_asset",
+"b_of": null,
+"attach": []
+},
+{
+"key": "n_x3_2scene",
+"part": 5,
+"use": "NPC",
+"alt": "NPC X3(고양이 귀) — 게임 속 역할 장면",
+"chars": [
+"judges",
+"haru"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s1_1",
+"part": 1,
+"use": "본문",
+"alt": "박사가 설정 시트와 게임 모델의 차이를 칠판에 나란히 붙인다",
+"chars": [
+"doctor",
+"haru"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_1",
+"part": 2,
+"use": "본문",
+"alt": "모아가 '겉옷만 따로 흔들리게' 하려고 겉옷 부품을 떼어 든다",
+"chars": [
+"moa",
+"fly"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s2_2",
+"part": 2,
+"use": "본문",
+"alt": "시아가 다섯 장의 텍스처 맵을 투명 필름처럼 겹쳐 본다",
+"chars": [
+"sia",
+"doctor"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s3_1",
+"part": 3,
+"use": "본문",
+"alt": "하루의 기술 연습 — 입자 개수 다이얼을 올리자 회오리가 풍성해진다",
+"chars": [
+"haru",
+"bot"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s4_1",
+"part": 4,
+"use": "본문",
+"alt": "주판봇이 멀리 있는 캐릭터까지 고해상도로 그리려다 과열된다",
+"chars": [
+"bot",
+"fly"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "s5_1",
+"part": 5,
+"use": "본문",
+"alt": "보스전 직전 — 마을 NPC 셋이 플레이어 셋에게 길을 알려 준다",
+"chars": [
+"haru",
+"sia",
+"moa",
+"judges"
+],
+"style": "warm",
+"b_of": null,
+"attach": []
+},
+{
+"key": "ko_1",
+"part": 5,
+"use": "필살기",
+"alt": "보스전 — 세 사람의 합체 필살기에 빌런 초파리와 메카 주판봇이 KO",
+"chars": [
+"haru",
+"sia",
+"moa",
+"fly",
+"bot"
+],
+"style": "cel",
+"b_of": null,
+"attach": []
+}
+]

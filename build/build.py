@@ -9,12 +9,15 @@ from content_g3 import EP as G3
 from content_g4 import EP as G4
 from content_g5 import EP as G5
 from content_g6 import EP as G6
+from content_g7 import EP as G7
+from content_g8 import EP as G8
 NOTE = '갤러리 그림은 모두 <a href="../index.html#limit">리미터</a> 안쪽입니다. 더 과감한 그림은 만들지 않습니다.'
-for ep in [G0, G1, G2, G3, G4, G5, G6]:
+for ep in [G0, G1, G2, G3, G4, G5, G6, G7, G8]:
     ep["gallery_note"] = NOTE
     build(ep, ROOT)
 rows = [("0", "RULE BASE — 규칙으로 조립해 그리기", "00_rule/"), ("1", "비지도·자기지도 — 얼굴 엔진으로 그리기", "01_unsupervised/"), ("2", "지도학습 — 이름표로 그리기, 노이즈에서 그림으로", "02_supervised/"),
-        ("3", "강화학습 — 고쳐 그리기", "03_reinforcement/"), ("4", "에이전트 — 제작 에이전트", "04_agent/"), ("5", "자기 개선 — 자기 그림만 되먹이면", "05_self_improve/"), ("특별 1", "그리기 전에 멈출 곳 — 실사풍 · 로고 · 글자 · 리미터", "06_limit/")]
+        ("3", "강화학습 — 고쳐 그리기", "03_reinforcement/"), ("4", "에이전트 — 제작 에이전트", "04_agent/"), ("5", "자기 개선 — 자기 그림만 되먹이면", "05_self_improve/"), ("특별 1", "그리기 전에 멈출 곳 — 실사풍 · 로고 · 글자 · 리미터", "06_limit/"),
+        ("특별 2", "3D 프린터로 2등신 피규어 — 3면도에서 완성까지", "07_figure/"), ("특별 3", "연구실 히어로즈 — 게임 캐릭터 에셋과 이펙트", "08_game/")]
 _tc = os.path.join(ROOT, "assets", "img", "g1", "cover_track.webp")
 TRACK_COVER = ('<div class="cover" style="padding:0;border:0"><img src="assets/img/g1/cover_track.webp" alt="트랙 표지 · 16비트 RPG 픽셀아트"></div>'
                if os.path.exists(_tc) else '<div class="cover">트랙 표지 준비 중</div>')

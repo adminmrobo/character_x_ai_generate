@@ -49,7 +49,7 @@ def quiz_html(q, qid):
 
 
 def rich_step(i, k, s, scene_attr="data-step", alts=None):
-    # 짜임: 이어서·배울 것 → 대화(질문) → 왜 → 이론·적용 → 수식 → 실험 → 하루의 결과 보고 → 풀이 → 그림 → 접기(비유·현장) → AI 결과 → 접기(주의) → 퀴즈
+    # 짜임(기본 길): 이어서·배울 것 → 대화(질문) → 쉽게 말하면 → 실험 → 하루의 결과 보고 → 결과 풀이 → 그림 → 그림으로 보는 예 → 더 깊이(왜·이론과 적용·수식·일상과 현장·AI 결과·주의, 접음) → 퀴즈
     h = [f'<div class="step rich" id="s{k}"><h3>{i}-{k}. {E(s["title"])}</h3><p class="sub">{E(s["sub"])}</p>']
     lead = ""
     if s.get("bridge"):
@@ -65,21 +65,30 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
     if dl:
         h.append(talk(dl))
     w = s["why"]
-    h.append('<div class="box why"><h4>왜 이렇게 하나</h4>'
+    deep = []                                              # '더 깊이'에 넣을 것: 왜 · 이론과 적용 · 수식 · 일상과 현장 · AI 결과 · 주의
+    deep.append('<div class="box why"><h4>왜 이렇게 하나</h4>'
              f'<p><b>무엇이 문제인가</b> — {E(w["problem"])}</p><p><b>그냥 하면 막히는 곳</b> — {E(w["stuck"])}</p>'
-             f'<p><b>이렇게 푼다</b> — {E(w["solve"])}</p><p class="easy"><b>쉽게 말하면</b> {E(w["easy"])}</p></div>')
+             f'<p><b>이렇게 푼다</b> — {E(w["solve"])}</p></div>')
     if s.get("theory") or s.get("apply"):
         def tb(kind, d):
             return (f'<div class="box {kind}"><h4>{"이론 — rule base에서 agent까지" if kind == "th" else "적용 — AI는 이미지를 어떻게 구분할까?"}</h4>'
                     f'<p class="src"><a href="{E(d["url"])}" target="_blank" rel="noopener">{E(d["src"])}</a></p>' + "".join(f"<p>{E(x)}</p>" for x in d["text"]) + "</div>")
-        h.append('<div class="grid2 ta">' + (tb("th", s["theory"]) if s.get("theory") else "") + (tb("ap", s["apply"]) if s.get("apply") else "") + "</div>")
+        deep.append('<div class="grid2 ta">' + (tb("th", s["theory"]) if s.get("theory") else "") + (tb("ap", s["apply"]) if s.get("apply") else "") + "</div>")
     m = s.get("math")
     if m:
-        h.append('<div class="box math"><h4>수식 상자</h4>' + talk([("haru", m["q"], "e09")]) +
+        deep.append('<div class="box math"><h4>수식 상자</h4>' + talk([("haru", m["q"], "e09")]) +
                  f'<p><b>말로 하면</b> — {E(m["words"])}</p><p><b>숫자로 한 번 해 보기</b></p><ol class="nums">' + "".join(f"<li>{E(x)}</li>" for x in m["nums"]) + "</ol>"
                  f'<p class="formula">{E(m["formula"])}</p>'
                  f'<details class="fold"><summary>식 조각 풀이 · 학교 수학으로 보면</summary><p>{E(m["school"])}</p><table class="parts-t"><tr><th>식 조각</th><th>뜻</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td></tr>" for a, b in m["parts"]) + "</table></details>"
                  + talk([("haru", m["aside"], "e10")]) + "</div>")
+    if s.get("daily_ex"):
+        deep.append(f'<div class="box"><h4>일상으로 치면 · 그림·검수 현장에서는</h4><p><b>일상</b> — {E(s["daily_ex"])}</p><p><b>현장</b> — {E(s["field_ex"])}</p></div>')
+    if s.get("ai"):
+        deep.append(f'<div class="box ai"><h4>AI 결과, 그대로 써도 될까?</h4><p>{E(s["ai"]["q"])}</p><details><summary>답 보기</summary><p>{E(s["ai"]["a"])}</p></details></div>')
+    if s.get("caution"):
+        deep.append(f'<div class="box caution"><h4>주의할 점</h4><p>{E(s["caution"])}</p></div>')
+    if w.get("easy"):
+        h.append(f'<p class="easy"><b>쉽게 말하면</b> {E(w["easy"])}</p>')
     if s.get("diagram"):
         h.append('<div class="es">' + '<span class="arr">→</span>'.join(f'<div class="esb"><b>{E(a)}</b><small>{E(b)}</small><p>{E(c)}</p></div>' for a, b, c in s["diagram"]) + "</div>")
     if s.get("panel"):
@@ -88,6 +97,9 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
         h.append(talk(end))
     if s.get("interp"):
         h.append('<div class="box interp"><h4>결과 풀이</h4><ol>' + "".join(f"<li>{E(x)}</li>" for x in s["interp"]) + "</ol></div>")
+    ik = s.get("img", f"s{i}_{k}")
+    if ik is not False:
+        h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))
     if s.get("examples"):
         al = alts or {}
         h.append('<div class="exs"><h4>그림으로 보는 예 — 판정기로 직접 재 보기</h4><p class="small">그림마다 얼굴을 찾아(주황 테두리) 머리 자리의 밝기·붉은빛·노란빛을 재고, 1부의 규칙 세 줄로 판정한 결과입니다. 그림을 누르면 크게 열립니다.</p>'
@@ -95,15 +107,8 @@ def rich_step(i, k, s, scene_attr="data-step", alts=None):
                            f'<div class="exan"><div class="exmeas" data-gal="{E(key)}"></div><p>{E(n)}</p></div></div>' for key, n in s["examples"])
                  + (f'<div class="panel"><div class="ph"><b>실험 — {E(s["ex_panel"][1])}</b><small>{E(s["ex_panel"][2])}</small></div><div data-step="{E(s["ex_panel"][0])}"></div></div>' if s.get("ex_panel") else "")
                  + "</div>")
-    ik = s.get("img", f"s{i}_{k}")
-    if ik is not False:
-        h.append(img_slot(ik, (alts or {}).get(ik) or s.get("img_alt", s["title"])))
-    if s.get("daily_ex"):
-        h.append(f'<details class="fold"><summary>일상으로 치면 · 그림·검수 현장에서는</summary><p><b>일상</b> — {E(s["daily_ex"])}</p><p><b>현장</b> — {E(s["field_ex"])}</p></details>')
-    if s.get("ai"):
-        h.append(f'<div class="box ai"><h4>AI 결과, 그대로 써도 될까?</h4><p>{E(s["ai"]["q"])}</p><details><summary>답 보기</summary><p>{E(s["ai"]["a"])}</p></details></div>')
-    if s.get("caution"):
-        h.append(f'<details class="fold caution"><summary>주의할 점</summary><p>{E(s["caution"])}</p></details>')
+    names = ["왜 이렇게 하나"] + (["이론과 적용"] if (s.get("theory") or s.get("apply")) else []) + (["수식 상자"] if m else []) + (["일상과 현장"] if s.get("daily_ex") else []) + (["AI 결과 점검"] if s.get("ai") else []) + (["주의할 점"] if s.get("caution") else [])
+    h.append(f'<details class="deeper"><summary>더 깊이 — {" · ".join(names)}</summary>' + "".join(deep) + "</details>")
     h.append(quiz_html(s["quiz"], f"q{i}_{k}") + "</div>")
     return "".join(h)
 
@@ -212,13 +217,18 @@ def part_page(ep, i, p):
         parts.append(img_slot(p.get("cover") or f"cover_p{i}", f"{i}부 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
     parts.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span><span class="tag">{i}부</span>')
     parts.append(f'<h1>{E(p["title"])}</h1><p class="kicker">{E(p["sub"])}</p><p class="by">{AUTHOR}</p>')
+    if ep.get("wip"):
+        parts.append('<p class="todo">이 편은 아직 만드는 중입니다. 지도와 실험은 먼저 볼 수 있지만, 단계 본문은 채우는 중입니다. 완성된 편은 분류편 0입니다.</p>')
     parts.append('<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol>' + "".join(f"<li>{E(x)}</li>" for x in p["three"]) + "</ol></div>")
     if p.get("goals"):
         parts.append('<div class="goals"><h3>학습 목표 — 이 부를 마치면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(g)} <a href="#{a}" class="small">확인: {E(c)}</a></li>' for g, a, c in p["goals"]) + "</ol>"
-                     '<h3>학습 포인트 — 꼭 가져갈 낱말</h3><dl class="pts">' + "".join(f"<dt>{E(a)}</dt><dd>{E(b)}</dd>" for a, b in p.get("points", [])) + "</dl></div>")
+                     "</div>")
     if p.get("cast"):
         parts.append('<h2 id="cast">처음 만나는 사람들</h2><div class="cast">' + "".join(f'<div class="cm"><img src="../assets/chars/{w}_{e}.webp" alt="{E(n)}" width="64" height="64"><div><b style="color:{COLOR.get(w, "#1f3a5f")}">{E(n)}</b><p>{E(d)}</p></div></div>' for w, n, e, d in p["cast"]) + "</div>")
     parts.append(f'<h2 id="task">오늘의 과제</h2>{talk(p["talk"])}')
+    if p.get("pipe"):
+        pp = p["pipe"]
+        parts.append(f'<h2 id="pipe">{E(pp["title"])}</h2><p>{E(pp["lead"])}</p><div class="panel"><div class="ph"><b>{E(pp["panel_title"])}</b><small>{E(pp["note"])}</small></div><div data-step="{E(pp["id"])}"></div></div>')
     if p.get("recap"):
         rc = p["recap"]
         parts.append('<h2 id="recap">복습 — 지난 콘텐츠에서 배운 것</h2><p class="small">' + " · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a>' for t, u in rc.get("links", [])) + "</p>" + talk(rc["lines"]))
@@ -227,13 +237,12 @@ def part_page(ep, i, p):
         parts.append(f'<h2 id="map">지도로 먼저 보기</h2>' + (f'<p class="small">{E(p["map_lead"])}</p>' if p.get("map_lead") else "") + f'<p>{E(p["map_intro"])}</p>')
     parts.append(f'<div class="panel"><div class="ph"><b>3D 지도</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
     parts.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
-    if p.get("pipe"):
-        pp = p["pipe"]
-        parts.append(f'<h2 id="pipe">{E(pp["title"])}</h2><p>{E(pp["lead"])}</p><div class="panel"><div class="ph"><b>{E(pp["panel_title"])}</b><small>{E(pp["note"])}</small></div><div data-step="{E(pp["id"])}"></div></div>')
     if p.get("engine"):
         en = p["engine"]
         parts.append(f'<h2 id="engine">엔진실 — {E(en["title"])}</h2><p>{E(en["intro"])}</p>')
         parts.append(f'<div class="panel"><div class="ph"><b>{E(ep["engine_name"])}</b><small>{E(en["note"])}</small></div><div data-scene="{E(en["scene"])}"></div></div>')
+    if p.get("points"):
+        parts.append('<h2 id="words">이 부에서 만날 낱말</h2><dl class="pts">' + "".join(f"<dt>{E(a)}</dt><dd>{E(b)}</dd>" for a, b in p["points"]) + "</dl>")
     if p.get("steps_rich"):
         parts.append('<nav class="toc"><b>이 부의 단계</b> ' + " · ".join(f'<a href="#s{k}">{i}-{k}. {E(s["title"])}</a>' for k, s in enumerate(p["steps_rich"], 1)) + "</nav>")
         for k, s in enumerate(p["steps_rich"], 1):
@@ -288,6 +297,8 @@ def index_page(ep):
     h.append(img_slot("cover_index", "편 표지 · 16비트 RPG 픽셀아트", "표지").replace('class="ph-img"', 'class="ph-img cover"'))
     h.append(f'<span class="tag {ep["tagclass"]}">{E(ep["judge"])}</span>')
     h.append(f'<h1>{E(ep["title"])}</h1><p class="kicker">{E(ep["sub"])}</p><p class="by">{AUTHOR}</p>')
+    if ep.get("wip"):
+        h.append('<p class="todo">이 편은 아직 만드는 중입니다. 지도와 실험은 먼저 볼 수 있지만, 단계 본문은 채우는 중입니다. 완성된 편은 분류편 0입니다.</p>')
     h.append('<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol>' + "".join(f"<li>{E(x)}</li>" for x in ep["three"]) + "</ol></div>")
     if ep.get("goals_ep"):
         h.append('<div class="goals"><h3>이 편의 학습 목표 — 다 읽고 나면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(g)} <span class="small">({E(w)})</span></li>' for g, w in ep["goals_ep"]) + "</ol>"

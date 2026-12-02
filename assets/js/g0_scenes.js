@@ -70,7 +70,7 @@
     ['흑백 만화로 그린 하루', function () { return gray(RC.assemble(D.recipes.haru)); }, '화풍 규칙이 없어 색만 뺐더니 머리색 숫자가 사라졌다'],
     ['밤 조명 아래의 시아', function () { return RC.assemble(D.recipes.sia, 0.45); }, '조명 규칙이 없어 전체를 어둡게만 했다'],
     ['하루 머리에 모아의 머리띠와 리본', function () { var p = JSON.parse(JSON.stringify(D.recipes.haru)); p.headband = 1; p.ribbon = 1; return RC.assemble(p); }, '부품끼리 부딪친다: 번과 머리띠가 같은 자리에 놓인다'],
-    ['모자를 쓴 모아', function () { var px = RC.assemble(D.recipes.moa); for (var y = 0; y < 9; y++) for (var x = 4; x < 36; x++) { var k = (y * 40 + x) * 3; px[k] = 0.35; px[k + 1] = 0.3; px[k + 2] = 0.28; } return px; }, '모자 부품을 머리 위에 덮어 붙였다 — 머리 영역이 모자색이 된다'],
+    ['모자를 쓴 모아', function () { var px = RC.assemble(D.recipes.moa); for (var y = 0; y < 9; y++) for (var x = 4; x < 36; x++) { var k = (y * 40 + x) * 3; px[k] = 0.35; px[k + 1] = 0.3; px[k + 2] = 0.28; } return px; }, '모자 부품을 머리 위에 덮어 붙였다 — 머리 자리가 모자색이 된다'],
     ['옆모습 시아', null, '옆모습 틀(부품 자리)이 없어 조립할 수 없다']];
   S.g0_outside = function (host) {
     var g = scaffold(host, '규칙에 없는 요청을 억지로 조립하면 상자 밖이나 엉뚱한 상자로 떨어진다'), k = 0;
@@ -121,7 +121,7 @@
     rng(C.ctl, '규칙 하나가 정하는 부품 수', 1, 5, 1, 5, function (x) { sfix = x; tC = true; drawC(); }); drawC();
     /* 4. 예외 진단 데스크 */
     var E = board('4. 예외 진단 데스크', '어색하게 조립된 얼굴 다섯 장 — 원인 고르기', 'blue'), gE = el('div', null, 'grid'), ans = {};
-    var OPT = [['', '고르세요'], ['0', '화풍 규칙이 없어 색만 뺐다'], ['1', '조명 규칙이 없어 어둡게만 했다'], ['2', '부품끼리 같은 자리에서 부딪친다'], ['3', '덮어 붙인 부품이 머리 영역을 가렸다'], ['4', '부품 자리(틀)가 없어 조립할 수 없다']];
+    var OPT = [['', '고르세요'], ['0', '화풍 규칙이 없어 색만 뺐다'], ['1', '조명 규칙이 없어 어둡게만 했다'], ['2', '부품끼리 같은 자리에서 부딪친다'], ['3', '덮어 붙인 부품이 머리 자리를 가렸다'], ['4', '부품 자리(틀)가 없어 조립할 수 없다']];
     var ORDER = [2, 0, 4, 1, 3];
     function drawE() { var ok = ORDER.filter(function (k, i) { return ans[i] === String(k); }).length; E.out.innerHTML = '맞힌 원인 <b>' + ok + '</b>/5'; pass('d', ok === 5, E.out, '기준: 5/5'); }
     ORDER.forEach(function (k, i) { var r = REQ[k], f = el('figure'); if (r[1]) f.appendChild(RC.toCanvas(r[1](), 72)); else f.appendChild(el('div', '조립 불가', 'ph-img'));

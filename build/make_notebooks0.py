@@ -13,7 +13,7 @@ def nb(cells):
         out.append(c)
     return {"cells": out, "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}, "language_info": {"name": "python"}}, "nbformat": 4, "nbformat_minor": 5}
 def setup(repo): return ("code", f'''
-# 0. 준비 — 저장소를 내려받고 연구실 얼굴 537장의 머리 영역 색을 잽니다(CPU, 1분 안쪽).
+# 0. 준비 — 저장소를 내려받고 연구실 얼굴 537장의 머리 자리 색을 잽니다(CPU, 1분 안쪽).
 import os, sys, subprocess
 if not os.path.exists("cx"):
     subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/adminmrobo/{repo}.git", "cx"], check=True)
@@ -59,7 +59,7 @@ print("규칙 100개로 1,024가지 중", round(100 / 1024 * 100, 1), "%")
 for wide in (0, 0.02, 0.05, 0.1):
     rules = [(n_, [(i, lo - wide if lo > -0.99 else lo, hi + wide if hi < 0.99 else hi) for i, lo, hi in c]) for n_, c in R.DEFAULT_RULES]
     report(rules, f"넓히기 {wide}")
-'''), ("md", "## 처음 보는 화풍 — 내 그림으로 재 보기\n얼굴만 정면으로 잘라 40×40으로 줄인 그림이어야 머리 영역이 맞습니다. 위치가 어긋나면 배경이 섞여 틀립니다(연습장 4번)."), ("code", '''
+'''), ("md", "## 처음 보는 화풍 — 내 그림으로 재 보기\n얼굴만 정면으로 잘라 40×40으로 줄인 그림이어야 머리 자리가 맞습니다. 위치가 어긋나면 배경이 섞여 틀립니다(연습장 4번)."), ("code", '''
 from PIL import Image
 MY = ""   # 내 얼굴 그림 파일 경로
 if MY:

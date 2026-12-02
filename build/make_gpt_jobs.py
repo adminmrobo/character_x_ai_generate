@@ -58,6 +58,9 @@ def make(ep, redo=False):
     else:
         done = {f[:-5] for f in os.listdir(os.path.join(ROOT, "assets", "img", ep))} if os.path.isdir(os.path.join(ROOT, "assets", "img", ep)) else set()
     jobs = L.gpt_jobs(P, done)
+    mod = importlib.import_module(f"requests_{ep}")
+    if hasattr(mod, "patch_jobs"):
+        jobs = mod.patch_jobs(jobs)
     for j in jobs:
         if redo:
             j["prompt_soft"] = j["prompt_soft"] + "\n" + REDO_LINE

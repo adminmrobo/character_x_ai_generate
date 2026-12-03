@@ -276,11 +276,37 @@ def gal_lead():
             f'<p><button type="button" class="gsteps-toggle">완성 그림만 보기</button></p></div>')
 
 
+GRL_TITLE = "붓질 두 번, 어디부터 고칠까"
+
+
+def gal_rl():
+    """강화학습 편: 갤러리 그림으로 직접 돌리는 작은 Q-러닝 모델(assets/js/gal_rl.js)"""
+    lab = GSTEP_LEAD.get(IMG.get("ep") or "", ("보상", ""))[0]
+    return (f'<div class="panel" id="grl" data-score="{E(lab)}"><div class="ph"><b>작은 강화학습 모델 — {E(GRL_TITLE)}</b><small>갤러리 그림으로 직접 돌리는 Q-러닝</small></div>'
+            '<p>위 줄에서는 단계를 사람이 정했습니다. 여기서는 <b>에이전트</b>가 직접 고릅니다. 시작은 인물 자리가 노이즈로 덮인 그림(둘째 장)이고, 붓질은 <b>두 번</b>뿐입니다.</p>'
+            '<ul><li><b>상태</b> — 지금까지 고친 자리</li><li><b>행동</b> — 얼굴 · 몸 · 배경 · 윤곽 가운데 한 곳을 원본으로 되돌리기(이미 고친 곳을 또 고르면 아무것도 바뀌지 않음)</li>'
+            f'<li><b>{E(lab)}</b> — 닮음 지수가 오른 만큼</li><li><b>Q표</b> — 상태마다 행동이 얼마나 좋은지 적어 두는 표. 에이전트는 정답을 모른 채 이 표만 보고 고르고, <b>탐험 비율</b>만큼은 일부러 아무 곳이나 골라 봅니다</li></ul>'
+            '<div class="mathbox small"><b>Q표를 고치는 식</b> — 새 Q = 옛 Q + 0.3 × (보상 + 다음 상태에서 가장 큰 Q − 옛 Q)<br>'
+            '숫자로 한 번 해 보기: 옛 Q가 0, 얼굴을 고쳐 받은 보상이 0.12, 다음 상태에서 가장 큰 Q가 0.05라면<br>'
+            '0.12 + 0.05 − 0 = 0.17 → 0.3 × 0.17 = 0.051 → 새 Q = 0 + 0.051 = 0.051. 0.3은 한 번에 얼마나 고칠지 정하는 학습률(예시값)입니다.</div>'
+            '<p><label>그림 고르기 <select class="grl-pick"></select></label></p>'
+            '<p><button type="button" class="grl-1">한 판</button> <button type="button" class="grl-50">50판 더</button> <button type="button" class="grl-reset">처음부터</button> '
+            '<label class="small">탐험 비율 <input type="range" class="grl-eps" min="0" max="0.6" step="0.05" value="0.2"> <span class="grl-eps-v">0.20</span></label></p>'
+            '<div class="grl-pics"><figure><canvas class="grl-start"></canvas><figcaption>시작 상태(인물 자리 노이즈)</figcaption></figure>'
+            '<figure><canvas class="grl-now"></canvas><figcaption class="grl-cap-now"></figcaption></figure>'
+            '<figure><canvas class="grl-best"></canvas><figcaption class="grl-cap-best"></figcaption></figure></div>'
+            '<div class="grl-q"></div><svg class="grl-curve" viewBox="0 0 520 150" role="img" aria-label="판마다의 보상 합(최근 10판 평균)과 정답선"></svg>'
+            '<p class="out"></p>'
+            '<p class="small"><b>주의할 점</b> — 정답선은 비교를 위해 붓질 두 번의 모든 조합을 다 해 본 값이고, 에이전트에게는 보여 주지 않습니다. 실제 강화학습에서는 조합이 너무 많아 이렇게 다 해 볼 수 없어서 탐험과 Q표가 필요합니다. '
+            '얼굴·몸·배경 자리는 얼굴 찾기와 윤곽으로 어림한 것이고, 학습률 0.3과 붓질 두 번은 예시값입니다.</p></div>'
+            '<script src="../assets/js/gal_rl.js" defer></script>')
+
+
 def gal_grouped(xs):
     """참고 갤러리를 분류별로 묶어 보인다 — 그림마다 기준 하나에서 완성까지 다섯 단계로 펼친다(assets/js/gal_steps.js)"""
     import json
     lab = GSTEP_LEAD.get(IMG.get("ep") or "", ("닮음 점수", ""))[0]
-    h = [gal_lead()]
+    h = [gal_lead()] + ([gal_rl()] if (IMG.get("ep") or "")[1:] == "3" else [])
     for n, _ in GCAT:
         g = [x for x in xs if gcat(x) == n]
         if g:

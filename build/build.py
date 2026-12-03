@@ -94,6 +94,6 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))
 print("built")
 # 빌드가 지운 지식 색인과 외국어판 언어 고르기를 다시 덧붙인다(ahnboat_translations가 덧붙인 것)
 import subprocess as _sp
-for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"]):
+for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"], ["build/make_gsteps_review.py"]):
     if os.path.exists(os.path.join(ROOT, _cmd[0])):
         _r = _sp.run([sys.executable, os.path.join(ROOT, _cmd[0])] + _cmd[1:], capture_output=True, text=True); print(_r.stdout.strip()[-120:])

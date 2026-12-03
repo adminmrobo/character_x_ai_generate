@@ -123,3 +123,8 @@ h3.gcat{margin:1.2em 0 .4em;font-size:1.02em;color:#2b4a8b}h3.gcat small{color:#
 nav.top .pgrp{display:inline-flex;gap:2px;border:1px solid var(--line);border-radius:8px;padding:0 2px;margin:0 2px}nav.top .pgrp.on{border-color:#7a3fd6}
 .pgroup{margin:8px 0 14px}.pgroup h3{margin:6px 0;font-size:1.05rem;color:#7a3fd6}
 nav.top .pgrp{gap:6px;align-items:center;padding:0 6px}nav.top .pgrp i{font-style:normal;font-weight:700;color:#7a3fd6;font-size:.85em}
+.jwrap{overflow-x:auto;margin:8px 0}.journey{min-width:720px;width:100%;height:auto;font-family:inherit}
+.journey .jt{font-size:13px;font-weight:700;fill:#3d3d52}.journey .jb{font-size:14px;font-weight:700;fill:#8a8fa3}.journey .jb.on{fill:#fff}
+.journey .js{font-size:11px;fill:#6b6f80}.journey .je{font-size:10.5px;fill:#9aa0b3}.journey .joff{fill:#f4f5f9;stroke:#d9dce6}.journey .jon{fill:#7a3fd6;stroke:#5b2aa8}
+.journey rect.jon + text + text,.journey rect.jon + text + text + text{fill:#efe6ff}
+.osec{border-top:3px solid #efe6ff;margin-top:28px;padding-top:4px}.box.lived{border-left:4px solid #0b7a86;background:#f2fbfc}.box.lived .grid2 figure{margin:0}

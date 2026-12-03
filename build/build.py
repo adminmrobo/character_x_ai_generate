@@ -23,6 +23,13 @@ for ep in [G0, G1, G2, G3, G4, G5]:            # 부마다 학습 목표 · 낱�
             p["goals"] = [(g, a, c) for g, a, c in b["goals"]]
             p["points"] = b["words"]; p["quiz"] = b["quiz"]
             p["body"] = {k: (v[0], v[1], v[2] if len(v) > 2 else None) for k, v in b["body"].items()}
+from big_builder import build_big
+import big_g01, big_g23, big_g45
+BIGS = {**big_g01.BIG, **big_g23.BIG, **big_g45.BIG}
+EPXS = {**big_g01.EPX, **big_g23.EPX, **big_g45.EPX}
+import big_builder
+for _s, _b in BIGS.items():
+    big_builder.ALL[int(_s[1:])] = big_builder.labmap(None, _b)
 # 필살기 애니메이션 — 모션 라이브러리 공식 프레임(fruitfly-lab-expressions/motions.html)
 FIN = {6: {1: "A5", 2: "S5", 3: "M5", 4: "A6,S6,M6", 5: "A10,S7,M7"}, 7: {1: "M6", 4: "A6,S5"}, 8: {5: "A5,S5,M5"}}
 for _ep, _n in ((G6, 6), (G7, 7), (G8, 8)):
@@ -32,6 +39,8 @@ for ep in [G0, G1, G2, G3, G4, G5, G6, G7, G8]:
     ep["gallery_note"] = NOTE
     ep["gallery_cats"] = ep["fill_empty"] = ep["slug"] in ("g0", "g1", "g2", "g3", "g4", "g5")
     build(ep, ROOT)
+    if ep["slug"] in BIGS:                                  # 생성편 0~5: 큰 부 2개로 다시 엮는다
+        build_big(ep, ROOT, BIGS[ep["slug"]], EPXS[ep["slug"]])
 rows = [("0", "RULE BASE — 규칙으로 조립해 그리기", "00_rule/"), ("1", "비지도·자기지도 — 얼굴 엔진으로 그리기", "01_unsupervised/"), ("2", "지도학습 — 이름표로 그리기, 노이즈에서 그림으로", "02_supervised/"),
         ("3", "강화학습 — 고쳐 그리기", "03_reinforcement/"), ("4", "에이전트 — 제작 에이전트", "04_agent/"), ("5", "자기 개선 — 자기 그림만 되먹이면", "05_self_improve/"), ("특별 1", "그리기 전에 멈출 곳 — 실사풍 · 로고 · 글자 · 리미터", "06_limit/"),
         ("특별 2", "3D 프린터로 2등신 피규어 — 3면도에서 완성까지", "07_figure/"), ("특별 3", "연구실 히어로즈 — 게임 캐릭터 에셋과 이펙트", "08_game/")]
@@ -67,8 +76,10 @@ h = [head("생성편 · 그리는 손 — 캐릭터 × 인공지능", 0, []), '<
      '<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol><li>생성편은 AI가 캐릭터 그림을 <b>만드는</b> 방법을, 사람이 쓴 규칙(0편)에서 스스로 고치는 엔진(5편)까지 AI가 실제로 배우는 순서대로 따라갑니다.</li>'
      '<li>편마다 페이지 안에서 작은 엔진을 직접 돌려 숫자로 확인하고, 같은 원리가 큰 그림 도구(GPT 이미지 등) 안에서 어떻게 쓰이는지 실제 그림으로 봅니다.</li>'
      '<li>분류편(그림을 가르는 눈)과 짝을 이룹니다. 같은 번호를 분류 → 생성 순서로 번갈아 읽으면 가장 쉽습니다. 특별편 셋은 본편 뒤에 읽습니다.</li></ol></div>',
-     '<h2>읽는 순서</h2><p>분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5 → 특별 1(멈출 곳) → 특별 2(피규어) → 특별 3(게임 에셋). 한 부는 20~30분이면 읽고 실험까지 할 수 있습니다. '
+     '<h2>읽는 순서</h2><p>분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5 → 특별 1(멈출 곳) → 특별 2(피규어) → 특별 3(게임 에셋). 생성편 0~5는 편마다 두 부로 되어 있고, 한 부는 40~60분이면 읽고 실험까지 할 수 있습니다. 부마다 <b>원리 → 실제 도구 안에서 → 실제로 겪은 일 → 해 보기</b> 순서이고, 맨 위의 <b>프롬프트 한 줄의 여행</b> 그림이 그 부가 큰 그림 도구의 어디를 다루는지 보여 줍니다. '
      '<a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a> · <a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편</a></p>',
+     '<h2 id="journey">프롬프트 한 줄의 여행 — 생성편 전체 지도</h2><p>큰 그림 도구에 문장 한 줄을 넣으면 그림이 나오기까지 위 줄의 단계를 거치고, 도구는 그 전에 아래 줄의 단계를 미리 배워 둡니다. 생성편 0~5는 상자 하나하나를 작은 엔진으로 직접 만들어 보고, 실제 도구에서는 어떻게 하는지 이어서 설명합니다. 상자 아래의 편 번호를 따라가세요.</p>'
+     + '<div class="jwrap">' + big_builder.journey_svg("wtndczprf") + '</div><p class="small">공개 논문에 나온 널리 쓰이는 짜임(잠재 확산)을 기준으로 그렸습니다. GPT 이미지 모델처럼 내부를 공개하지 않은 도구는 다를 수 있습니다.</p>',
      '<h2>편 목록</h2><div class="parts">' + "".join((f'<a href="{u}"><b>{n}편 · {E(t)}</b><span>열기</span></a>' if u else f'<a><b>{n}편 · {E(t)}</b><span>제작 예정</span></a>') for n, t, u in rows) + '</div>', LIMIT,
      '</main></body></html>']
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))

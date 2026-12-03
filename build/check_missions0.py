@@ -10,7 +10,7 @@ with sync_playwright() as p:
     setr(pg,wb.nth(2).locator('input[type=range]'),3)
     for i,v in enumerate('abcde'): wb.nth(3).locator('select').nth(i).select_option(v)
     print('C0', pg.inner_text('#bench-sum'), [wb.nth(i).locator('.out').inner_text().split('\n')[-1][:30] for i in range(4)])
-    pg.goto('http://localhost:8768/00_rule/p6.html');pg.wait_for_timeout(600)
+    pg.goto('http://localhost:8768/00_rule/part2.html');pg.wait_for_timeout(600)
     wb=pg.locator('.wb'); s=wb.nth(0).locator('select'); c=wb.nth(0).locator('input[type=checkbox]')
     for k,(h,e) in enumerate([('pink','blue'),('black','gray'),('beige','amber')]): s.nth(2*k).select_option(h); s.nth(2*k+1).select_option(e)
     c.nth(0).check(); c.nth(1).check(); c.nth(10).check(); c.nth(11).check()

@@ -31,6 +31,16 @@ import big_g01, big_g23, big_g45
 BIGS = {**big_g01.BIG, **big_g23.BIG, **big_g45.BIG}
 EPXS = {**big_g01.EPX, **big_g23.EPX, **big_g45.EPX}
 import big_builder
+# 근거 표시 덮어쓰기(2026-12-03 이론 보강) — 기본값: 원리 절 〔재현〕, 수식 상자 〔논문〕〔예시값〕, 도구 〔논문〕, 겪은 일 〔관찰 1회〕
+G3["parts"][3]["ev"] = G3["parts"][4]["ev"] = ("repro", "ex")      # 점수·숨은 취향은 예시값
+G4["parts"][5]["ev"] = ("repro", "ex")                               # 걸린 시간은 예시값
+BIGS["g4"][0]["tool"]["ev"] = ("paper", "meta")                      # 대화형 도구를 에이전트에 빗댐
+BIGS["g4"][1]["tool"]["ev"] = ("paper", "obs")                       # 이 시리즈의 실제 작업 방식
+for _b in BIGS.values():
+    for _B in _b:
+        for _m in _B.get("maths", []):
+            if _m["title"].startswith(("나눠 맡으면 걸리는 시간", "새 자료를 섞으면 퍼짐이")):
+                _m["ev"] = ("ex",)                                    # 이 시리즈가 세운 단순 모형
 for _s, _b in BIGS.items():
     big_builder.ALL[int(_s[1:])] = big_builder.labmap(None, _b)
 # 필살기 애니메이션 — 모션 라이브러리 공식 프레임(fruitfly-lab-expressions/motions.html)

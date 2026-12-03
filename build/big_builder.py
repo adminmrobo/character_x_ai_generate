@@ -29,6 +29,33 @@ JT = dict(make='그림을 만들 때 — "하루, 분홍 머리, 번 두 개, �
           note="진한 상자가 이 부에서 다루는 곳입니다. 위 줄은 그림 한 장을 만들 때마다 일어나는 일, 아래 줄은 도구를 만들 때 미리 배워 두는 일입니다. 큰 도구마다 실제 짜임은 다르고, 일부는 공개되지 않았습니다. 이 그림은 공개 논문에 나온 널리 쓰이는 짜임을 기준으로 합니다.")
 
 
+# 근거 표시 (2026-12-03 이론 보강) — 문장이 어디에 기대는지 밝힌다
+EVK = [("paper", "논문", "공개 연구에 근거합니다. 출처는 바닥글과 서지 꾸러미에 있습니다."),
+       ("repro", "재현", "이 페이지의 작은 엔진으로 저자가 실제로 돌려 얻은 결과입니다."),
+       ("meas", "측정", "실제 생성 도구에서 같은 조건을 여러 번 되풀이해 잰 값입니다(표본 수 n을 함께 적습니다)."),
+       ("obs", "관찰 1회", "실제 생성 도구로 한 번 만들어 눈으로 본 결과입니다. 다시 만들면 달라질 수 있습니다."),
+       ("ex", "예시값", "계산 방법을 보이려고 고른 숫자이거나, 모의 실험에서 정해 둔 값입니다."),
+       ("meta", "비유", "이해를 돕는 빗댐입니다. 실제 기법과 같은 것이 아닙니다.")]
+EVD = {k: (a, b) for k, a, b in EVK}
+
+
+def ev(*kinds, n=None):
+    """근거 표시 꼬리표. kinds: paper · repro · meas · obs · ex · meta"""
+    out = []
+    for k in kinds:
+        a, b = EVD[k]
+        if k == "meas" and n:
+            a = f"측정 n={n}"
+        out.append(f'<span class="ev ev-{k}" title="{E(b)}">〔{a}〕</span>')
+    return "".join(out)
+
+
+def ev_legend():
+    return ('<details class="evlegend"><summary>근거 표시 읽는 법 ' + "".join(f'<span class="ev ev-{k}">〔{a}〕</span>' for k, a, _ in EVK) + "</summary><dl>"
+            + "".join(f'<dt><span class="ev ev-{k}">〔{a}〕</span></dt><dd>{E(b)}</dd>' for k, a, b in EVK)
+            + "<dd class=\"small\">절과 상자마다 이 표시를 붙여, 어떤 문장이 논문에 기대고 어떤 숫자가 직접 돌린 결과인지 가려 볼 수 있게 했습니다.</dd></dl></details>")
+
+
 def journey_svg(active):
     """active: 강조할 단계 글자들(예: 'tn')"""
     W, bw, bh, gap = 960, 172, 70, 15
@@ -102,8 +129,8 @@ def nav(ep, BIG, cur, bar=True):
 
 
 def math_box(m):
-    return ('<div class="box math"><h4>수식 상자 — ' + E(m["title"]) + '</h4>' + talk([("haru", m["q"], "e09")]) +
-            f'<p><b>말로 하면</b> — {E(m["words"])}</p><p><b>숫자로 한 번 해 보기</b></p><ol class="nums">' + "".join(f"<li>{E(x)}</li>" for x in m["nums"]) + "</ol>"
+    return ('<div class="box math"><h4>수식 상자 — ' + E(m["title"]) + ' ' + ev(*(m.get("ev") or ("paper", "ex"))) + '</h4>' + talk([("haru", m["q"], "e09")]) +
+            f'<p><b>말로 하면</b> — {E(m["words"])}</p><p><b>숫자로 한 번 해 보기</b> <small>(상자 속 숫자는 계산을 보이려는 설명용 숫자입니다)</small></p><ol class="nums">' + "".join(f"<li>{E(x)}</li>" for x in m["nums"]) + "</ol>"
             f'<p class="formula">{E(m["formula"])}</p>'
             f'<details class="fold"><summary>식 조각 풀이 · 학교 수학으로 보면</summary><p>{E(m["school"])}</p><table class="parts-t"><tr><th>식 조각</th><th>뜻</th></tr>'
             + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td></tr>" for a, b in m["parts"]) + "</table></details>"
@@ -116,7 +143,7 @@ def old_section(ep, i, p, n):
     h = [f'<section class="osec" id="sec{i}"><h2>{CIRC[n - 1]} {E(p["title"])}</h2><p class="kicker">{E(p["sub"])}</p>']
     h.append(talk(p["talk"]))
     h.append(f'<p>{E(p["map_intro"])}</p><div class="panel"><div class="ph"><b>{E(p.get("map_title", "실험 지도"))}</b><small>{E(p["map_note"])}</small></div><div data-scene="{E(p["scene"])}"></div></div>')
-    h.append('<p class="say3"><b>무슨 일이 일어났나</b> — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
+    h.append('<p class="say3"><b>무슨 일이 일어났나</b> ' + ev(*(p.get("ev") or ("repro",))) + ' — ' + " ".join(E(x) for x in p["say3"]) + "</p>")
     for k, s in enumerate(p["steps"], 1):
         h.append(f'<div class="step" id="s{i}_{k}"><h3>{CIRC[n - 1]}-{k}. {E(s[0])}</h3><p class="sub">{E(s[1])}</p>')
         bd = (p.get("body") or {}).get(k)
@@ -132,7 +159,7 @@ def old_section(ep, i, p, n):
 
 def lived_box(ep, L):
     items = {x["key"]: x for x in (ep.get("items") or [])}
-    h = [f'<div class="box lived"><h4>실제로 겪은 일 — {E(L["title"])}</h4>']
+    h = [f'<div class="box lived"><h4>실제로 겪은 일 — {E(L["title"])} {ev(*(L.get("ev") or ("obs",)))}</h4>']
     if L.get("b"):
         b = items[L["b"]]; a = items[b["b_of"]]
         h.append('<div class="grid2">' + img_slot(a["key"], "A · " + a["alt"], "A 결과") + img_slot(b["key"], "B · " + b["alt"], "B 결과") + "</div>")
@@ -149,7 +176,7 @@ def make_compact(ep, olds):
             a = A[b["b_of"]]
             r = (ep.get("result") or {}).get(b["key"])
             h.append(f'<div class="mk"><h3>{E(a["alt"])} → {E(b["alt"])}</h3><div class="grid2">{img_slot(a["key"], "A · " + a["alt"], "A 결과")}{img_slot(b["key"], "B · " + b["alt"], "B 결과")}</div>'
-                     f'<p><b>확인할 것</b> — {E(b.get("check", ""))}</p>' + (f'<p class="result"><b>실제 결과</b> — {E(r)}</p>' if r else "")
+                     f'<p><b>확인할 것</b> — {E(b.get("check", ""))}</p>' + (f'<p class="result"><b>실제 결과</b> {ev("obs")} — {E(r)}</p>' if r else "")
                      + f'<details class="fold"><summary>프롬프트 원문 보기(A · B)</summary><p class="att">첨부할 기준 그림: {E(", ".join(a.get("attach") or []) or "없음")} <small>(<code>assets/refs/</code>)</small></p>'
                      f'<b>A 프롬프트</b><pre class="prompt">{E(a["prompt"])}</pre><button type="button" class="copy">복사</button>'
                      f'<b>B 문장</b> <small>같은 대화에 이어서</small><pre class="prompt">{E(b["prompt"])}</pre><button type="button" class="copy">복사</button></details></div>')
@@ -169,6 +196,7 @@ def big_page(ep, g, B, BIG):
     secs = [(i, ep["parts"][i - 1]) for i in B["olds"]]
     h.append('<nav class="toc"><b>이 부의 차례</b> ' + " · ".join(f'<a href="#sec{i}">{CIRC[k]} {E(p["title"])}</a>' for k, (i, p) in enumerate(secs))
              + f' · <a href="#journey">{E(JT["name"])}</a> · <a href="#tool">실제 도구 안에서</a> · <a href="#lived">실제로 겪은 일</a> · <a href="#make">해 보기</a> · <a href="#quiz">퀴즈</a></nav>')
+    h.append(ev_legend())
     h.append(f'<h2 id="task">오늘의 과제</h2>{talk(B["talk"])}')
     h.append(f'<h2 id="journey">{E(JT["name"])} — 이 부는 어디인가</h2><p>{E(B["journey_note"])}</p><div class="jwrap">{journey_svg(B["journey"])}</div>'
              f'<p class="small">{E(JT["note"])}</p>')
@@ -185,12 +213,12 @@ def big_page(ep, g, B, BIG):
         for m in maths.get(i, []):
             h.append(math_box(m))
     T = B["tool"]
-    h.append(f'<h2 id="tool">실제 도구 안에서 — {E(T["title"])}</h2>' + "".join(f"<p>{x}</p>" for x in T["paras"]))
+    h.append(f'<h2 id="tool">실제 도구 안에서 — {E(T["title"])}</h2><p class="small">{ev(*(T.get("ev") or ("paper",)))} 공개 논문에 나온 널리 쓰이는 짜임을 기준으로 씁니다. 내부를 공개하지 않은 도구(GPT 이미지 등)에 대해서는 알 수 없다고 적습니다.</p>' + "".join(f"<p>{x}</p>" for x in T["paras"]))
     if T.get("table"):
         h.append('<table><tr>' + "".join(f"<th>{E(c)}</th>" for c in T["table"][0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{E(c)}</td>" for c in r) + "</tr>" for r in T["table"][1:]) + "</table>")
     if T.get("caution"):
         h.append(f'<div class="box caution"><h4>주의할 점</h4><p>{E(T["caution"])}</p></div>')
-    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈를 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요.</p>'
+    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈를 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요. 그래서 이 상자들은 모두 〔관찰 1회〕입니다. 같은 조건을 여러 번 되풀이해 잰 결과는 〔측정 n=〕로 따로 싣습니다.</p>'
              + "".join(lived_box(ep, L) for L in B["lived"]))
     h.append('<h2 id="make">해 보기 — 원리 하나만 바꿔 그려 보기</h2><p>기준 그림을 첨부하고 A 프롬프트로 그린 뒤, 같은 대화에 B 문장을 이어 넣어 원리 하나만 바꿨을 때의 결과입니다. 프롬프트 원문은 펼쳐 볼 수 있습니다. 같은 대화에서 차이가 약하면 새 대화에서 처음부터 만들어 보세요.</p>'
              + make_compact(ep, B["olds"]))

@@ -1,7 +1,7 @@
 ﻿ep,key,use,asked,who,p,hit
 g0,cover_index,표지,haru sia moa doctor,sia,0.84,1
-g0,cover_index,표지,haru sia moa doctor,moa,0.979,1
 g0,cover_index,표지,haru sia moa doctor,haru,0.677,1
+g0,cover_index,표지,haru sia moa doctor,moa,0.979,1
 g0,cover_index,표지,haru sia moa doctor,sia,0.999,1
 g0,cover_p1,표지,haru sia moa doctor,sia,1.0,1
 g0,cover_p1,표지,haru sia moa doctor,moa,0.991,1
@@ -15,13 +15,13 @@ g0,cover_p2,표지,haru sia moa doctor,sia,0.986,1
 g0,cover_p3,표지,haru sia moa doctor,sia,0.998,1
 g0,cover_p3,표지,haru sia moa doctor,moa,0.993,1
 g0,cover_p3,표지,haru sia moa doctor,moa,0.993,1
-g0,cover_p4,표지,haru sia moa doctor,moa,1.0,1
 g0,cover_p4,표지,haru sia moa doctor,sia,1.0,1
 g0,cover_p4,표지,haru sia moa doctor,moa,0.974,1
+g0,cover_p4,표지,haru sia moa doctor,moa,1.0,1
 g0,cover_p5,표지,haru sia moa doctor,moa,0.981,1
 g0,cover_p5,표지,haru sia moa doctor,sia,0.999,1
-g0,cover_p5,표지,haru sia moa doctor,haru,1.0,1
 g0,cover_p5,표지,haru sia moa doctor,sia,0.576,1
+g0,cover_p5,표지,haru sia moa doctor,haru,1.0,1
 g0,cover_p6,표지,haru sia moa doctor,haru,1.0,1
 g0,cover_p6,표지,haru sia moa doctor,sia,0.997,1
 g0,cover_p6,표지,haru sia moa doctor,doctor,0.904,1
@@ -36,9 +36,9 @@ g0,s1_2,본문,sia,sia,0.489,1
 g0,s1_2,본문,sia,moa,0.977,0
 g0,s1_2,본문,sia,sia,1.0,1
 g0,s1_2,본문,sia,sia,0.676,1
+g0,s1_3,본문,moa haru,moa,0.991,1
 g0,s1_3,본문,moa haru,moa,0.976,1
 g0,s1_3,본문,moa haru,haru,0.56,1
-g0,s1_3,본문,moa haru,moa,0.991,1
 g0,m1_1b,직접 만들기 B,moa haru,moa,0.999,1
 g0,m1_1b,직접 만들기 B,moa haru,moa,0.519,1
 g0,m1_1b,직접 만들기 B,moa haru,moa,0.994,1
@@ -66,10 +66,10 @@ g0,s3_3,본문,haru sia moa,moa,0.977,1
 g0,s3_3,본문,haru sia moa,moa,0.975,1
 g0,s3_3,본문,haru sia moa,moa,0.995,1
 g0,s3_3,본문,haru sia moa,moa,0.995,1
+g0,s3_3,본문,haru sia moa,moa,0.998,1
 g0,s3_3,본문,haru sia moa,moa,0.988,1
-g0,s3_3,본문,haru sia moa,moa,0.998,1
-g0,s3_3,본문,haru sia moa,moa,0.998,1
 g0,s3_3,본문,haru sia moa,moa,0.946,1
+g0,s3_3,본문,haru sia moa,moa,0.998,1
 g0,s3_3,본문,haru sia moa,moa,0.976,1
 g0,s3_3,본문,haru sia moa,moa,0.96,1
 g0,s3_3,본문,haru sia moa,moa,0.916,1
@@ -77,17 +77,17 @@ g0,s3_3,본문,haru sia moa,moa,0.585,1
 g0,s3_3,본문,haru sia moa,haru,0.971,1
 g0,s3_3,본문,haru sia moa,sia,0.89,1
 g0,s3_3,본문,haru sia moa,moa,0.999,1
+g0,s3_3,본문,haru sia moa,haru,0.585,1
 g0,s3_3,본문,haru sia moa,moa,0.943,1
 g0,s3_3,본문,haru sia moa,haru,0.999,1
-g0,s3_3,본문,haru sia moa,haru,0.585,1
-g0,s3_3,본문,haru sia moa,moa,0.926,1
-g0,s3_3,본문,haru sia moa,haru,0.972,1
 g0,s3_3,본문,haru sia moa,moa,0.999,1
+g0,s3_3,본문,haru sia moa,haru,0.972,1
+g0,s3_3,본문,haru sia moa,moa,0.926,1
+g0,s3_3,본문,haru sia moa,haru,0.544,1
 g0,s3_3,본문,haru sia moa,doctor,0.545,0
+g0,s3_3,본문,haru sia moa,moa,0.95,1
 g0,s3_3,본문,haru sia moa,moa,0.807,1
 g0,s3_3,본문,haru sia moa,moa,0.996,1
-g0,s3_3,본문,haru sia moa,haru,0.544,1
-g0,s3_3,본문,haru sia moa,moa,0.95,1
 g0,s3_3,본문,haru sia moa,moa,0.905,1
 g0,s3_3,본문,haru sia moa,moa,0.936,1
 g0,s3_3,본문,haru sia moa,moa,0.979,1
@@ -103,15 +103,15 @@ g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.958,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.997,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.989,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.965,1
-g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.996,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.97,1
+g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.996,1
+g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.997,1
+g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.997,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.999,1
-g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.997,1
+g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.976,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.923,1
-g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.997,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.956,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.953,1
-g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.976,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.858,1
 g0,m3_2b,직접 만들기 B,haru sia moa,moa,0.701,1
 g0,m3_2b,직접 만들기 B,haru sia moa,sia,0.946,1
@@ -157,9 +157,9 @@ g0,m4_1b,직접 만들기 B,moa,moa,0.999,1
 g0,m4_1b,직접 만들기 B,moa,moa,0.999,1
 g0,m4_1b,직접 만들기 B,moa,moa,1.0,1
 g0,s4_3,본문,haru,moa,0.995,0
-g0,s4_3,본문,haru,haru,0.99,1
 g0,s4_3,본문,haru,moa,0.998,0
 g0,s4_3,본문,haru,moa,0.93,0
+g0,s4_3,본문,haru,haru,0.99,1
 g0,s4_3,본문,haru,moa,0.991,0
 g0,s4_4,본문,doctor haru,moa,0.995,0
 g0,s4_4,본문,doctor haru,moa,0.996,0
@@ -168,8 +168,8 @@ g0,s4_4,본문,doctor haru,moa,0.997,0
 g0,s4_4,본문,doctor haru,moa,0.99,0
 g0,s4_4,본문,doctor haru,moa,0.855,0
 g0,s4_4,본문,doctor haru,moa,0.986,0
-g0,s4_4,본문,doctor haru,haru,0.842,1
 g0,s4_4,본문,doctor haru,moa,0.996,0
+g0,s4_4,본문,doctor haru,haru,0.842,1
 g0,s5_2,본문,haru,haru,0.98,1
 g0,s5_2,본문,haru,moa,0.989,0
 g0,m5_2b,직접 만들기 B,haru,haru,0.994,1
@@ -183,8 +183,8 @@ g0,s5_4,본문,haru doctor,moa,0.999,0
 g0,s5_4,본문,haru doctor,moa,0.998,0
 g0,s5_4,본문,haru doctor,moa,0.982,0
 g0,s5_4,본문,haru doctor,moa,0.993,0
-g0,s5_4,본문,haru doctor,moa,0.987,0
 g0,s5_4,본문,haru doctor,moa,0.999,0
+g0,s5_4,본문,haru doctor,moa,0.987,0
 g0,s5_4,본문,haru doctor,doctor,0.947,1
 g0,il_02,개념 일러스트,haru,moa,0.972,0
 g0,il_03,개념 일러스트,sia,sia,0.433,1
@@ -240,16 +240,16 @@ g0,il_10,개념 일러스트,haru sia moa doctor,haru,0.874,1
 g0,il_10,개념 일러스트,haru sia moa doctor,haru,0.819,1
 g0,il_10,개념 일러스트,haru sia moa doctor,moa,0.997,1
 g0,il_10,개념 일러스트,haru sia moa doctor,moa,1.0,1
-g0,g1_01,참고 갤러리,haru,haru,0.999,1
 g0,g1_01,참고 갤러리,haru,haru,0.998,1
+g0,g1_01,참고 갤러리,haru,haru,0.999,1
 g0,g1_01,참고 갤러리,haru,haru,0.989,1
 g0,g1_01,참고 갤러리,haru,haru,0.954,1
 g0,g1_01,참고 갤러리,haru,haru,1.0,1
 g0,g1_02,참고 갤러리,sia,sia,0.992,1
 g0,g1_03,참고 갤러리,moa,moa,0.997,1
 g0,g1_03,참고 갤러리,moa,moa,0.973,1
-g0,g1_03,참고 갤러리,moa,moa,0.999,1
 g0,g1_03,참고 갤러리,moa,moa,0.998,1
+g0,g1_03,참고 갤러리,moa,moa,0.999,1
 g0,g1_04,참고 갤러리,moa,moa,0.999,1
 g0,g1_05,참고 갤러리,moa,moa,1.0,1
 g0,g1_06,참고 갤러리,sia,sia,0.999,1
@@ -481,8 +481,8 @@ g1,s3_1,본문,doctor sia,moa,0.694,0
 g1,s3_1,본문,doctor sia,moa,0.923,0
 g1,s3_1,본문,doctor sia,moa,0.947,0
 g1,s3_1,본문,doctor sia,moa,0.971,0
-g1,s3_1,본문,doctor sia,moa,0.865,0
 g1,s3_1,본문,doctor sia,moa,0.998,0
+g1,s3_1,본문,doctor sia,moa,0.865,0
 g1,s3_1,본문,doctor sia,moa,0.949,0
 g1,s3_2,본문,moa,moa,0.998,1
 g1,s3_2,본문,moa,moa,1.0,1
@@ -491,11 +491,11 @@ g1,m3_1b,직접 만들기 B,moa,moa,1.0,1
 g1,s3_3,본문,haru,haru,1.0,1
 g1,s3_3,본문,haru,moa,0.571,0
 g1,s3_4,본문,haru sia moa,haru,0.964,1
-g1,s3_4,본문,haru sia moa,haru,0.994,1
 g1,s3_4,본문,haru sia moa,moa,0.999,1
 g1,s3_4,본문,haru sia moa,sia,1.0,1
-g1,s3_4,본문,haru sia moa,sia,0.97,1
+g1,s3_4,본문,haru sia moa,haru,0.994,1
 g1,s3_4,본문,haru sia moa,moa,0.999,1
+g1,s3_4,본문,haru sia moa,sia,0.97,1
 g1,s3_4,본문,haru sia moa,moa,0.999,1
 g1,s3_4,본문,haru sia moa,haru,0.938,1
 g1,m3_2b,직접 만들기 B,haru sia moa,moa,0.995,1
@@ -549,9 +549,9 @@ g1,s7_4,본문,haru sia moa,moa,0.976,1
 g1,il_01,개념 일러스트,haru sia moa,moa,0.997,1
 g1,il_01,개념 일러스트,haru sia moa,moa,0.775,1
 g1,il_01,개념 일러스트,haru sia moa,sia,1.0,1
-g1,il_01,개념 일러스트,haru sia moa,moa,1.0,1
-g1,il_01,개념 일러스트,haru sia moa,moa,0.999,1
 g1,il_01,개념 일러스트,haru sia moa,sia,0.974,1
+g1,il_01,개념 일러스트,haru sia moa,moa,0.999,1
+g1,il_01,개념 일러스트,haru sia moa,moa,1.0,1
 g1,il_01,개념 일러스트,haru sia moa,sia,0.891,1
 g1,il_01,개념 일러스트,haru sia moa,moa,0.891,1
 g1,il_03,개념 일러스트,haru,haru,0.943,1
@@ -583,8 +583,8 @@ g1,g1_05,참고 갤러리,moa,moa,0.998,1
 g1,g1_05,참고 갤러리,moa,moa,0.999,1
 g1,g1_05,참고 갤러리,moa,moa,1.0,1
 g1,g1_05,참고 갤러리,moa,moa,0.997,1
-g1,g1_05,참고 갤러리,moa,moa,0.997,1
 g1,g1_05,참고 갤러리,moa,moa,0.999,1
+g1,g1_05,참고 갤러리,moa,moa,0.997,1
 g1,g2_06,참고 갤러리,haru sia,haru,0.793,1
 g1,g2_06,참고 갤러리,haru sia,moa,0.683,0
 g1,g2_06,참고 갤러리,haru sia,sia,1.0,1
@@ -618,14 +618,14 @@ g1,g3_11,참고 갤러리,sia,sia,0.99,1
 g1,g3_11,참고 갤러리,sia,sia,0.999,1
 g1,g3_11,참고 갤러리,sia,sia,1.0,1
 g1,g3_12,참고 갤러리,sia,sia,0.995,1
-g1,g3_13,참고 갤러리,moa,moa,1.0,1
 g1,g3_13,참고 갤러리,moa,moa,0.997,1
 g1,g3_13,참고 갤러리,moa,moa,0.996,1
+g1,g3_13,참고 갤러리,moa,moa,1.0,1
 g1,g3_13,참고 갤러리,moa,moa,0.999,1
 g1,g3_13,참고 갤러리,moa,moa,0.999,1
 g1,g3_13,참고 갤러리,moa,moa,1.0,1
-g1,g3_13,참고 갤러리,moa,moa,1.0,1
 g1,g3_13,참고 갤러리,moa,moa,0.999,1
+g1,g3_13,참고 갤러리,moa,moa,1.0,1
 g1,g3_13,참고 갤러리,moa,moa,0.999,1
 g1,g3_14,참고 갤러리,sia,sia,0.999,1
 g1,g3_15,참고 갤러리,moa,moa,0.99,1
@@ -637,9 +637,9 @@ g1,g4_20,참고 갤러리,haru moa,moa,1.0,1
 g1,g4_20,참고 갤러리,haru moa,haru,0.791,1
 g1,g4_20,참고 갤러리,haru moa,moa,1.0,1
 g1,g4_20,참고 갤러리,haru moa,haru,0.715,1
-g1,g5_21,참고 갤러리,sia,sia,0.998,1
 g1,g5_21,참고 갤러리,sia,sia,0.996,1
 g1,g5_21,참고 갤러리,sia,sia,0.974,1
+g1,g5_21,참고 갤러리,sia,sia,0.998,1
 g1,g5_21,참고 갤러리,sia,sia,1.0,1
 g1,g5_21,참고 갤러리,sia,sia,0.998,1
 g1,g5_21,참고 갤러리,sia,sia,0.999,1
@@ -657,13 +657,13 @@ g1,g5_25,참고 갤러리,moa,moa,0.849,1
 g1,g5_25,참고 갤러리,moa,moa,1.0,1
 g1,g5_25,참고 갤러리,moa,moa,0.942,1
 g1,g5_25,참고 갤러리,moa,moa,0.999,1
-g1,g5_25,참고 갤러리,moa,moa,0.999,1
 g1,g5_25,참고 갤러리,moa,moa,0.987,1
+g1,g5_25,참고 갤러리,moa,moa,0.999,1
 g1,g5_25,참고 갤러리,moa,moa,0.999,1
 g1,g6_26,참고 갤러리,doctor,moa,0.761,0
 g1,g6_27,참고 갤러리,haru doctor,haru,0.628,1
-g1,g6_28,참고 갤러리,sia,sia,0.849,1
 g1,g6_28,참고 갤러리,sia,sia,0.998,1
+g1,g6_28,참고 갤러리,sia,sia,0.849,1
 g1,g6_28,참고 갤러리,sia,sia,1.0,1
 g1,g6_28,참고 갤러리,sia,sia,1.0,1
 g1,g6_29,참고 갤러리,sia,sia,1.0,1
@@ -724,15 +724,15 @@ g2,s1_3,본문,moa,moa,0.999,1
 g2,s1_3,본문,moa,moa,0.999,1
 g2,m1_1b,직접 만들기 B,moa,moa,0.999,1
 g2,m1_1b,직접 만들기 B,moa,moa,0.999,1
-g2,s1_4,본문,haru doctor,moa,0.538,0
 g2,s1_4,본문,haru doctor,moa,0.975,0
+g2,s1_4,본문,haru doctor,moa,0.538,0
 g2,s2_1,본문,haru moa,moa,0.725,1
 g2,s2_1,본문,haru moa,haru,0.97,1
 g2,s2_1,본문,haru moa,moa,0.999,1
 g2,s2_2,본문,sia doctor,moa,0.987,0
 g2,s2_2,본문,sia doctor,sia,0.98,1
-g2,s2_3,본문,moa haru,moa,0.999,1
 g2,s2_3,본문,moa haru,haru,0.876,1
+g2,s2_3,본문,moa haru,moa,0.999,1
 g2,s2_3,본문,moa haru,moa,0.944,1
 g2,m2_1b,직접 만들기 B,moa haru,moa,0.999,1
 g2,m2_1b,직접 만들기 B,moa haru,haru,0.812,1
@@ -782,14 +782,14 @@ g2,s6_2,본문,haru,haru,0.995,1
 g2,s6_2,본문,haru,moa,0.697,0
 g2,s6_2,본문,haru,moa,0.997,0
 g2,m6_1b,직접 만들기 B,haru,moa,0.999,0
-g2,m6_1b,직접 만들기 B,haru,moa,0.989,0
 g2,m6_1b,직접 만들기 B,haru,moa,0.999,0
+g2,m6_1b,직접 만들기 B,haru,moa,0.989,0
 g2,m6_1b,직접 만들기 B,haru,moa,0.999,0
 g2,s6_3,본문,moa haru,moa,0.844,1
 g2,s6_3,본문,moa haru,moa,1.0,1
-g2,s6_3,본문,moa haru,haru,0.935,1
-g2,s6_3,본문,moa haru,moa,0.915,1
 g2,s6_3,본문,moa haru,moa,0.999,1
+g2,s6_3,본문,moa haru,moa,0.915,1
+g2,s6_3,본문,moa haru,haru,0.935,1
 g2,m6_2b,직접 만들기 B,moa haru,haru,0.573,1
 g2,m6_2b,직접 만들기 B,moa haru,moa,1.0,1
 g2,m6_2b,직접 만들기 B,moa haru,haru,0.902,1
@@ -856,13 +856,13 @@ g2,g2_12,참고 갤러리,moa doctor,moa,0.98,1
 g2,g3_13,참고 갤러리,haru,haru,0.773,1
 g2,g3_13,참고 갤러리,haru,doctor,0.827,0
 g2,g3_13,참고 갤러리,haru,haru,0.997,1
-g2,g3_13,참고 갤러리,haru,haru,0.51,1
 g2,g3_13,참고 갤러리,haru,haru,0.955,1
+g2,g3_13,참고 갤러리,haru,haru,0.51,1
 g2,g3_13,참고 갤러리,haru,haru,0.585,1
 g2,g3_13,참고 갤러리,haru,haru,0.975,1
 g2,g3_13,참고 갤러리,haru,moa,0.943,0
-g2,g3_13,참고 갤러리,haru,haru,0.649,1
 g2,g3_13,참고 갤러리,haru,doctor,0.831,0
+g2,g3_13,참고 갤러리,haru,haru,0.649,1
 g2,g3_13,참고 갤러리,haru,moa,0.879,0
 g2,g3_14,참고 갤러리,sia,sia,0.996,1
 g2,g3_15,참고 갤러리,sia,sia,0.982,1
@@ -877,9 +877,9 @@ g2,g3_18,참고 갤러리,haru,haru,0.52,1
 g2,g3_18,참고 갤러리,haru,haru,0.978,1
 g2,g3_18,참고 갤러리,haru,haru,0.699,1
 g2,g3_18,참고 갤러리,haru,haru,0.927,1
+g2,g3_18,참고 갤러리,haru,moa,0.85,0
 g2,g3_18,참고 갤러리,haru,moa,0.855,0
 g2,g3_18,참고 갤러리,haru,moa,0.663,0
-g2,g3_18,참고 갤러리,haru,moa,0.85,0
 g2,g4_19,참고 갤러리,haru,doctor,0.704,0
 g2,g4_20,참고 갤러리,moa,moa,0.999,1
 g2,g4_21,참고 갤러리,sia,sia,1.0,1
@@ -897,10 +897,10 @@ g2,g5_29,참고 갤러리,sia,haru,0.579,0
 g2,g5_29,참고 갤러리,sia,sia,0.948,1
 g2,g5_29,참고 갤러리,sia,sia,0.997,1
 g2,g5_29,참고 갤러리,sia,sia,0.999,1
+g2,g5_29,참고 갤러리,sia,doctor,0.772,0
 g2,g5_29,참고 갤러리,sia,sia,1.0,1
 g2,g5_29,참고 갤러리,sia,sia,0.885,1
 g2,g5_29,참고 갤러리,sia,sia,0.44,1
-g2,g5_29,참고 갤러리,sia,doctor,0.772,0
 g2,g5_29,참고 갤러리,sia,sia,0.975,1
 g2,g5_29,참고 갤러리,sia,sia,0.998,1
 g2,g5_29,참고 갤러리,sia,sia,0.999,1
@@ -911,8 +911,8 @@ g2,g6_32,참고 갤러리,moa,moa,0.829,1
 g2,g6_33,참고 갤러리,moa,moa,0.964,1
 g2,g6_34,참고 갤러리,sia,sia,0.998,1
 g2,g6_34,참고 갤러리,sia,sia,0.888,1
-g2,g6_35,참고 갤러리,sia moa haru,sia,0.998,1
 g2,g6_35,참고 갤러리,sia moa haru,moa,0.918,1
+g2,g6_35,참고 갤러리,sia moa haru,sia,0.998,1
 g2,g6_35,참고 갤러리,sia moa haru,haru,1.0,1
 g2,g6_35,참고 갤러리,sia moa haru,moa,0.538,1
 g2,g6_35,참고 갤러리,sia moa haru,sia,1.0,1
@@ -924,8 +924,8 @@ g2,g7_38,참고 갤러리,doctor sia,sia,0.924,1
 g2,g7_39,참고 갤러리,sia moa,moa,0.841,1
 g2,g7_39,참고 갤러리,sia moa,moa,0.905,1
 g2,g7_39,참고 갤러리,sia moa,moa,0.936,1
-g2,g7_39,참고 갤러리,sia moa,moa,0.937,1
 g2,g7_39,참고 갤러리,sia moa,sia,0.977,1
+g2,g7_39,참고 갤러리,sia moa,moa,0.937,1
 g2,g7_40,참고 갤러리,moa,moa,0.964,1
 g2,g7_41,참고 갤러리,sia moa haru,moa,0.958,1
 g2,g7_42,참고 갤러리,haru,haru,0.671,1
@@ -1023,8 +1023,8 @@ g3,g1_03,참고 갤러리,sia moa haru,moa,0.904,1
 g3,g1_03,참고 갤러리,sia moa haru,moa,0.995,1
 g3,g1_03,참고 갤러리,sia moa haru,haru,0.89,1
 g3,g1_03,참고 갤러리,sia moa haru,doctor,0.84,0
-g3,g1_03,참고 갤러리,sia moa haru,sia,0.998,1
 g3,g1_03,참고 갤러리,sia moa haru,moa,0.997,1
+g3,g1_03,참고 갤러리,sia moa haru,sia,0.998,1
 g3,g1_03,참고 갤러리,sia moa haru,sia,0.956,1
 g3,g1_03,참고 갤러리,sia moa haru,haru,0.999,1
 g3,g1_03,참고 갤러리,sia moa haru,moa,0.999,1
@@ -1059,8 +1059,8 @@ g3,g3_17,참고 갤러리,moa,moa,0.997,1
 g3,g3_18,참고 갤러리,sia,sia,0.998,1
 g3,g4_19,참고 갤러리,sia,sia,1.0,1
 g3,g4_19,참고 갤러리,sia,sia,0.999,1
-g3,g4_19,참고 갤러리,sia,sia,1.0,1
 g3,g4_19,참고 갤러리,sia,sia,0.981,1
+g3,g4_19,참고 갤러리,sia,sia,1.0,1
 g3,g4_19,참고 갤러리,sia,sia,1.0,1
 g3,g4_20,참고 갤러리,haru,haru,0.991,1
 g3,g4_21,참고 갤러리,moa,moa,1.0,1
@@ -1208,11 +1208,11 @@ g4,g1_03,참고 갤러리,sia haru moa,sia,0.959,1
 g4,g1_03,참고 갤러리,sia haru moa,haru,0.973,1
 g4,g1_03,참고 갤러리,sia haru moa,moa,0.999,1
 g4,g1_04,참고 갤러리,moa,moa,0.966,1
-g4,g1_05,참고 갤러리,sia,moa,0.947,0
 g4,g1_05,참고 갤러리,sia,moa,0.998,0
 g4,g1_05,참고 갤러리,sia,moa,1.0,0
-g4,g1_05,참고 갤러리,sia,sia,0.774,1
+g4,g1_05,참고 갤러리,sia,moa,0.947,0
 g4,g1_05,참고 갤러리,sia,moa,0.752,0
+g4,g1_05,참고 갤러리,sia,sia,0.774,1
 g4,g1_05,참고 갤러리,sia,sia,0.992,1
 g4,g1_05,참고 갤러리,sia,sia,0.83,1
 g4,g2_07,참고 갤러리,sia moa haru doctor,moa,0.805,1
@@ -1228,10 +1228,10 @@ g4,g3_13,참고 갤러리,sia,sia,0.998,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
-g4,g3_13,참고 갤러리,sia,sia,1.0,1
-g4,g3_13,참고 갤러리,sia,sia,1.0,1
-g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,moa,0.577,0
+g4,g3_13,참고 갤러리,sia,sia,1.0,1
+g4,g3_13,참고 갤러리,sia,sia,1.0,1
+g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
 g4,g3_13,참고 갤러리,sia,sia,1.0,1
@@ -1249,12 +1249,12 @@ g4,g3_15,참고 갤러리,sia haru,sia,1.0,1
 g4,g3_16,참고 갤러리,doctor moa,moa,0.993,1
 g4,g4_20,참고 갤러리,sia,haru,0.602,0
 g4,g4_21,참고 갤러리,sia,sia,0.875,1
-g4,g4_22,참고 갤러리,sia moa,moa,0.997,1
 g4,g4_22,참고 갤러리,sia moa,sia,1.0,1
+g4,g4_22,참고 갤러리,sia moa,moa,0.997,1
 g4,g4_24,참고 갤러리,sia,sia,1.0,1
 g4,g5_25,참고 갤러리,moa,moa,0.998,1
-g4,g5_25,참고 갤러리,moa,moa,0.998,1
 g4,g5_25,참고 갤러리,moa,moa,0.997,1
+g4,g5_25,참고 갤러리,moa,moa,0.998,1
 g4,g5_25,참고 갤러리,moa,moa,1.0,1
 g4,g5_25,참고 갤러리,moa,moa,0.998,1
 g4,g5_25,참고 갤러리,moa,moa,0.998,1
@@ -1297,8 +1297,8 @@ g4,g8_45,참고 갤러리,haru,moa,0.999,0
 g4,g8_46,참고 갤러리,moa,moa,0.998,1
 g4,g8_48,참고 갤러리,moa,moa,0.998,1
 g4,g8_48,참고 갤러리,moa,moa,0.936,1
-g4,g8_48,참고 갤러리,moa,moa,0.863,1
 g4,g8_48,참고 갤러리,moa,doctor,0.658,0
+g4,g8_48,참고 갤러리,moa,moa,0.863,1
 g4,g8_48,참고 갤러리,moa,moa,0.993,1
 g4,g8_48,참고 갤러리,moa,moa,0.682,1
 g5,cover_index,표지,haru sia moa doctor,haru,0.698,1
@@ -1317,8 +1317,8 @@ g5,cover_p6,표지,haru sia moa,haru,0.965,1
 g5,cover_p6,표지,haru sia moa,sia,0.999,1
 g5,cover_p6,표지,haru sia moa,moa,0.999,1
 g5,cover_p7,표지,haru sia moa doctor,moa,0.999,1
-g5,cover_p7,표지,haru sia moa doctor,moa,0.997,1
 g5,cover_p7,표지,haru sia moa doctor,haru,0.836,1
+g5,cover_p7,표지,haru sia moa doctor,moa,0.997,1
 g5,cover_p7,표지,haru sia moa doctor,sia,0.97,1
 g5,cover_p7,표지,haru sia moa doctor,moa,0.939,1
 g5,cover_p8,표지,haru sia moa doctor,moa,0.995,1
@@ -1355,41 +1355,41 @@ g5,m2_1b,직접 만들기 B,moa,moa,1.0,1
 g5,s2_3,본문,haru,haru,0.784,1
 g5,s2_4,본문,doctor moa,moa,1.0,1
 g5,s2_4,본문,doctor moa,moa,0.999,1
-g5,s2_4,본문,doctor moa,moa,0.993,1
 g5,s2_4,본문,doctor moa,moa,0.969,1
 g5,s2_4,본문,doctor moa,moa,0.998,1
-g5,s2_4,본문,doctor moa,moa,0.957,1
 g5,s2_4,본문,doctor moa,moa,1.0,1
+g5,s2_4,본문,doctor moa,moa,0.993,1
+g5,s2_4,본문,doctor moa,moa,0.957,1
 g5,m2_2b,직접 만들기 B,doctor moa,moa,1.0,1
 g5,m2_2b,직접 만들기 B,doctor moa,moa,0.999,1
+g5,m2_2b,직접 만들기 B,doctor moa,moa,0.997,1
 g5,m2_2b,직접 만들기 B,doctor moa,moa,1.0,1
 g5,m2_2b,직접 만들기 B,doctor moa,moa,0.975,1
-g5,m2_2b,직접 만들기 B,doctor moa,moa,0.997,1
 g5,m2_2b,직접 만들기 B,doctor moa,moa,0.977,1
 g5,s3_2,본문,haru sia,haru,0.646,1
 g5,s3_2,본문,haru sia,moa,0.942,0
-g5,s3_2,본문,haru sia,haru,0.8,1
 g5,s3_2,본문,haru sia,sia,0.89,1
+g5,s3_2,본문,haru sia,haru,0.8,1
 g5,s3_2,본문,haru sia,sia,0.837,1
 g5,s3_2,본문,haru sia,sia,0.979,1
 g5,s3_2,본문,haru sia,sia,0.94,1
 g5,s3_2,본문,haru sia,sia,0.992,1
-g5,s3_2,본문,haru sia,moa,0.871,0
 g5,s3_2,본문,haru sia,sia,0.981,1
 g5,s3_2,본문,haru sia,moa,0.718,0
 g5,s3_2,본문,haru sia,moa,0.763,0
+g5,s3_2,본문,haru sia,moa,0.871,0
 g5,m3_1b,직접 만들기 B,haru sia,moa,0.928,0
 g5,m3_1b,직접 만들기 B,haru sia,haru,0.781,1
 g5,m3_1b,직접 만들기 B,haru sia,haru,0.771,1
 g5,m3_1b,직접 만들기 B,haru sia,sia,0.935,1
 g5,m3_1b,직접 만들기 B,haru sia,sia,0.898,1
 g5,m3_1b,직접 만들기 B,haru sia,sia,0.905,1
-g5,m3_1b,직접 만들기 B,haru sia,moa,0.787,0
 g5,m3_1b,직접 만들기 B,haru sia,sia,0.99,1
 g5,m3_1b,직접 만들기 B,haru sia,sia,0.986,1
-g5,m3_1b,직접 만들기 B,haru sia,sia,0.952,1
+g5,m3_1b,직접 만들기 B,haru sia,moa,0.787,0
 g5,m3_1b,직접 만들기 B,haru sia,moa,0.653,0
 g5,m3_1b,직접 만들기 B,haru sia,moa,0.699,0
+g5,m3_1b,직접 만들기 B,haru sia,sia,0.952,1
 g5,m3_1b,직접 만들기 B,haru sia,moa,0.988,0
 g5,s3_3,본문,moa,moa,1.0,1
 g5,s3_3,본문,moa,moa,0.944,1
@@ -1401,8 +1401,8 @@ g5,s4_1,본문,haru,haru,1.0,1
 g5,s4_1,본문,haru,moa,0.999,0
 g5,s4_1,본문,haru,moa,0.758,0
 g5,s4_1,본문,haru,moa,0.994,0
-g5,s4_1,본문,haru,moa,0.992,0
 g5,s4_1,본문,haru,haru,1.0,1
+g5,s4_1,본문,haru,moa,0.992,0
 g5,s4_2,본문,haru,moa,0.997,0
 g5,s4_2,본문,haru,moa,0.978,0
 g5,s4_2,본문,haru,moa,0.969,0
@@ -1436,9 +1436,9 @@ g5,s4_4,본문,sia,sia,0.937,1
 g5,s4_4,본문,sia,moa,0.999,0
 g5,s4_4,본문,sia,moa,0.804,0
 g5,s4_4,본문,sia,sia,0.917,1
+g5,s4_4,본문,sia,sia,0.89,1
 g5,s4_4,본문,sia,moa,0.746,0
 g5,s4_4,본문,sia,moa,0.989,0
-g5,s4_4,본문,sia,sia,0.89,1
 g5,s5_2,본문,haru,moa,0.994,0
 g5,s5_2,본문,haru,moa,0.994,0
 g5,s5_2,본문,haru,moa,0.993,0
@@ -1446,8 +1446,8 @@ g5,s5_2,본문,haru,moa,0.791,0
 g5,s5_2,본문,haru,moa,0.869,0
 g5,s5_2,본문,haru,haru,0.953,1
 g5,s5_2,본문,haru,haru,0.598,1
-g5,m5_1b,직접 만들기 B,haru,moa,0.991,0
 g5,m5_1b,직접 만들기 B,haru,moa,0.997,0
+g5,m5_1b,직접 만들기 B,haru,moa,0.991,0
 g5,m5_1b,직접 만들기 B,haru,moa,0.99,0
 g5,m5_1b,직접 만들기 B,haru,moa,0.795,0
 g5,m5_1b,직접 만들기 B,haru,moa,0.893,0
@@ -1503,19 +1503,19 @@ g5,il_04,개념 일러스트,haru sia moa,moa,0.999,1
 g5,il_04,개념 일러스트,haru sia moa,moa,0.998,1
 g5,il_04,개념 일러스트,haru sia moa,moa,0.998,1
 g5,il_04,개념 일러스트,haru sia moa,moa,0.996,1
-g5,il_06,개념 일러스트,haru sia moa doctor,moa,0.975,1
 g5,il_06,개념 일러스트,haru sia moa doctor,sia,0.999,1
+g5,il_06,개념 일러스트,haru sia moa doctor,moa,0.975,1
 g5,il_06,개념 일러스트,haru sia moa doctor,moa,0.996,1
 g5,il_06,개념 일러스트,haru sia moa doctor,sia,0.722,1
 g5,il_06,개념 일러스트,haru sia moa doctor,haru,0.967,1
 g5,il_07,개념 일러스트,haru sia moa doctor,haru,0.996,1
 g5,il_07,개념 일러스트,haru sia moa doctor,moa,0.998,1
+g5,il_07,개념 일러스트,haru sia moa doctor,moa,0.721,1
 g5,il_07,개념 일러스트,haru sia moa doctor,moa,0.985,1
 g5,il_07,개념 일러스트,haru sia moa doctor,sia,0.998,1
-g5,il_07,개념 일러스트,haru sia moa doctor,moa,0.721,1
 g5,il_08,개념 일러스트,haru sia moa doctor,moa,0.986,1
-g5,il_08,개념 일러스트,haru sia moa doctor,moa,1.0,1
 g5,il_08,개념 일러스트,haru sia moa doctor,moa,0.983,1
+g5,il_08,개념 일러스트,haru sia moa doctor,moa,1.0,1
 g5,il_08,개념 일러스트,haru sia moa doctor,moa,0.923,1
 g5,il_08,개념 일러스트,haru sia moa doctor,sia,0.992,1
 g5,il_10,개념 일러스트,haru sia moa doctor,moa,0.998,1
@@ -1531,8 +1531,8 @@ g5,g1_05,참고 갤러리,haru,haru,0.949,1
 g5,g1_05,참고 갤러리,haru,haru,0.982,1
 g5,g1_05,참고 갤러리,haru,moa,0.909,0
 g5,g1_06,참고 갤러리,sia,haru,0.598,0
-g5,g1_06,참고 갤러리,sia,moa,0.559,0
 g5,g1_06,참고 갤러리,sia,haru,0.804,0
+g5,g1_06,참고 갤러리,sia,moa,0.559,0
 g5,g1_06,참고 갤러리,sia,haru,0.996,0
 g5,g1_06,참고 갤러리,sia,sia,0.813,1
 g5,g1_06,참고 갤러리,sia,moa,0.771,0
@@ -1572,8 +1572,8 @@ g5,g5_25,참고 갤러리,sia moa haru,haru,0.952,1
 g5,g5_26,참고 갤러리,haru moa sia,haru,0.547,1
 g5,g5_26,참고 갤러리,haru moa sia,doctor,0.648,0
 g5,g5_26,참고 갤러리,haru moa sia,moa,0.933,1
-g5,g5_27,참고 갤러리,moa,moa,0.999,1
 g5,g5_27,참고 갤러리,moa,moa,0.998,1
+g5,g5_27,참고 갤러리,moa,moa,0.999,1
 g5,g5_27,참고 갤러리,moa,moa,0.997,1
 g5,g5_27,참고 갤러리,moa,moa,0.999,1
 g5,g5_27,참고 갤러리,moa,moa,0.997,1
@@ -1589,8 +1589,8 @@ g5,g6_34,참고 갤러리,sia,sia,0.993,1
 g5,g6_35,참고 갤러리,moa,moa,0.997,1
 g5,g6_36,참고 갤러리,moa,moa,0.998,1
 g5,g7_37,참고 갤러리,haru moa,haru,0.911,1
-g5,g7_39,참고 갤러리,haru,haru,1.0,1
 g5,g7_39,참고 갤러리,haru,haru,0.999,1
+g5,g7_39,참고 갤러리,haru,haru,1.0,1
 g5,g7_39,참고 갤러리,haru,haru,0.998,1
 g5,g7_39,참고 갤러리,haru,haru,0.996,1
 g5,g7_39,참고 갤러리,haru,haru,0.998,1

@@ -9,13 +9,16 @@ python3 build/make_scorecard.py [얼굴검출기.xml]  →  docs/scorecard/pairs
    숫자로 바꾼 뒤 생성 2 얼굴 판별기(네 인물 로지스틱)로 누구인지 맞힌다. 그림을 요청할 때 적은 인물(items.json의 chars,
    B 그림은 A 그림의 인물)과 맞는지 센다.
 3. 판별기 자체의 믿음직함: 실제 얼굴 550장에서 5겹 교차 검증 정확도. 이 숫자보다 높은 정밀도를 판별기에 기대하지 않는다.
+4. 판별기 2판(채점기 검수): 한 인물만 요청했고 얼굴이 하나만 찾아진 생성 그림(이름표가 깨끗한 얼굴)으로
+   ① 1판(실제 얼굴로만 배움)을 다시 시험하고 ② 숫자 32개에 머리 쪽 색 묶음(색상 12 × 밝기 4)을 더해
+   실제 얼굴 + 생성 얼굴로 배운 2판을 그림 단위 5겹 교차 검증으로 잰다(같은 그림이 배우기와 시험에 함께 들어가지 않게).
 """
 import os, sys, csv, json, importlib
 import numpy as np
 from PIL import Image
 import cv2
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import cross_val_score, StratifiedKFold
+from sklearn.model_selection import cross_val_score, StratifiedKFold, GroupKFold
 from sklearn.metrics import roc_auc_score
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -114,5 +117,50 @@ S["faces"]["single"] = dict(n_faces=len(one), n_images=len(one_img), chance=0.25
                             image_any_hit=round(float(np.mean([any(f["hit"] for f in v) for v in one_img.values()])), 3),
                             by_person={a: dict(n=sum(conf[a].values()), hit=round(conf[a][a] / max(1, sum(conf[a].values())), 3)) for a in NAMES},
                             confusion=conf)
+# ── 판별기 2판 ──
+def crops_of(path):
+    im = Image.open(path).convert("RGB"); g = cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2GRAY)
+    out = []
+    for x, y_, ww, hh in casc.detectMultiScale(cv2.equalizeHist(g), 1.1, 5, minSize=(48, 48)):
+        p = int(ww * 0.25); out.append(im.crop((max(0, x - p), max(0, y_ - int(hh * 0.45)), min(im.width, x + ww + p), min(im.height, y_ + hh + int(hh * 0.15)))))
+    return out
+
+
+def hair(c):
+    """얼굴 사진 위쪽(머리카락 쪽) 색 묶음: 색상 12 × 밝기 4, 채도로 무게"""
+    a = np.asarray(c.resize((fe.N, fe.N), Image.BOX).convert("HSV"), dtype=np.float64)[:16] / 255
+    h = np.histogram2d(a[..., 0].ravel(), a[..., 2].ravel(), bins=(12, 4), range=((0, 1), (0, 1)), weights=0.2 + a[..., 1].ravel())[0].ravel()
+    return h / h.sum()
+
+
+def feat2(cs):
+    A = np.array([np.asarray(c.resize((fe.N, fe.N), Image.BOX), dtype=np.float64).reshape(-1) / 255 for c in cs])
+    return fe.encode(A, mean, comp), np.array([hair(c) for c in cs])
+
+
+real_c = [Image.open(os.path.join(ROOT, "assets", "faces", f)).convert("RGB") for f in fnames]
+gen_c, yg, grp = [], [], []
+for ep in EPS:
+    items = json.load(open(os.path.join(ROOT, "docs", "image_requests", ep, "items.json"), encoding="utf-8")); A = {x["key"]: x for x in items}
+    for it in items:
+        ch = [c for c in (it.get("chars") or A.get(it.get("b_of") or "", {}).get("chars") or []) if c in NAMES]
+        pth = os.path.join(ROOT, "assets", "img", ep, it["key"] + ".webp")
+        if len(ch) != 1 or not os.path.exists(pth):
+            continue
+        cs = crops_of(pth)
+        if len(cs) == 1:
+            gen_c.append(cs[0]); yg.append(NAMES.index(ch[0])); grp.append(ep + "/" + it["key"])
+yg = np.array(yg)
+Zr, Hr = feat2(real_c); Zg, Hg = feat2(gen_c)
+p1 = clf.predict(Zg)                                              # 1판 그대로
+sz, sh = Zr.std(), Hr.std()
+F2r, F2g = np.hstack([Zr / sz, Hr / sh]), np.hstack([Zg / sz, Hg / sh])
+p2 = np.zeros(len(yg), int)
+for tr, te in GroupKFold(5).split(F2g, yg, grp):
+    m2 = LogisticRegression(max_iter=5000, class_weight="balanced").fit(np.vstack([F2r, F2g[tr]]), np.r_[y, yg[tr]]); p2[te] = m2.predict(F2g[te])
+per = lambda pr: {n: dict(n=int((yg == i).sum()), hit=round(float((pr[yg == i] == i).mean()), 3) if (yg == i).any() else None) for i, n in enumerate(NAMES)}
+S["judge2"] = dict(n_clean=int(len(yg)), v1_hit=round(float((p1 == yg).mean()), 3), v1_by=per(p1), v1_haru_as_moa=int(((yg == 0) & (p1 == 2)).sum()),
+                   v2_hit=round(float((p2 == yg).mean()), 3), v2_by=per(p2),
+                   multi_face_share=round(float(np.mean([len(v) > 1 for v in one_img.values()])), 3))
 json.dump(S, open(os.path.join(OUT, "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(S, ensure_ascii=False, indent=1))

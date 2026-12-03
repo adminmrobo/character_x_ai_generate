@@ -158,10 +158,17 @@ def main():
         from openai import OpenAI
         client = OpenAI(timeout=300)
     log = Log(os.path.join(d, "log.csv"))
-    first = [j for j in todo if not j.get("after")]
-    second = [j for j in todo if j.get("after")]   # B 그림은 A 그림이 나온 뒤에
+    # 앞 그림(after)이 있어야 그릴 수 있는 그림은 앞 그림이 나온 뒤에 — 여러 세대로 이어진 사슬도 한 번 실행으로 끝까지
+    allj = {j["key"]: j for j in jobs}
+
+    def depth(j, seen=()):
+        a = j.get("after")
+        return 0 if not a or a not in allj or a in seen else 1 + depth(allj[a], seen + (j["key"],))
+    levels = {}
+    for j in todo:
+        levels.setdefault(depth(j), []).append(j)
     spent, n = 0.0, {"완료": 0, "막힘": 0, "오류": 0, "건너뜀": 0, "있음": 0}
-    for batch in (first, second):
+    for batch in (levels[k] for k in sorted(levels)):
         with ThreadPoolExecutor(max_workers=max(1, a.workers)) as ex:
             futs = [ex.submit(run_one, client, a, d, j, log) for j in batch]
             for f in as_completed(futs):

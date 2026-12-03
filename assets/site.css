@@ -128,3 +128,5 @@ nav.top .pgrp{gap:6px;align-items:center;padding:0 6px}nav.top .pgrp i{font-styl
 .journey .js{font-size:11px;fill:#6b6f80}.journey .je{font-size:10.5px;fill:#9aa0b3}.journey .joff{fill:#f4f5f9;stroke:#d9dce6}.journey .jon{fill:#7a3fd6;stroke:#5b2aa8}
 .journey rect.jon + text + text,.journey rect.jon + text + text + text{fill:#efe6ff}
 .osec{border-top:3px solid #efe6ff;margin-top:28px;padding-top:4px}.box.lived{border-left:4px solid #0b7a86;background:#f2fbfc}.box.lived .grid2 figure{margin:0}
+.epbar{background:#f7f5fc;border-bottom:1px solid var(--line);font-size:.86rem}.epbar .wrap{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;padding:5px 12px;align-items:center;white-space:nowrap}
+.epbar i{font-style:normal;color:#7a3fd6;font-weight:700;margin:0 4px 0 10px}.epbar i:first-child{margin-left:0}.epbar a{padding:2px 8px;border-radius:12px;color:#3d3d52;text-decoration:none}.epbar a.on{background:#7a3fd6;color:#fff}

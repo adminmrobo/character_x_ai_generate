@@ -92,13 +92,13 @@ def relabel(t, mp):
     return _ONE.sub(lambda m: lab(int(m.group(1))) if int(m.group(1)) in mp else m.group(0), t)
 
 
-def nav(ep, BIG, cur):
+def nav(ep, BIG, cur, bar=True):
     up = "../"
     it = [f'<b>{E(ep["track_name"])} {ep["no"]}</b>', f'<a href="index.html" class="{"on" if cur == "index" else ""}">목차</a>']
     for g, b in enumerate(BIG, 1):
         it.append(f'<a href="part{g}.html" class="{"on" if cur == g else ""}">{g}&#xBD80; {E(b["short"])}</a>')
     it.append(f'<a href="{up}index.html">트랙 목차</a>')
-    return '<nav class="top"><div class="wrap">' + "".join(it) + "</div></nav>"
+    return '<nav class="top"><div class="wrap">' + "".join(it) + "</div></nav>" + (SB.epbar(ep) if bar else "")
 
 
 def math_box(m):
@@ -210,7 +210,7 @@ def big_page(ep, g, B, BIG):
 
 def index_big(ep, BIG, EPX):
     old = relabel(SB.index_page(ep), labmap(ep, BIG))
-    nv = nav(ep, BIG, "index")
+    nv = nav(ep, BIG, "index", bar=False)
     old = re.sub(r'<nav class="top">.*?</nav>', nv, old, count=1, flags=re.S)
     cards = []
     for g, b in enumerate(BIG, 1):

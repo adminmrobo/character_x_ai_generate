@@ -43,10 +43,36 @@ def relabel(html_text, n):
     return _PRE.sub(f, html_text)
 
 
+EPLIST = []   # [(짧은 이름, 폴더, 그룹 이름)] — build.py가 채운다. 비어 있으면 편 바꾸기 줄을 그리지 않는다
+
+
+def epbar(ep, up="../"):
+    """모든 편으로 가는 둘째 줄 메뉴 — 지금 편은 진하게"""
+    if not EPLIST:
+        return ""
+    out, last = [], None
+    for name, d, grp in EPLIST:
+        if grp != last:
+            out.append(f'<i>{E(grp)}</i>'); last = grp
+        on = "on" if d == ep.get("dir") else ""
+        out.append(f'<a href="{up}{d}/index.html" class="{on}">{E(name)}</a>')
+    return ('<div class="epbar"><div class="wrap">' + "".join(out) + "</div></div>"
+            "<script>document.querySelectorAll('nav.top a.on,.epbar a.on').forEach(function(e){var w=e.parentNode;if(w.scrollWidth>w.clientWidth)w.scrollLeft=e.offsetLeft-w.clientWidth/2+e.offsetWidth/2})</script>")
+
+
+def short_title(p):
+    return p.get("short") or p["title"].split(" — ")[0]
+
+
 def topnav(ep, cur, depth):
     up = "../" * depth
     items = [f'<b>{E(ep["track_name"])} {ep["no"]}</b>', f'<a href="index.html" class="{"on" if cur == "index" else ""}">목차</a>']
     n = len(ep["parts"])
+    if not ep.get("pair_parts"):                        # 부마다 번호와 짧은 제목
+        for i, p in enumerate(ep["parts"], 1):
+            items.append(f'<a href="p{i}.html" class="{"on" if cur == i else ""}">{i}&#xBD80; {E(short_title(p))}</a>')
+        items.append(f'<a href="{up}index.html">트랙 목차</a>')
+        return '<nav class="top"><div class="wrap">' + "".join(items) + "</div></nav>" + epbar(ep, up)
     for g in range(1, ngroups(n) + 1):                 # 두 부씩 묶어 큰 부 하나로 보인다
         ks = [k for k in (2 * g - 1, 2 * g) if k <= n]
         on = "on" if cur in ks else ""
@@ -55,7 +81,7 @@ def topnav(ep, cur, depth):
         else:
             items.append(f'<span class="pgrp {on}"><i>{g}&#xBD80;</i><a href="p{ks[0]}.html" class="{"on" if cur == ks[0] else ""}">{g}.1</a><a href="p{ks[1]}.html" class="{"on" if cur == ks[1] else ""}">{g}.2</a></span>')
     items.append(f'<a href="{up}index.html">트랙 목차</a>')
-    return '<nav class="top"><div class="wrap">' + "".join(items) + "</div></nav>"
+    return '<nav class="top"><div class="wrap">' + "".join(items) + "</div></nav>" + epbar(ep, up)
 
 
 # 대화 표정 그림 — assets/chars/<인물>_<표정>.webp (fruitfly-lab-expressions 표정, 작화 선생님은 설정 시트에서 자른 얼굴)
@@ -412,10 +438,13 @@ def index_page(ep):
         h.append('<h2>전체 흐름 — 1부부터 ' + str(len(ep["flow"])) + '부까지 이어지는 순서</h2><table><tr><th>부</th><th>질문</th><th>알게 된 것</th><th>그래서 다음 부에서</th></tr>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td></tr>" for a, b, c, d in ep["flow"]) + "</table>")
     _n = len(ep["parts"])
     _g = []
-    for g in range(1, ngroups(_n) + 1):
+    if not ep.get("pair_parts"):
+        h.append(f'<h2>부 목록 — {_n}&#xBD80;</h2><div class="parts">' + "".join(f'<a href="p{k}.html"><b>{k}&#xBD80; · {E(p["title"])}</b><span>{E(p["sub"])}</span></a>' for k, p in enumerate(ep["parts"], 1)) + "</div>")
+    for g in (range(1, ngroups(_n) + 1) if ep.get("pair_parts") else []):
         ks = [k for k in (2 * g - 1, 2 * g) if k <= _n]
         _g.append(f'<div class="pgroup"><h3>{g}&#xBD80;</h3><div class="parts">' + "".join(f'<a href="p{k}.html"><b>{plabel(k, _n)}부 · {E(ep["parts"][k-1]["title"])}</b><span>{E(ep["parts"][k-1]["sub"])}</span></a>' for k in ks) + "</div></div>")
-    h.append(f'<h2>부 목록 — 큰 부 {ngroups(_n)}개, 작은 부 {_n}개</h2><p class="small">두 작은 부가 한 큰 부를 이룹니다(예: 1.1부 · 1.2부 = 1&#xBD80;). 앞 작은 부에서 원리를 보고, 뒤 작은 부에서 이어서 씁니다.</p>' + "".join(_g))
+    if ep.get("pair_parts"):
+        h.append(f'<h2>부 목록 — 큰 부 {ngroups(_n)}개, 작은 부 {_n}개</h2><p class="small">두 작은 부가 한 큰 부를 이룹니다(예: 1.1부 · 1.2부 = 1&#xBD80;). 앞 작은 부에서 원리를 보고, 뒤 작은 부에서 이어서 씁니다.</p>' + "".join(_g))
     h.append('<h2>자료</h2><table><tr><th>자료</th><th>쓰는 곳</th></tr>' + "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in ep["data_table"]) + "</table>")
     if ep.get("gallery_cats"):
         used = set(ep.get("moved") or {})        # 빈자리에 옮겨 쓴 그림도 갤러리에는 그대로 남긴다
@@ -471,7 +500,7 @@ def build(ep, root):
                 x = pool.pop(0); IMG["fill"][k] = (x["key"], x["alt"])
     out = os.path.join(root, ep["dir"])
     os.makedirs(out, exist_ok=True)
-    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(relabel(index_page(ep), len(ep["parts"])))
+    open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(relabel(index_page(ep), len(ep["parts"])) if ep.get("pair_parts") else index_page(ep))
     for i, p in enumerate(ep["parts"], 1):
-        open(os.path.join(out, f"p{i}.html"), "w", encoding="utf-8").write(relabel(part_page(ep, i, p), len(ep["parts"])))
+        open(os.path.join(out, f"p{i}.html"), "w", encoding="utf-8").write(relabel(part_page(ep, i, p), len(ep["parts"])) if ep.get("pair_parts") else part_page(ep, i, p))
     return out

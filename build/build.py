@@ -24,6 +24,9 @@ for ep in [G0, G1, G2, G3, G4, G5]:            # 부마다 학습 목표 · 낱�
             p["points"] = b["words"]; p["quiz"] = b["quiz"]
             p["body"] = {k: (v[0], v[1], v[2] if len(v) > 2 else None) for k, v in b["body"].items()}
 from big_builder import build_big
+import site_builder as _SB
+_SB.EPLIST = [("0 규칙", "00_rule", "본편"), ("1 얼굴 엔진", "01_unsupervised", "본편"), ("2 이름표 · 노이즈", "02_supervised", "본편"), ("3 고쳐 그리기", "03_reinforcement", "본편"),
+              ("4 제작 에이전트", "04_agent", "본편"), ("5 자기 개선", "05_self_improve", "본편"), ("1 멈출 곳", "06_limit", "특별편"), ("2 피규어", "07_figure", "특별편"), ("3 게임 에셋", "08_game", "특별편")]
 import big_g01, big_g23, big_g45
 BIGS = {**big_g01.BIG, **big_g23.BIG, **big_g45.BIG}
 EPXS = {**big_g01.EPX, **big_g23.EPX, **big_g45.EPX}
@@ -71,16 +74,26 @@ LIMIT = ('<h2 id="limit">리미터 — 생성은 여기까지</h2>'
            '<p><b>안쪽(싣는다)</b> — 지금 갤러리에 실린 그림 수준까지. 참고 그림의 구도·자세·옷차림을 따라가 제복처럼 보이는 차림, 소품으로 든 칼·총, 몸선이 보이는 옷이 나온 그림도 여기에 든다.</p>'
            '<p><b>바깥(만들지 않는다)</b> — 이보다 노출이 많거나 성적인 그림, 실존 인물로 보이는 사진, 실제 상표·로고가 든 그림. 이번에 만든 것 가운데 실사 인물 2장과 로고 1장은 싣지 않고 다시 만든다.</p>'
            '<p class="small">요청할 때 쓰는 GPT 이미지 API의 검열(moderation)은 낮춰 두었다. 그래서 리미터는 도구가 아니라 연구실이 결과를 보고 지킨다.</p></div>')
-h = [head("생성편 · 그리는 손 — 캐릭터 × 인공지능", 0, []), '<main class="wrap">' + TRACK_COVER + '<span class="tag make">생성편 · 그리는 손</span>',
+h = [head("생성편 · 그리는 손 — 캐릭터 × 인공지능", 0, []),
+     '<nav class="top"><div class="wrap"><b>생성편</b><a href="#eps">편 목록</a><a href="#journey">전체 지도</a><a href="#limit">리미터</a><a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편</a><a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a></div></nav>'
+     + _SB.epbar({"dir": ""}, up=""),
+     '<main class="wrap">' + TRACK_COVER + '<span class="tag make">생성편 · 그리는 손</span>',
      '<h1>줄이고, 되살리고, 그린다</h1><p class="kicker">캐릭터 × 인공지능 — 인공지능 알고리즘으로 캐릭터 그림을 그리고 고치는 일</p>', f'<p class="by">{AUTHOR}</p>',
      '<div class="three"><h3>처음 오신 분께 — 세 줄 요약</h3><ol><li>생성편은 AI가 캐릭터 그림을 <b>만드는</b> 방법을, 사람이 쓴 규칙(0편)에서 스스로 고치는 엔진(5편)까지 AI가 실제로 배우는 순서대로 따라갑니다.</li>'
      '<li>편마다 페이지 안에서 작은 엔진을 직접 돌려 숫자로 확인하고, 같은 원리가 큰 그림 도구(GPT 이미지 등) 안에서 어떻게 쓰이는지 실제 그림으로 봅니다.</li>'
      '<li>분류편(그림을 가르는 눈)과 짝을 이룹니다. 같은 번호를 분류 → 생성 순서로 번갈아 읽으면 가장 쉽습니다. 특별편 셋은 본편 뒤에 읽습니다.</li></ol></div>',
+     '<h2 id="eps">편 목록</h2><h3>본편 — 생성 0~5 (편마다 2부)</h3><div class="parts">' + "".join(f'<a href="{u}"><b>생성 {n} · {E(t)}</b><span>1부 · 2부 — 원리 → 실제 도구 안에서 → 겪은 일 → 해 보기</span></a>' for n, t, u in rows[:6]) + '</div>'
+     '<h3>특별편 — 본편을 다 읽은 뒤 (편마다 5부)</h3><div class="parts">' + "".join(f'<a href="{u}"><b>{n} · {E(t)}</b><span>본편의 원리를 실제 작업에 써 보는 편</span></a>' for n, t, u in rows[6:]) + '</div>',
      '<h2>읽는 순서</h2><p>분류 0 → 생성 0 → 분류 1 → 생성 1 → … → 분류 5 → 생성 5 → 특별 1(멈출 곳) → 특별 2(피규어) → 특별 3(게임 에셋). 생성편 0~5는 편마다 두 부로 되어 있고, 한 부는 40~60분이면 읽고 실험까지 할 수 있습니다. 부마다 <b>원리 → 실제 도구 안에서 → 실제로 겪은 일 → 해 보기</b> 순서이고, 맨 위의 <b>프롬프트 한 줄의 여행</b> 그림이 그 부가 큰 그림 도구의 어디를 다루는지 보여 줍니다. '
      '<a href="https://adminmrobo.github.io/character_x_ai/">시리즈 첫 화면</a> · <a href="https://adminmrobo.github.io/character_x_ai_classify/">분류편</a></p>',
      '<h2 id="journey">프롬프트 한 줄의 여행 — 생성편 전체 지도</h2><p>큰 그림 도구에 문장 한 줄을 넣으면 그림이 나오기까지 위 줄의 단계를 거치고, 도구는 그 전에 아래 줄의 단계를 미리 배워 둡니다. 생성편 0~5는 상자 하나하나를 작은 엔진으로 직접 만들어 보고, 실제 도구에서는 어떻게 하는지 이어서 설명합니다. 상자 아래의 편 번호를 따라가세요.</p>'
      + '<div class="jwrap">' + big_builder.journey_svg("wtndczprf") + '</div><p class="small">공개 논문에 나온 널리 쓰이는 짜임(잠재 확산)을 기준으로 그렸습니다. GPT 이미지 모델처럼 내부를 공개하지 않은 도구는 다를 수 있습니다.</p>',
-     '<h2>편 목록</h2><div class="parts">' + "".join((f'<a href="{u}"><b>{n}편 · {E(t)}</b><span>열기</span></a>' if u else f'<a><b>{n}편 · {E(t)}</b><span>제작 예정</span></a>') for n, t, u in rows) + '</div>', LIMIT,
+     LIMIT,
      '</main></body></html>']
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write("".join(h))
 print("built")
+# 빌드가 지운 지식 색인과 외국어판 언어 고르기를 다시 덧붙인다(ahnboat_translations가 덧붙인 것)
+import subprocess as _sp
+for _cmd in (["kg/reapply.py", ROOT], ["tools/reapply_i18n.py"]):
+    if os.path.exists(os.path.join(ROOT, _cmd[0])):
+        _r = _sp.run([sys.executable, os.path.join(ROOT, _cmd[0])] + _cmd[1:], capture_output=True, text=True); print(_r.stdout.strip()[-120:])

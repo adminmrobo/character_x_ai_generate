@@ -24,13 +24,18 @@ JOURNEY = [
 ]
 
 
+JT = dict(make='그림을 만들 때 — "하루, 분홍 머리, 번 두 개, 연구실에서 웃는다"', learn="도구가 배울 때 — 수많은 그림과 설명으로 미리",
+          mid="↑ 배운 결과(엔진·인코더·점수 모델)를 만들 때 꺼내 쓴다", name="프롬프트 한 줄의 여행",
+          note="진한 상자가 이 부에서 다루는 곳입니다. 위 줄은 그림 한 장을 만들 때마다 일어나는 일, 아래 줄은 도구를 만들 때 미리 배워 두는 일입니다. 큰 도구마다 실제 짜임은 다르고, 일부는 공개되지 않았습니다. 이 그림은 공개 논문에 나온 널리 쓰이는 짜임을 기준으로 합니다.")
+
+
 def journey_svg(active):
     """active: 강조할 단계 글자들(예: 'tn')"""
     W, bw, bh, gap = 960, 172, 70, 15
     out = [f'<svg viewBox="0 0 {W} 270" class="journey" role="img" aria-label="프롬프트 한 줄이 그림이 되기까지: 만들 때와 배울 때">']
     out.append('<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8a8fa3"/></marker></defs>')
-    out.append('<text x="8" y="22" class="jt">그림을 만들 때 — "하루, 분홍 머리, 번 두 개, 연구실에서 웃는다"</text>')
-    out.append('<text x="8" y="160" class="jt">도구가 배울 때 — 수많은 그림과 설명으로 미리</text>')
+    out.append(f'<text x="8" y="22" class="jt">{E(JT["make"])}</text>')
+    out.append(f'<text x="8" y="160" class="jt">{E(JT["learn"])}</text>')
     rows = {"make": [j for j in JOURNEY if j[0] == "make"], "learn": [j for j in JOURNEY if j[0] == "learn"]}
     for r, (row, y) in enumerate((("make", 34), ("learn", 172))):
         xs = rows[row]
@@ -44,7 +49,7 @@ def journey_svg(active):
             out.append(f'<text x="{x + bw / 2:.0f}" y="{y + 61}" text-anchor="middle" class="je">{ep}</text>')
             if k:
                 out.append(f'<line x1="{x - gap + 1:.0f}" y1="{y + bh / 2}" x2="{x - 2:.0f}" y2="{y + bh / 2}" stroke="#8a8fa3" stroke-width="2" marker-end="url(#ar)"/>')
-    out.append('<text x="480" y="136" text-anchor="middle" class="js">↑ 배운 결과(엔진·인코더·점수 모델)를 만들 때 꺼내 쓴다</text>')
+    out.append(f'<text x="480" y="136" text-anchor="middle" class="js">{E(JT["mid"])}</text>')
     out.append("</svg>")
     return "".join(out)
 
@@ -58,6 +63,7 @@ _PAIR = re.compile(r"(?<![\d.\w])(\d{1,2})([·~,–-])(\d{1,2})부(?![터분족]
 _ONE = re.compile(r"(?<![\d.\w])(\d{1,2})부(?![터분족])")
 
 
+TRACK = "생성"   # 이 저장소의 트랙 이름(다른 편을 가리키는 'N부'를 이 트랙 지도로 바꿀 때)
 ALL = {}   # 생성편 번호 → labmap (다른 편을 가리키는 'N부'용, build.py가 채운다)
 _XREF = re.compile(r"(생성|분류)(편)? ?(\d)(의|편)? ?(\d{1,2})부(?![터분족])")
 
@@ -67,7 +73,7 @@ def relabel(t, mp):
     def xref(m):
         tr, no, k = m.group(1), int(m.group(3)), int(m.group(5))
         head = m.group(1) + (m.group(2) or "") + " " + m.group(3) + (m.group(4) or "") + " "
-        if tr == "생성" and no in ALL and k in ALL[no]:
+        if tr == TRACK and no in ALL and k in ALL[no]:
             g, c = ALL[no][k]
             return f"{head}{g}&#xBD80; {c}"
         return f"{head}{k}&#xBD80;"                 # 분류편 등은 그대로 두되 다시 바뀌지 않게
@@ -162,10 +168,10 @@ def big_page(ep, g, B, BIG):
     h.append('<div class="goals"><h3>학습 목표 — 이 부를 마치면 할 수 있는 것</h3><ol>' + "".join(f'<li>{E(a)} <a href="#{c}" class="small">확인: {E(d)}</a></li>' for a, c, d in B["goals"]) + "</ol></div>")
     secs = [(i, ep["parts"][i - 1]) for i in B["olds"]]
     h.append('<nav class="toc"><b>이 부의 차례</b> ' + " · ".join(f'<a href="#sec{i}">{CIRC[k]} {E(p["title"])}</a>' for k, (i, p) in enumerate(secs))
-             + ' · <a href="#tool">실제 도구 안에서</a> · <a href="#lived">실제로 겪은 일</a> · <a href="#make">해 보기</a> · <a href="#quiz">퀴즈</a></nav>')
+             + f' · <a href="#journey">{E(JT["name"])}</a> · <a href="#tool">실제 도구 안에서</a> · <a href="#lived">실제로 겪은 일</a> · <a href="#make">해 보기</a> · <a href="#quiz">퀴즈</a></nav>')
     h.append(f'<h2 id="task">오늘의 과제</h2>{talk(B["talk"])}')
-    h.append(f'<h2 id="journey">프롬프트 한 줄의 여행 — 이 부는 어디인가</h2><p>{E(B["journey_note"])}</p><div class="jwrap">{journey_svg(B["journey"])}</div>'
-             '<p class="small">진한 상자가 이 부에서 다루는 곳입니다. 위 줄은 그림 한 장을 만들 때마다 일어나는 일, 아래 줄은 도구를 만들 때 미리 배워 두는 일입니다. 큰 도구마다 실제 짜임은 다르고, 일부는 공개되지 않았습니다. 이 그림은 공개 논문에 나온 널리 쓰이는 짜임을 기준으로 합니다.</p>')
+    h.append(f'<h2 id="journey">{E(JT["name"])} — 이 부는 어디인가</h2><p>{E(B["journey_note"])}</p><div class="jwrap">{journey_svg(B["journey"])}</div>'
+             f'<p class="small">{E(JT["note"])}</p>')
     words, seen = [], set()
     for w in B.get("words", []) + [(a, relabel(b, MP)) for i, p in secs for a, b in (p.get("points") or [])]:
         if w[0] not in seen:
@@ -184,7 +190,7 @@ def big_page(ep, g, B, BIG):
         h.append('<table><tr>' + "".join(f"<th>{E(c)}</th>" for c in T["table"][0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{E(c)}</td>" for c in r) + "</tr>" for r in T["table"][1:]) + "</table>")
     if T.get("caution"):
         h.append(f'<div class="box caution"><h4>주의할 점</h4><p>{E(T["caution"])}</p></div>')
-    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈의 그림을 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요.</p>'
+    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈를 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요.</p>'
              + "".join(lived_box(ep, L) for L in B["lived"]))
     h.append('<h2 id="make">해 보기 — 원리 하나만 바꿔 그려 보기</h2><p>기준 그림을 첨부하고 A 프롬프트로 그린 뒤, 같은 대화에 B 문장을 이어 넣어 원리 하나만 바꿨을 때의 결과입니다. 프롬프트 원문은 펼쳐 볼 수 있습니다. 같은 대화에서 차이가 약하면 새 대화에서 처음부터 만들어 보세요.</p>'
              + make_compact(ep, B["olds"]))
@@ -239,5 +245,5 @@ def build_big(ep, root, BIG, EPX):
         open(os.path.join(d, f"part{g}.html"), "w", encoding="utf-8").write(big_page(ep, g, B, BIG))
     mp = labmap(ep, BIG)
     for i in range(1, len(ep["parts"]) + 1):
-        open(os.path.join(d, f"p{i}.html"), "w", encoding="utf-8").write(redirect(f"part{mp[i]}.html#sec{i}"))
+        open(os.path.join(d, f"p{i}.html"), "w", encoding="utf-8").write(redirect(f"part{mp[i][0]}.html#sec{i}"))
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(index_big(ep, BIG, EPX))

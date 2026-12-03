@@ -1,0 +1,126 @@
+{
+ "judge": {
+  "n_faces": 550,
+  "cv5": [
+   0.973,
+   0.964,
+   0.982,
+   0.945,
+   0.982
+  ],
+  "cv5_mean": 0.969,
+  "per_person": {
+   "haru": 176,
+   "sia": 186,
+   "moa": 175,
+   "doctor": 13
+  }
+ },
+ "pairs": {
+  "n": 80,
+  "groups": {
+   "same": {
+    "n": 30,
+    "mean": 0.014,
+    "median": 0.0106
+   },
+   "slight": {
+    "n": 4,
+    "mean": 0.0166,
+    "median": 0.0169
+   },
+   "changed": {
+    "n": 46,
+    "mean": 0.0366,
+    "median": 0.0267
+   }
+  },
+  "auroc_same_vs_changed": 0.795,
+  "best_threshold": 0.0122,
+  "agree_at_best": 0.776
+ },
+ "faces": {
+  "n_faces": 1605,
+  "n_images": 509,
+  "hit_rate": 0.773,
+  "hit_rate_confident": 0.803,
+  "n_confident": 1369,
+  "by_ep": {
+   "g0": {
+    "n": 362,
+    "hit": 0.773
+   },
+   "g1": {
+    "n": 329,
+    "hit": 0.857
+   },
+   "g2": {
+    "n": 249,
+    "hit": 0.707
+   },
+   "g3": {
+    "n": 170,
+    "hit": 0.847
+   },
+   "g4": {
+    "n": 192,
+    "hit": 0.755
+   },
+   "g5": {
+    "n": 303,
+    "hit": 0.706
+   }
+  },
+  "single": {
+   "n_faces": 878,
+   "n_images": 349,
+   "chance": 0.25,
+   "face_hit": 0.71,
+   "image_any_hit": 0.865,
+   "by_person": {
+    "haru": {
+     "n": 328,
+     "hit": 0.561
+    },
+    "sia": {
+     "n": 297,
+     "hit": 0.694
+    },
+    "moa": {
+     "n": 237,
+     "hit": 0.983
+    },
+    "doctor": {
+     "n": 16,
+     "hit": 0.0
+    }
+   },
+   "confusion": {
+    "haru": {
+     "haru": 184,
+     "sia": 2,
+     "moa": 137,
+     "doctor": 5
+    },
+    "sia": {
+     "haru": 13,
+     "sia": 206,
+     "moa": 70,
+     "doctor": 8
+    },
+    "moa": {
+     "haru": 0,
+     "sia": 0,
+     "moa": 233,
+     "doctor": 4
+    },
+    "doctor": {
+     "haru": 0,
+     "sia": 0,
+     "moa": 16,
+     "doctor": 0
+    }
+   }
+  }
+ }
+}

@@ -32,7 +32,7 @@ JT = dict(make='그림을 만들 때 — "하루, 분홍 머리, 번 두 개, �
 # 근거 표시 (2026-12-03 이론 보강) — 문장이 어디에 기대는지 밝힌다
 EVK = [("paper", "논문", "공개 연구에 근거합니다. 출처는 바닥글과 서지 꾸러미에 있습니다."),
        ("repro", "재현", "이 페이지의 작은 엔진으로 저자가 실제로 돌려 얻은 결과입니다."),
-       ("meas", "측정", "실제 생성 도구에서 같은 조건을 여러 번 되풀이해 잰 값입니다(표본 수 n을 함께 적습니다)."),
+       ("meas", "측정", "실제 생성 도구가 만든 그림 여러 장을 같은 방법으로 재어 센 값입니다(표본 수 n을 함께 적습니다). 재는 방법과 자료는 docs/scorecard에 있습니다."),
        ("obs", "관찰 1회", "실제 생성 도구로 한 번 만들어 눈으로 본 결과입니다. 다시 만들면 달라질 수 있습니다."),
        ("ex", "예시값", "계산 방법을 보이려고 고른 숫자이거나, 모의 실험에서 정해 둔 값입니다."),
        ("meta", "비유", "이해를 돕는 빗댐입니다. 실제 기법과 같은 것이 아닙니다.")]
@@ -159,11 +159,15 @@ def old_section(ep, i, p, n):
 
 def lived_box(ep, L):
     items = {x["key"]: x for x in (ep.get("items") or [])}
-    h = [f'<div class="box lived"><h4>실제로 겪은 일 — {E(L["title"])} {ev(*(L.get("ev") or ("obs",)))}</h4>']
+    h = [f'<div class="box lived"><h4>실제로 겪은 일 — {E(L["title"])} {ev(*(L.get("ev") or ("obs",)), n=L.get("n"))}</h4>']
     if L.get("b"):
         b = items[L["b"]]; a = items[b["b_of"]]
         h.append('<div class="grid2">' + img_slot(a["key"], "A · " + a["alt"], "A 결과") + img_slot(b["key"], "B · " + b["alt"], "B 결과") + "</div>")
-    h.append(f'<p><b>예상</b> — {E(L["expect"])}</p><p><b>실제 결과</b> — {E(L["result"])}</p><p><b>왜 그랬나(원리)</b> — {E(L["why"])}</p></div>')
+    h.append(f'<p><b>예상</b> — {E(L["expect"])}</p><p><b>실제 결과</b> — {E(L["result"])}</p><p><b>왜 그랬나(원리)</b> — {E(L["why"])}</p>')
+    if L.get("measure"):
+        n, t = L["measure"]
+        h.append(f'<div class="measure"><p><b>숫자로 재 보면</b> {ev("meas", n=n)} — {E(t)}</p></div>')
+    h.append("</div>")
     return "".join(h)
 
 
@@ -218,7 +222,7 @@ def big_page(ep, g, B, BIG):
         h.append('<table><tr>' + "".join(f"<th>{E(c)}</th>" for c in T["table"][0]) + "</tr>" + "".join("<tr>" + "".join(f"<td>{E(c)}</td>" for c in r) + "</tr>" for r in T["table"][1:]) + "</table>")
     if T.get("caution"):
         h.append(f'<div class="box caution"><h4>주의할 점</h4><p>{E(T["caution"])}</p></div>')
-    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈를 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요. 그래서 이 상자들은 모두 〔관찰 1회〕입니다. 같은 조건을 여러 번 되풀이해 잰 결과는 〔측정 n=〕로 따로 싣습니다.</p>'
+    h.append('<h2 id="lived">실제로 겪은 일 — 이 시리즈를 만들며 본 것</h2><p class="small">이 시리즈의 그림은 모두 실제 생성 도구로 만들었습니다(2026년 12월, GPT 이미지 API · Genspark). 원리에서 예상한 것과 실제 결과를 나란히 적습니다. 결과는 매번 다를 수 있으니 직접 확인해 보세요. 그래서 이 상자들은 〔관찰 1회〕입니다. 그림 여러 장을 같은 방법으로 잰 결과는 〔측정 n=〕로 따로 표시합니다.</p>'
              + "".join(lived_box(ep, L) for L in B["lived"]))
     h.append('<h2 id="make">해 보기 — 원리 하나만 바꿔 그려 보기</h2><p>기준 그림을 첨부하고 A 프롬프트로 그린 뒤, 같은 대화에 B 문장을 이어 넣어 원리 하나만 바꿨을 때의 결과입니다. 프롬프트 원문은 펼쳐 볼 수 있습니다. 같은 대화에서 차이가 약하면 새 대화에서 처음부터 만들어 보세요.</p>'
              + make_compact(ep, B["olds"]))

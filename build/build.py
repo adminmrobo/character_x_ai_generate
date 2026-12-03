@@ -41,6 +41,27 @@ for _b in BIGS.values():
         for _m in _B.get("maths", []):
             if _m["title"].startswith(("나눠 맡으면 걸리는 시간", "새 자료를 섞으면 퍼짐이")):
                 _m["ev"] = ("ex",)                                    # 이 시리즈가 세운 단순 모형
+# 생성 채점표 1판(build/make_scorecard.py → docs/scorecard/summary.json) — 이미 실린 그림을 바꾸지 않고 잰 숫자
+import json as _json
+_SC = _json.load(open(os.path.join(ROOT, "docs", "scorecard", "summary.json"), encoding="utf-8"))
+_P, _J, _O = _SC["pairs"], _SC["judge"], _SC["faces"]["single"]
+_g = _P["groups"]
+_pc = lambda v: f"{v * 100:.1f}%"
+BIGS["g2"][0]["lived"][1]["measure"] = (_P["n"],
+    f"A·B 두 그림을 64×64로 줄여 픽셀마다 색 차이를 평균했습니다. 눈으로 '거의 같다'고 적은 {_g['same']['n']}쌍은 평균 {_g['same']['mean']:.3f}, "
+    f"'분명히 달라졌다'고 적은 {_g['changed']['n']}쌍은 평균 {_g['changed']['mean']:.3f}로 약 {_g['changed']['mean'] / _g['same']['mean']:.1f}배였습니다. "
+    f"이 차이 하나로 두 무리를 가르면 AUROC {_P['auroc_same_vs_changed']:.3f}입니다(1이면 완벽, 0.5면 동전 던지기). 차이 {_P['best_threshold']:.4f}를 문턱으로 삼으면 눈 판정과 {_pc(_P['agree_at_best'])}가 같았습니다. "
+    "눈 판정이 숫자와 대체로 맞지만, 픽셀 차이는 무엇이 바뀌었는지는 모릅니다. 작은 물건 하나가 바뀌면 숫자도 작습니다. 각 쌍은 한 번씩만 만든 그림이라, 같은 B 문장을 다시 넣었을 때 얼마나 흔들리는지는 아직 재지 않았습니다.")
+_bp = _O["by_person"]
+BIGS["g2"][0]["lived"].append(dict(
+    title="실제 얼굴에서 잘 맞히던 판별기가 생성 그림에서는 한쪽으로 쏠렸다", ev=("meas",), n=_O["n_faces"],
+    expect=f"실제 얼굴 {_J['n_faces']}장에서 5겹 교차 검증 정확도 {_pc(_J['cv5_mean'])}인 얼굴 판별기(① 절)이니, 생성편 그림 속 인물도 잘 맞힐 것이다.",
+    result=(f"한 인물만 요청한 그림 {_O['n_images']}장에서 찾은 얼굴 {_O['n_faces']}개 가운데 {_pc(_O['face_hit'])}를 요청한 인물로 맞혔습니다(우연히 맞힐 확률은 25%). "
+            f"인물별로는 모아 {_pc(_bp['moa']['hit'])}, 시아 {_pc(_bp['sia']['hit'])}, 하루 {_pc(_bp['haru']['hit'])}, 박사 {_pc(_bp['doctor']['hit'])}({_bp['doctor']['n']}개)였고, "
+            f"하루 얼굴 가운데 {_O['confusion']['haru']['moa']}개를 모아로 봤습니다."),
+    why=("판별기는 표정 라이브러리의 그림체로만 배웠습니다. 생성 도구가 그린 얼굴은 선과 색칠이 달라서, 숫자가 배운 자리에서 벗어나 한 인물(모아) 쪽으로 쏠립니다(자료의 분포가 바뀌는 문제). "
+         f"박사는 배운 얼굴이 {_J['per_person']['doctor']}장뿐이라 한 번도 맞히지 못했습니다. 그래서 이 판별기로 '닮음'을 채점하려면 채점기부터 검수해야 합니다. "
+         "생성 그림에 이름표를 붙여 다시 배우거나, 분류편 2의 더 큰 특징(ResNet-50)을 쓰는 것이 다음 순서입니다. 얼굴 찾기는 만화 얼굴 검출기(lbpcascade_animeface)로 했고, 얼굴이 아닌 곳을 얼굴로 잘못 찾은 경우도 섞여 있습니다.")))
 for _s, _b in BIGS.items():
     big_builder.ALL[int(_s[1:])] = big_builder.labmap(None, _b)
 # 필살기 애니메이션 — 모션 라이브러리 공식 프레임(fruitfly-lab-expressions/motions.html)

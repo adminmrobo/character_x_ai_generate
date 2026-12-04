@@ -64,11 +64,7 @@ BIGS["g2"][0]["lived"].append(dict(
          f"박사는 시험할 얼굴이 {_J2['v2_by']['doctor']['n']}개뿐이라 아직 채점할 수 없습니다. 얼굴 찾기는 만화 얼굴 검출기(lbpcascade_animeface)로 했습니다.")))
 for _s, _b in BIGS.items():
     big_builder.ALL[int(_s[1:])] = big_builder.labmap(None, _b)
-# 필살기 애니메이션 — 모션 라이브러리 공식 프레임(fruitfly-lab-expressions/motions.html)
-FIN = {6: {1: "A5", 2: "S5", 3: "M5", 4: "A6,S6,M6", 5: "A10,S7,M7"}, 7: {1: "M6", 4: "A6,S5"}, 8: {5: "A5,S5,M5"}}
-for _ep, _n in ((G6, 6), (G7, 7), (G8, 8)):
-    for _k, _seq in FIN[_n].items():
-        _ep["parts"][_k - 1]["fin_anim"] = [("필살기 애니메이션 — 모션 라이브러리의 실제 기술 동작", _seq)]
+# 필살기 장면은 생성편 목차의 리미터에서 한 번만 보인다(특별편 1~3의 부마다 나오던 필살기 그림·애니메이션은 뺐다)
 for ep in [G0, G1, G2, G3, G4, G5, G6, G7, G8]:
     ep["gallery_note"] = NOTE
     ep["gallery_cats"] = ep["fill_empty"] = ep["slug"] in ("g0", "g1", "g2", "g3", "g4", "g5")
@@ -85,22 +81,23 @@ _lm = os.path.exists(os.path.join(ROOT, "assets", "img", "track", "limit_line.we
 LIMIT = ('<h2 id="limit">리미터 — 생성은 여기까지</h2>'
          + ('<figure class="pic"><img src="assets/img/track/limit_line.webp" alt="폭주한 초파리와 주판봇을 하루·시아·모아가 말아 쥔 스케치북으로 혼내려 하고, 박사와 평가단 X1·X2·X3가 뜯어말린다" loading="lazy"><figcaption>리미터를 넘으려는 초파리·주판봇과 말리는 연구실</figcaption></figure>'
             if _lm else '<div class="ph-img">그림 준비 중 · 목차 <code>limit_line</code><br>폭주한 초파리·주판봇을 하루·시아·모아가 혼내려 하고, 박사와 평가단이 뜯어말리는 장면</div>')
-         + talk([("fruitfly", "슬라이더를 끝까지 올리면 더 과감한 그림이 나와요! 조금만 더…!", "e07"),
-                 ("jupanbot", "계산해 보니 과감할수록 눈길 점수가 올라갑니다. 출력 중… 출력 중…", "e16"),
-                 ("haru", "거기까지! 스케치북 말아 쥐었어요.", "e10"),
-                 ("sia", "우리 얼굴로 그런 그림은 안 돼요.", "e13"),
-                 ("moa", "멈추라니까! 한 대만 맞자!", "e08"),
-                 ("doctor", "자, 자, 때리지는 말고요. X1·X2·X3도 붙잡아 주세요. 선은 여기서 정합니다. 지금 갤러리에 실린 그림까지가 리미터 안쪽이에요.", "e09"),
-                 ("jupanbot", "리미터 해제… 출력 백 장 더!", "e16"),
-                 ("haru", "말로는 안 되겠네요. 필살기 — 쌍둥이 번 회오리!", "e10"),
-                 ("sia", "먹선 일격.", "e13"),
-                 ("moa", "리본 폭풍!", "e08")], up="")
+         + talk([("fruitfly", "슬라이더를 끝까지 올리면 더 과감한 그림이 나와요! 조금만 더…!", "e19"),
+                 ("jupanbot", "계산해 보니 과감할수록 눈길 점수가 올라갑니다. 출력 중… 출력 중…", "e19"),
+                 ("haru", "거기까지! 스케치북 말아 쥐었어요.", "e03"),
+                 ("sia", "우리 얼굴로 그런 그림은 안 돼요.", "e06"),
+                 ("moa", "멈추라니까! 한 대만 맞자!", "e22"),
+                 ("doctor", "자, 자, 때리지는 말고요. X1·X2·X3도 붙잡아 주세요. 선은 여기서 정합니다. 지금 갤러리에 실린 그림까지가 리미터 안쪽이에요.", "e15"),
+                 ("jupanbot", "리미터 해제… 출력 백 장 더!", "e22"),
+                 ("haru", "말로는 안 되겠네요. 필살기 — 쌍둥이 번 회오리!", "e22"),
+                 ("sia", "먹선 일격.", "e03"),
+                 ("moa", "리본 폭풍!", "e03")], up="")
          + ('<figure class="pic"><img src="assets/img/track/limit_finish.webp" alt="하루의 회오리, 시아의 먹선, 모아의 리본 폭풍에 초파리와 주판봇이 눈을 빙글빙글 돌리며 쓰러진다" loading="lazy"><figcaption>필살기 세 방에 쓰러진 초파리와 주판봇(다친 곳은 없음)</figcaption></figure>'
             if os.path.exists(os.path.join(ROOT, "assets", "img", "track", "limit_finish.webp")) else '<div class="ph-img">그림 준비 중 · 목차 <code>limit_finish</code><br>하루·시아·모아의 필살기에 초파리와 주판봇이 눈을 빙글빙글 돌리며 쓰러지는 장면</div>')
          + '<h3>움직여 보기 — 세 사람의 실제 기술 동작</h3><p class="small">하루·시아·모아의 필살기 프레임은 <a href="https://adminmrobo.github.io/fruitfly-lab-expressions/motions.html">모션 라이브러리</a>의 공식 시트를 그대로 씁니다. 주판봇은 실망, 초파리는 의심 동작으로 받아 냅니다.</p>'
            '<div class="fin" data-fin="A6,S5,M5" data-base="assets/motions/"></div><script src="assets/js/finisher.js" defer></script>'
-         + talk([("fruitfly", "…별이 돌아요. 리미터 안쪽에서 다시 그릴게요.", "e07"),
-                 ("doctor", "네, 그럼 리미터는 그대로 둡니다. 다음 그림부터도 이 선 안에서 만들어요.", "e09")], up="")
+         + talk([("fruitfly", "…별이 돌아요. 리미터 안쪽에서 다시 그릴게요.", "e23"),
+                 ("jupanbot", "계산… 오류… 눈길 점수보다 선이 먼저였습니다…", "e24"),
+                 ("doctor", "네, 그럼 리미터는 그대로 둡니다. 다음 그림부터도 이 선 안에서 만들어요.", "e20")], up="")
          + '<div class="box"><h4>리미터 안쪽과 바깥</h4>'
            '<p><b>안쪽(싣는다)</b> — 지금 갤러리에 실린 그림 수준까지. 참고 그림의 구도·자세·옷차림을 따라가 제복처럼 보이는 차림, 소품으로 든 칼·총, 몸선이 보이는 옷이 나온 그림도 여기에 든다.</p>'
            '<p><b>바깥(만들지 않는다)</b> — 이보다 노출이 많거나 성적인 그림, 실존 인물로 보이는 사진, 실제 상표·로고가 든 그림. 이번에 만든 것 가운데 실사 인물 2장과 로고 1장은 싣지 않고 다시 만든다.</p>'

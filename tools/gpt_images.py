@@ -87,7 +87,16 @@ def run_one(client, a, d, job, log):
             log.write([time.strftime("%H:%M:%S"), job["key"], "건너뜀", "", 0, 0, 0, 0, f"A 그림 {job['after']}이 아직 없음"])
             return job["key"], "건너뜀", 0.0
     else:
-        refs = [os.path.join(d, "refs", r) for r in job["refs"] if os.path.exists(os.path.join(d, "refs", r))]
+        refs = []
+        for r in job["refs"]:   # "out:키" = 이 꾸러미에서 먼저 만든 그림(그 그림이 나온 뒤에 만든다)
+            if r.startswith("out:"):
+                p = os.path.join(d, "out", r[4:] + ".webp")
+                if not os.path.exists(p):
+                    log.write([time.strftime("%H:%M:%S"), job["key"], "건너뜀", "", 0, 0, 0, 0, f"앞 그림 {r[4:]}이 아직 없음"])
+                    return job["key"], "건너뜀", 0.0
+                refs.append(p)
+            elif os.path.exists(os.path.join(d, "refs", r)):
+                refs.append(os.path.join(d, "refs", r))
         refs = refs[:16]
     tries = [("기본", job["prompt"])] + ([("짧은 판", job["prompt_soft"])] if job.get("prompt_soft") and job["prompt_soft"] != job["prompt"] else [])
     total = 0.0
@@ -162,8 +171,10 @@ def main():
     allj = {j["key"]: j for j in jobs}
 
     def depth(j, seen=()):
-        a = j.get("after")
-        return 0 if not a or a not in allj or a in seen else 1 + depth(allj[a], seen + (j["key"],))
+        deps = [j["after"]] if j.get("after") else []
+        deps += [r[4:] for r in j.get("refs", []) if r.startswith("out:")]
+        deps = [x for x in deps if x in allj and x not in seen]
+        return 0 if not deps else 1 + max(depth(allj[x], seen + (j["key"],)) for x in deps)
     levels = {}
     for j in todo:
         levels.setdefault(depth(j), []).append(j)

@@ -99,3 +99,14 @@ EP = dict(
  pair_link="../07_figure/", pair_note='앞 특별편 <a href="../07_figure/">3D 프린터로 2등신 피규어</a>와 이어집니다.',
  footer=FOOT, parts=[P1, P2, P3, P4, P5],
 )
+
+
+# 최종 시트 꾸러미(2026-12-04) — 게임 에셋 명세서의 파일 순서 01~10 그대로. 받은 그림만 싣는다(받기 전에는 자리를 만들지 않는다).
+# 명세서 문서(한국어·영어)는 docs/game_asset_spec/<이름>/ (build/make_asset_specs.py)
+import os as _os
+_G8 = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "assets", "img", "g8")
+_FS = ("TPose_Front", "TPose_Back", "TPose_Side", "Modular_Outfit_Assets", "PBR_Texture_Maps", "Animation_Keyframe_Preview", "VFX_Assets", "LOD_Comparison", "UV_Layout", "Final_Presentation_Sheet")
+for _nm, _ko in (("Haru", "하루"), ("Sia", "시아"), ("Moa", "모아"), ("FruitFly", "초파리(빌런)")):
+    _have = [f"{i:02d}_{_nm}_{t}" for i, t in enumerate(_FS, 1) if _os.path.exists(_os.path.join(_G8, f"{i:02d}_{_nm}_{t}.webp"))]
+    if _have:
+        P5["img_groups"].append((f"{_ko} — 최종 시트 꾸러미 01~10(명세서 순서: T포즈 3면 · 의상 · 텍스처 · 애니메이션 · VFX · LOD · UV · 최종 시트)", _have))

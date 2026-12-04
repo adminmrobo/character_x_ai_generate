@@ -46,7 +46,7 @@ REDO_LINE = ("Outfit and pose (important): each character wears her or his usual
              "a calm, natural standing or sitting pose, camera at eye level; hands hold only a sketchbook, pencil or cup. Background without any writing.")
 
 
-def make(ep, redo=False):
+def make(ep, redo=False, tag=""):
     P = importlib.import_module(f"requests_{ep}").P
     if redo:   # 보류한 그림만 다시: 인물마다 평소 연구실 옷, 차분한 자세
         R = importlib.import_module(f"results_{ep}")
@@ -69,13 +69,15 @@ def make(ep, redo=False):
     for j in jobs:
         keep = []
         for a in j["refs"]:
+            if a.startswith("out:"):     # 이 꾸러미에서 먼저 만드는 그림
+                keep.append(a); continue
             p = find(a, refmap)
             if p:
                 need[a] = p; keep.append(a)
             else:
                 missing.add(a)
         j["refs"] = keep
-    D = os.path.join(ROOT, "docs", "image_requests", ep, "gpt_redo" if redo else "gpt"); os.makedirs(D, exist_ok=True)
+    D = os.path.join(ROOT, "docs", "image_requests", ep, "gpt_redo" if redo else ("gpt_" + tag if tag else "gpt")); os.makedirs(D, exist_ok=True)
     with open(os.path.join(D, "jobs.jsonl"), "w", encoding="utf-8") as f:
         for j in jobs:
             f.write(json.dumps(j, ensure_ascii=False) + "\n")
@@ -93,6 +95,7 @@ def make(ep, redo=False):
 
 if __name__ == "__main__":
     redo = "--redo" in sys.argv
+    tag = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--tag=")), "")
     for ep in [a for a in sys.argv[1:] if not a.startswith("--")] or ["g2"]:
-        zp, n, m, miss = make(ep, redo)
+        zp, n, m, miss = make(ep, redo, tag)
         print(ep, n, "장 · 참고", m, "·", os.path.getsize(zp) // 1024, "KB ·", zp, "· 없는 첨부:", sorted(miss) or "없음")

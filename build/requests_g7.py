@@ -90,5 +90,10 @@ def patch_jobs(jobs):
     return jobs
 
 
+# ── 참고 갤러리 15(부마다 3) — 연구실 그림을 피규어·출력물·스티커·3D 화풍으로 다시 그리기 · 2026-12-04
+P.add_remakes(["a_01153.webp", "a_00837.webp", "a_00962.webp", "a_01261.webp", "a_01173.webp", "a_00879.webp", "a_00978.webp", "a_01116.webp", "a_01246.webp",
+               "a_01198.webp", "a_00900.webp", "a_01018.webp", "a_01216.webp", "a_01291.webp", "a_01143.webp"],
+              [1, 2, 3, 4, 5], ["figure_photo", "raw_print", "chibi_sticker", "cg3d"], "같은 자세를 피규어·출력물·스티커·3D로")
+
 if __name__ == "__main__":
     print(len(P.items))

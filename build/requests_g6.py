@@ -132,6 +132,15 @@ for n, (alt, sc) in enumerate([
     A(f"w_{n}", 4, "단계 갤러리", alt, "3:4", "cel", ["moa"], sc)
 
 
+# ── 1부 5단계 그림(빠져 있던 자리) · 2026-12-04
+A("s1_5", 1, "본문", "실사풍을 쓸 때 확인할 것 — 하루가 실사풍 모아 그림과 설정 시트를 나란히 놓고 리본 자리·머리색을 짚어 본다", "16:9", "warm", ["haru", "moa", "doctor"],
+  "Haru holds a printed realistic-style portrait of Moa next to Moa's anime character sheet on a light table and points at the white ribbon over the left ear and the hair color with a pencil; Moa herself stands beside them comparing; the Doctor ticks three empty boxes on a blank clipboard.")
+
+# ── 참고 갤러리 15(부마다 3) — 연구실 그림을 여러 화풍으로 다시 그리기 · 2026-12-04
+P.add_remakes(["a_01369.webp", "a_00786.webp", "a_01054.webp", "a_01380.webp", "a_00792.webp", "a_01061.webp", "a_01385.webp", "a_00797.webp", "a_01065.webp",
+               "a_00219.webp", "a_00202.webp", "a_00204.webp", "a_01376.webp", "a_00801.webp", "a_01069.webp"],
+              [1, 2, 3, 4, 5], ["semi", "watercolor", "retro80", "gloss", "manga_bw"], "같은 얼굴이 화풍마다 얼마나 달라 보이는지")
+
 def patch_jobs(jobs):
     """글자 실험만: 그림 속 글자를 요청한다(다른 그림은 '글자 없음' 그대로)"""
     for j in jobs:

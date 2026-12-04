@@ -689,5 +689,1031 @@
 "style": "cel",
 "b_of": null,
 "attach": []
+},
+{
+"key": "01_Haru_TPose_Front",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 01 T포즈 정면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 01 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, front view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "02_Haru_TPose_Back",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 02 T포즈 후면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 02 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, back view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "03_Haru_TPose_Side",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 03 T포즈 측면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 03 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, left side view (profile), whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "04_Haru_Modular_Outfit_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 04 모듈러 의상 에셋(부품 다섯 개 분리)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 04 of 10, modular outfit breakdown on a light gray background. The assembled playable hero character with a faint wireframe overlay stands in the center; five separated outfit pieces float around her or it, each connected to the body by a thin gray arrow: top-left A01 main outfit: lavender hoodie with white drawstrings over a white t-shirt and blue jeans; top-right A02 outer layer (cloth simulation): open white knee-length lab coat; middle-left A03 sleeves: the lab coat's long white sleeves as a separate piece; bottom-left A04 shoes: white-and-lavender sneakers; bottom-right A05 glowing accessory: a small pink-and-navy sparkle star emblem that glows. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "05_Haru_PBR_Texture_Maps",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 05 PBR 텍스처 맵(색·요철·거칠기·금속·발광)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 05 of 10, PBR texture map samples on a dark charcoal background. Five panels in two rows (three on top, two below), each showing the same front-facing playable hero character: 1 base color (albedo) in full color, 2 normal map in blue-purple tones, 3 roughness map in grayscale, 4 metallic mask in black and white, 5 emissive map that is almost all black where only the pink and navy glowing parts light up. Each panel has a thin empty dark header bar. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "06_Haru_Animation_Keyframe_Preview",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 06 애니메이션 키프레임(대기·달리기·기술 시전·책 읽기·웃음·집중)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 06 of 10, animation keyframe preview: six rounded thumbnail panels in a 3 by 2 grid on a white sheet, light gray panel backgrounds. Top row full body: idle (relaxed breathing pose with a few pink and navy sparkles), run (dynamic running, hair and clothes flowing), skill cast (gathering pink and navy energy in the hands). Bottom row: interaction (sitting and reading a sketchbook with a curious face), smile emote (bust close-up, happy smile), focus emote (bust close-up, determined look with softly glowing eyes). Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "07_Haru_VFX_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 07 VFX 에셋 '쌍둥이 번 회오리'(구슬·기술·폭발·아이콘)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nScene: Asset sheet 07 of 10, visual-effect assets on a dark charcoal sheet, four panels in a 2 by 2 grid, the first three on a gray-and-dark checkered transparency background: 1 a glowing energy orb in pink and navy with small particles, 2 the skill effect burst (a pink-and-navy spinning whirlwind with sparkles), 3 the ultimate burst as a large glowing magic circle in pink and navy with floating particles, 4 a UI icon set: one flat element symbol plus four round flat skill icons with gold rims in pink and navy. No characters. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [],
+"style": "game_asset",
+"check": "",
+"attach": [],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "08_Haru_LOD_Comparison",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 08 LOD 비교(고·중·저해상도) — 가운데(중간) 단계는 높은 단계와 거의 같게 나옴",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 08 of 10, LOD comparison on a light gray gradient background: the same playable hero character model standing three times side by side at the same height, front view. Left: high detail, full color and every small accessory. Middle: medium detail, smaller details merged, slightly flatter shading. Right: low detail shown as a pale white-gray model with a visible coarse wireframe and a simplified silhouette with large flat polygons. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "09_Haru_UV_Layout",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 09 UV 레이아웃(펼친 텍스처 조각 배치)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 09 of 10, UV layout overview on a dark charcoal background: a large square board with a thin light grid in the center; inside it the flattened texture islands of this character (hair (pink with navy streaks, two buns), face, hoodie, lab coat, jeans, sneakers, star emblem) are laid flat without overlapping, painted in the character's own colors with thin outlines — hair islands at the top, body in the upper center, the main outfit as the largest piece in the center, sleeves on the left, the outer layer on the right, shoes at the bottom, small accessories at the lower left. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "10_Haru_Final_Presentation_Sheet",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "하루 — 10 최종 프레젠테이션 시트(01~09를 한 장에)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 10 of 10, final integrated presentation sheet on an off-white page with thin divider lines and an empty title bar at the top. Left column: a row of four small gray turnaround silhouettes of the playable hero character (front, three-quarter, side, back), and below it a wireframe topology view (one gray silhouette next to the same figure with a green grid overlay). Middle column: a row of four color swatch squares in the character's palette; three material preview spheres (fabric, metal, glow); five small animation state thumbnails (idle, walk, attack, skill cast, win pose); four horizontal LOD bars of decreasing length with three tiny model thumbnails; a few empty lines for a file list. Right column: two round UI icon samples and three small effect previews in pink and navy with two thin rings. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "01_Sia_TPose_Front",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 01 T포즈 정면(와이어프레임을 옅게 겹침) — 와이어프레임이 옷에 체크 무늬처럼 겹쳐 보임",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 01 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, front view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "02_Sia_TPose_Back",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 02 T포즈 후면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 02 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, back view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "03_Sia_TPose_Side",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 03 T포즈 측면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 03 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, left side view (profile), whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "04_Sia_Modular_Outfit_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 04 모듈러 의상 에셋(부품 다섯 개 분리)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 04 of 10, modular outfit breakdown on a light gray background. The assembled playable hero character with a faint wireframe overlay stands in the center; five separated outfit pieces float around her or it, each connected to the body by a thin gray arrow: top-left A01 main outfit: charcoal-black long-sleeved ankle-length maid dress with a large gray collar bow; top-right A02 outer layer (cloth simulation): long white frilled apron; middle-left A03 sleeves: black sleeves with white cuffs as a separate piece; bottom-left A04 shoes: black low-heeled strap shoes; bottom-right A05 glowing accessory: a small silver ink-drop emblem that glows. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "05_Sia_PBR_Texture_Maps",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 05 PBR 텍스처 맵(색·요철·거칠기·금속·발광)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 05 of 10, PBR texture map samples on a dark charcoal background. Five panels in two rows (three on top, two below), each showing the same front-facing playable hero character: 1 base color (albedo) in full color, 2 normal map in blue-purple tones, 3 roughness map in grayscale, 4 metallic mask in black and white, 5 emissive map that is almost all black where only the black ink and silver glowing parts light up. Each panel has a thin empty dark header bar. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "06_Sia_Animation_Keyframe_Preview",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 06 애니메이션 키프레임(대기·달리기·기술 시전·책 읽기·웃음·집중)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 06 of 10, animation keyframe preview: six rounded thumbnail panels in a 3 by 2 grid on a white sheet, light gray panel backgrounds. Top row full body: idle (relaxed breathing pose with a few black ink and silver sparkles), run (dynamic running, hair and clothes flowing), skill cast (gathering black ink and silver energy in the hands). Bottom row: interaction (sitting and reading a sketchbook with a curious face), smile emote (bust close-up, happy smile), focus emote (bust close-up, determined look with softly glowing eyes). Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "07_Sia_VFX_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 07 VFX 에셋 '먹선 일격'(구슬·기술·폭발·아이콘)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nScene: Asset sheet 07 of 10, visual-effect assets on a dark charcoal sheet, four panels in a 2 by 2 grid, the first three on a gray-and-dark checkered transparency background: 1 a glowing energy orb in black ink and silver with small particles, 2 the skill effect burst (one huge sweeping wave of black ink with silver splashes), 3 the ultimate burst as a large glowing magic circle in black ink and silver with floating particles, 4 a UI icon set: one flat element symbol plus four round flat skill icons with gold rims in black ink and silver. No characters. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [],
+"style": "game_asset",
+"check": "",
+"attach": [],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "08_Sia_LOD_Comparison",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 08 LOD 비교(고·중·저해상도) — 가운데(중간) 단계는 높은 단계와 거의 같게 나옴",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 08 of 10, LOD comparison on a light gray gradient background: the same playable hero character model standing three times side by side at the same height, front view. Left: high detail, full color and every small accessory. Middle: medium detail, smaller details merged, slightly flatter shading. Right: low detail shown as a pale white-gray model with a visible coarse wireframe and a simplified silhouette with large flat polygons. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "09_Sia_UV_Layout",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 09 UV 레이아웃(펼친 텍스처 조각 배치)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 09 of 10, UV layout overview on a dark charcoal background: a large square board with a thin light grid in the center; inside it the flattened texture islands of this character (hair (straight jet-black), face, maid dress, apron, sleeves, shoes, ink-drop emblem) are laid flat without overlapping, painted in the character's own colors with thin outlines — hair islands at the top, body in the upper center, the main outfit as the largest piece in the center, sleeves on the left, the outer layer on the right, shoes at the bottom, small accessories at the lower left. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "10_Sia_Final_Presentation_Sheet",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "시아 — 10 최종 프레젠테이션 시트(01~09를 한 장에)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 10 of 10, final integrated presentation sheet on an off-white page with thin divider lines and an empty title bar at the top. Left column: a row of four small gray turnaround silhouettes of the playable hero character (front, three-quarter, side, back), and below it a wireframe topology view (one gray silhouette next to the same figure with a green grid overlay). Middle column: a row of four color swatch squares in the character's palette; three material preview spheres (fabric, metal, glow); five small animation state thumbnails (idle, walk, attack, skill cast, win pose); four horizontal LOD bars of decreasing length with three tiny model thumbnails; a few empty lines for a file list. Right column: two round UI icon samples and three small effect previews in black ink and silver with two thin rings. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "01_Moa_TPose_Front",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 01 T포즈 정면(와이어프레임을 옅게 겹침) — 요청한 긴 남색 치마 대신 무릎 위 치마로 나옴",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 01 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, front view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "02_Moa_TPose_Back",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 02 T포즈 후면(와이어프레임을 옅게 겹침) — 무릎 위 치마로 나옴",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 02 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, back view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "03_Moa_TPose_Side",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 03 T포즈 측면(와이어프레임을 옅게 겹침) — 무릎 위 치마로 나옴",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 03 of 10. Full-body playable hero game character model of this character standing in a rigging-ready T-pose, left side view (profile), whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "04_Moa_Modular_Outfit_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 04 모듈러 의상 에셋(부품 다섯 개 분리)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 04 of 10, modular outfit breakdown on a light gray background. The assembled playable hero character with a faint wireframe overlay stands in the center; five separated outfit pieces float around her or it, each connected to the body by a thin gray arrow: top-left A01 main outfit: white blouse with a red and navy plaid bow tie and a long navy skirt; top-right A02 outer layer (cloth simulation): white frilled apron; middle-left A03 sleeves: camel knit cardigan sleeves as a separate piece; bottom-left A04 shoes: brown loafers; bottom-right A05 glowing accessory: the white frilled headband with the white ribbon (worn over her left ear) glowing softly gold. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "05_Moa_PBR_Texture_Maps",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 05 PBR 텍스처 맵(색·요철·거칠기·금속·발광)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 05 of 10, PBR texture map samples on a dark charcoal background. Five panels in two rows (three on top, two below), each showing the same front-facing playable hero character: 1 base color (albedo) in full color, 2 normal map in blue-purple tones, 3 roughness map in grayscale, 4 metallic mask in black and white, 5 emissive map that is almost all black where only the white and gold glowing parts light up. Each panel has a thin empty dark header bar. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "06_Moa_Animation_Keyframe_Preview",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 06 애니메이션 키프레임(대기·달리기·기술 시전·책 읽기·웃음·집중)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 06 of 10, animation keyframe preview: six rounded thumbnail panels in a 3 by 2 grid on a white sheet, light gray panel backgrounds. Top row full body: idle (relaxed breathing pose with a few white and gold sparkles), run (dynamic running, hair and clothes flowing), skill cast (gathering white and gold energy in the hands). Bottom row: interaction (sitting and reading a sketchbook with a curious face), smile emote (bust close-up, happy smile), focus emote (bust close-up, determined look with softly glowing eyes). Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "07_Moa_VFX_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 07 VFX 에셋 '리본 폭풍'(구슬·기술·폭발·아이콘)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nScene: Asset sheet 07 of 10, visual-effect assets on a dark charcoal sheet, four panels in a 2 by 2 grid, the first three on a gray-and-dark checkered transparency background: 1 a glowing energy orb in white and gold with small particles, 2 the skill effect burst (a storm of white ribbons and lace frills with warm golden light), 3 the ultimate burst as a large glowing magic circle in white and gold with floating particles, 4 a UI icon set: one flat element symbol plus four round flat skill icons with gold rims in white and gold. No characters. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [],
+"style": "game_asset",
+"check": "",
+"attach": [],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "08_Moa_LOD_Comparison",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 08 LOD 비교(고·중·저해상도) — 가운데(중간) 단계는 높은 단계와 거의 같게 나옴",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 08 of 10, LOD comparison on a light gray gradient background: the same playable hero character model standing three times side by side at the same height, front view. Left: high detail, full color and every small accessory. Middle: medium detail, smaller details merged, slightly flatter shading. Right: low detail shown as a pale white-gray model with a visible coarse wireframe and a simplified silhouette with large flat polygons. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "09_Moa_UV_Layout",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 09 UV 레이아웃(펼친 텍스처 조각 배치)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 09 of 10, UV layout overview on a dark charcoal background: a large square board with a thin light grid in the center; inside it the flattened texture islands of this character (hair (ash-beige wavy), face, blouse, cardigan, apron, skirt, loafers, headband and ribbon) are laid flat without overlapping, painted in the character's own colors with thin outlines — hair islands at the top, body in the upper center, the main outfit as the largest piece in the center, sleeves on the left, the outer layer on the right, shoes at the bottom, small accessories at the lower left. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "10_Moa_Final_Presentation_Sheet",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "모아 — 10 최종 프레젠테이션 시트(01~09를 한 장에)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 10 of 10, final integrated presentation sheet on an off-white page with thin divider lines and an empty title bar at the top. Left column: a row of four small gray turnaround silhouettes of the playable hero character (front, three-quarter, side, back), and below it a wireframe topology view (one gray silhouette next to the same figure with a green grid overlay). Middle column: a row of four color swatch squares in the character's palette; three material preview spheres (fabric, metal, glow); five small animation state thumbnails (idle, walk, attack, skill cast, win pose); four horizontal LOD bars of decreasing length with three tiny model thumbnails; a few empty lines for a file list. Right column: two round UI icon samples and three small effect previews in white and gold with two thin rings. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "01_FruitFly_TPose_Front",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 01 T포즈 정면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 01 of 10. Full-body villain game character model of this character standing in a rigging-ready T-pose, front view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "02_FruitFly_TPose_Back",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 02 T포즈 후면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 02 of 10. Full-body villain game character model of this character standing in a rigging-ready T-pose, back view, whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "03_FruitFly_TPose_Side",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 03 T포즈 측면(와이어프레임을 옅게 겹침)",
+"prompt": "Illustration, vertical 2:3.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 03 of 10. Full-body villain game character model of this character standing in a rigging-ready T-pose, left side view (profile), whole body from head to feet centered, with a faint thin white wireframe mesh overlay over the body and outfit. Soft gray studio gradient background, even lighting. No text labels anywhere; leave empty space where labels would go.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "04_FruitFly_Modular_Outfit_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 04 모듈러 의상 에셋(부품 다섯 개 분리)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 04 of 10, modular outfit breakdown on a light gray background. The assembled villain character with a faint wireframe overlay stands in the center; five separated outfit pieces float around her or it, each connected to the body by a thin gray arrow: top-left A01 main outfit: tiny white lab coat; top-right A02 outer layer (physics simulation): two translucent wings; middle-left A03 limbs: colorful dangling cables as a separate piece; bottom-left A04 headgear: retro dark blue helmet with a yellow-white stripe; bottom-right A05 glowing accessory: the red compound-eye visor that glows. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "05_FruitFly_PBR_Texture_Maps",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 05 PBR 텍스처 맵(색·요철·거칠기·금속·발광)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 05 of 10, PBR texture map samples on a dark charcoal background. Five panels in two rows (three on top, two below), each showing the same front-facing villain character: 1 base color (albedo) in full color, 2 normal map in blue-purple tones, 3 roughness map in grayscale, 4 metallic mask in black and white, 5 emissive map that is almost all black where only the red and teal glowing parts light up. Each panel has a thin empty dark header bar. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "06_FruitFly_Animation_Keyframe_Preview",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 06 애니메이션 키프레임(대기·달리기·기술 시전·책 읽기·웃음·집중)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 06 of 10, animation keyframe preview: six rounded thumbnail panels in a 3 by 2 grid on a white sheet, light gray panel backgrounds. Top row full body: idle (relaxed breathing pose with a few red and teal sparkles), run (dynamic running, hair and clothes flowing), skill cast (gathering red and teal energy in the hands). Bottom row: interaction (sitting and reading a sketchbook with a curious face), smile emote (bust close-up, happy smile), focus emote (bust close-up, determined look with softly glowing eyes). Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "07_FruitFly_VFX_Assets",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 07 VFX 에셋 '겹눈 스캐너 · 케이블 폭주'(구슬·기술·폭발·아이콘)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nScene: Asset sheet 07 of 10, visual-effect assets on a dark charcoal sheet, four panels in a 2 by 2 grid, the first three on a gray-and-dark checkered transparency background: 1 a glowing energy orb in red and teal with small particles, 2 the skill effect burst (a red scanning grid from its compound eyes and whipping colorful cables with green sparks), 3 the ultimate burst as a large glowing magic circle in red and teal with floating particles, 4 a UI icon set: one flat element symbol plus four round flat skill icons with gold rims in red and teal. No characters. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [],
+"style": "game_asset",
+"check": "",
+"attach": [],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "08_FruitFly_LOD_Comparison",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 08 LOD 비교(고·중·저해상도) — 가운데(중간) 단계는 높은 단계와 거의 같게 나옴",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 08 of 10, LOD comparison on a light gray gradient background: the same villain character model standing three times side by side at the same height, front view. Left: high detail, full color and every small accessory. Middle: medium detail, smaller details merged, slightly flatter shading. Right: low detail shown as a pale white-gray model with a visible coarse wireframe and a simplified silhouette with large flat polygons. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "09_FruitFly_UV_Layout",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 09 UV 레이아웃(펼친 텍스처 조각 배치)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 09 of 10, UV layout overview on a dark charcoal background: a large square board with a thin light grid in the center; inside it the flattened texture islands of this character (helmet, red compound eyes, body, lab coat, wings, cables) are laid flat without overlapping, painted in the character's own colors with thin outlines — hair islands at the top, body in the upper center, the main outfit as the largest piece in the center, sleeves on the left, the outer layer on the right, shoes at the bottom, small accessories at the lower left. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nBackground for this sheet: dark charcoal, not gray.\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "10_FruitFly_Final_Presentation_Sheet",
+"part": 5,
+"use": "최종 시트 꾸러미",
+"alt": "초파리(빌런) — 10 최종 프레젠테이션 시트(01~09를 한 장에)",
+"prompt": "Illustration, wide 16:9.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMood: clean game-studio presentation, neutral gray background, even lighting.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: Asset sheet 10 of 10, final integrated presentation sheet on an off-white page with thin divider lines and an empty title bar at the top. Left column: a row of four small gray turnaround silhouettes of the villain character (front, three-quarter, side, back), and below it a wireframe topology view (one gray silhouette next to the same figure with a green grid overlay). Middle column: a row of four color swatch squares in the character's palette; three material preview spheres (fabric, metal, glow); five small animation state thumbnails (idle, walk, attack, skill cast, win pose); four horizontal LOD bars of decreasing length with three tiny model thumbnails; a few empty lines for a file list. Right column: two round UI icon samples and three small effect previews in red and teal with two thin rings. Leave thin empty label bars where captions would go, with no letters or numbers in them.\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r1_01",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 게임 설정 시트(앞·옆·뒤·얼굴·색 견본, 작은 동작 하나)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01133.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01133.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r1_02",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 3D 렌더 전신",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00823.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00823.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r1_03",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 셀 애니풍 전신",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00938.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "cel",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_00938.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_04",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01203.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01203.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_05",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 게임 설정 시트(앞·옆·뒤·얼굴·색 견본)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00858.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00858.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_06",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 3D 렌더, 먼지떨이를 휘두르는 동작(원본 동작 그대로)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01042.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_01042.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_07",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "박사 — 셀 애니풍 앞·옆·뒤와 불꽃 자세, 색 견본",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01236.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"doctor"
+],
+"style": "cel",
+"check": "",
+"attach": [
+"doctor_sheet.png",
+"a_01236.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_08",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00830.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00830.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_09",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 게임 설정 시트(1부 그림과 거의 같게 나옴)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01188.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01188.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_10",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "초파리 — 3D 미니 모델 여섯 자세",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01226.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png",
+"a_01226.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_11",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "주판봇 — 셀 애니풍",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01115.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"bot"
+],
+"style": "cel",
+"check": "",
+"attach": [
+"jupanbot_ref_genspark_v0.png",
+"a_01115.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_12",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 스티커 한 장, 어두운 배경의 빛 테두리",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00970.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_00970.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_13",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "초파리 — 여섯 자세(4부 그림과 거의 같게 나옴)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01222.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: polished stylized anime game-character render with toon shading and soft PBR highlights, neutral mid-gray studio background, presented like a game asset pipeline sheet without any text labels.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "game_asset",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png",
+"a_01222.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_14",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "주판봇 — 3D 렌더",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01117.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"bot"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"jupanbot_ref_genspark_v0.png",
+"a_01117.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_15",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 셀 애니풍, 주먹을 내지르는 동작(원본 동작 그대로)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01163.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: clean modern TV-anime cel shading, crisp confident lineart, two-tone shadows, bright saturated colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "cel",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01163.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
 }
 ]

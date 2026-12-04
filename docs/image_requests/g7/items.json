@@ -465,5 +465,300 @@
 "style": "cel",
 "b_of": null,
 "attach": []
+},
+{
+"key": "r1_01",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 채색한 2등신 피규어 사진",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01153.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic product photograph of a small painted collectible figure (super-deformed, about two heads tall) on a plain white table, soft studio light, shallow depth of field.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "figure_photo",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01153.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r1_02",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 칠하지 않은 회색 출력물(2등신이 아니라 늘씬한 비율로 나옴)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00837.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic photograph of an unpainted light-gray 3D-printed plastic figure with faint horizontal layer lines and small support marks, on a white table, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "raw_print",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00837.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r1_03",
+"part": 1,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00962.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_00962.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_04",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "박사 — 3D 미니 모델 앞·옆·뒤와 보랏빛 불꽃 자세, 색 견본",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01261.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"doctor"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"doctor_sheet.png",
+"a_01261.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_05",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 투명 받침 위의 2등신 피규어",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01173.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic product photograph of a small painted collectible figure (super-deformed, about two heads tall) on a plain white table, soft studio light, shallow depth of field.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "figure_photo",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01173.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r2_06",
+"part": 2,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 회색 출력물(1부 그림과 거의 같게 나옴)",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00879.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic photograph of an unpainted light-gray 3D-printed plastic figure with faint horizontal layer lines and small support marks, on a white table, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "raw_print",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00879.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_07",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00978.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_00978.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_08",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "주판봇 — 3D 렌더",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01116.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"bot"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"jupanbot_ref_genspark_v0.png",
+"a_01116.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r3_09",
+"part": 3,
+"use": "갤러리 다시 그리기",
+"alt": "박사 — 피규어 앞·옆·뒤와 불꽃 자세",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01246.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic product photograph of a small painted collectible figure (super-deformed, about two heads tall) on a plain white table, soft studio light, shallow depth of field.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"doctor"
+],
+"style": "figure_photo",
+"check": "",
+"attach": [
+"doctor_sheet.png",
+"a_01246.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_10",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 회색 출력물 앞·옆·뒤와 얼굴, 작은 2등신 하나",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01198.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic photograph of an unpainted light-gray 3D-printed plastic figure with faint horizontal layer lines and small support marks, on a white table, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "raw_print",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01198.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_11",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "시아 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_00900.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing charcoal-black long-sleeved ankle-length maid dress, large gray bow at the collar, long white frilled apron\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"sia"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"sia_anime_base.png",
+"sia_sheet.png",
+"a_00900.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r4_12",
+"part": 4,
+"use": "갤러리 다시 그리기",
+"alt": "모아 — 3D 렌더, 흰 깃발을 든 자세",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01018.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: glossy 3D animated-film character render, smooth plastic-like skin, big expressive features, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse, red and navy plaid bow tie, white frilled apron, long navy skirt\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"moa"
+],
+"style": "cg3d",
+"check": "",
+"attach": [
+"moa_anime_base.png",
+"moa_sheet.png",
+"a_01018.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_13",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "초파리 — 여섯 자세의 피규어",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01216.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic product photograph of a small painted collectible figure (super-deformed, about two heads tall) on a plain white table, soft studio light, shallow depth of field.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings)\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"fly"
+],
+"style": "figure_photo",
+"check": "",
+"attach": [
+"fruitfly_sprites_6.png",
+"a_01216.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_14",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "박사 — 회색 출력물 앞·옆·뒤와 불꽃 자세",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01291.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: realistic photograph of an unpainted light-gray 3D-printed plastic figure with faint horizontal layer lines and small support marks, on a white table, soft studio light.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing white lab coat over a black vest, white shirt and black tie\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"doctor"
+],
+"style": "raw_print",
+"check": "",
+"attach": [
+"doctor_sheet.png",
+"a_01291.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
+},
+{
+"key": "r5_15",
+"part": 5,
+"use": "갤러리 다시 그리기",
+"alt": "하루 — 스티커 여섯 장",
+"prompt": "Illustration, square 1:1.\nRedraw the attached lab image 'a_01143.webp' with the SAME characters, the same pose, expression and composition, but completely in the following art style.\nArt style: cute die-cut sticker sheet, super-deformed chibi proportions (sticker doodles only), thick white sticker border around each figure, flat bright colors.\nMatch the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).\nScene: the same scene as the attached lab image\nCharacters:\n  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat\nRules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.\n",
+"b_of": null,
+"chars": [
+"haru"
+],
+"style": "chibi_sticker",
+"check": "",
+"attach": [
+"haru_anime_base.png",
+"haru_sheet.png",
+"a_01143.webp"
+],
+"conv": 0,
+"gpt": "2026-12-04 GPT 지침서 꾸러미"
 }
 ]
